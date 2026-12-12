@@ -41,7 +41,13 @@ the markup, styles and logic are edited directly.
 | :-- | :-- |
 | `index.html` | Markup and script/style includes |
 | `assets/styles.css` | Parchment theme and layout |
-| `assets/app.js` | Chart setup, filtering, dossiers, card and controls |
+| `assets/js/store.js` | Shared selection and open-dossier state with subscribers |
+| `assets/js/chart.js` | Plotly traces, layout, responsive sizing, ranges and log toggle |
+| `assets/js/compare.js` | Compare column, search/country filter and checkboxes |
+| `assets/js/dossier.js` | Markdown dossier column |
+| `assets/js/card.js` | Click-pinned detail card |
+| `assets/js/toolbar.js` | Top controls and Escape handling |
+| `assets/js/main.js` | Entry point that mounts and wires the components |
 | `assets/data.js` | **Generated** — `window.CHART_DATA` (anchors + city series) |
 | `assets/dossiers.js` | **Generated** — `window.CITY_DOSSIERS` (105 Markdown dossiers) |
 | `build_chart_data.py` | Builds the two generated data files from the research artifacts |
@@ -62,6 +68,10 @@ the markup, styles and logic are edited directly.
 | `research/specialist_population_sources.md` | Reference library and provenance |
 | `research/research_shopping_list.md` | Outstanding specialist-source leads |
 | `research/peer_review_*.md`, `research/gemini_peer_review.md` | Review records |
+
+The files in `assets/js/` are ordinary classic scripts loaded in order. Each one registers a
+factory on `window.ChartApp`, and `main.js` mounts them, so the source stays split without a
+bundler or npm step and the viewer still works from `file://` as well as GitHub Pages.
 
 ## Rebuild
 

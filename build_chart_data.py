@@ -9,7 +9,7 @@ Writes:
   * assets/data.js      -> window.CHART_DATA   {meta, anchors, cities}
   * assets/dossiers.js  -> window.CITY_DOSSIERS {city name: Markdown}
 
-The viewer itself (index.html, assets/app.js, assets/styles.css) is hand-maintained,
+The viewer itself (index.html, assets/styles.css and assets/js/*.js) is hand-maintained,
 so UI changes no longer require touching a Python string template. Re-run this script
 only when the research data changes:
 
