@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City population by period — interactive chart</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>City population by period</h1>
+  <p class="sub" id="subtitle">Midpoint of each published range. Click a legend city to isolate it and read its dossier on the right; click a point to pin its note below.</p>
+  <div class="controls">
+    <button id="compareToggle">Compare cities (<span id="selCount">0</span>)</button>
+    <button id="showAll">Show all</button>
+    <button id="hideAll">Hide all</button>
+    <button id="showRanges">Show ranges</button>
+    <button id="hideRanges">Hide ranges</button>
+    <button id="logY">Linear scale</button>
+    <span id="count" class="hint"></span>
+  </div>
+</header>
+
+<main class="main" id="main">
+  <section id="compareCol" class="col" aria-label="Compare cities">
+    <div class="col-head"><span>Compare cities</span><button id="closeCompare" title="Close">×</button></div>
+    <input id="citySearch" type="search" placeholder="Find a city or country…" autocomplete="off">
+    <select id="country" aria-label="Filter by country"><option value="">All countries</option></select>
+    <div class="col-actions">
+      <button id="cmpAll">Check all</button>
+      <button id="cmpNone">Clear</button>
+      <span id="cmpCount" class="hint"></span>
+    </div>
+    <div id="cityList" class="city-list"></div>
+    <p id="noMatches" class="hint no-matches" hidden>No cities match your search.</p>
+  </section>
+
+  <section class="chart-col">
+    <div id="chartWrap"><div id="chart"></div></div>
+    <div id="hovercard" class="hovercard">
+      <div class="hc-empty">Click a data point to show its range and source note here. It stays until you click another point.</div>
+    </div>
+  </section>
+
+  <section id="dossierCol" class="col" aria-label="City dossier">
+    <div class="col-head"><span id="dossierTitle">City dossier</span><button id="closeDossier" title="Clear">×</button></div>
+    <div class="col-actions">
+      <button id="panelToggleLine">Hide line</button>
+      <button id="panelCompare">Compare</button>
+    </div>
+    <article id="dossierBody" class="doc-body">
+      <div class="hc-empty">Click a city in the legend to open its dossier here.</div>
+    </article>
+  </section>
+</main>
+
+<script src="vendor/plotly-2.35.2.min.js"></script>
+<script src="vendor/marked-12.0.2.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/dossiers.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

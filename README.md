@@ -1,29 +1,47 @@
 # Historical city population — interactive chart
 
-A standalone, self-contained viewer of estimated populations for the world's largest
-cities from **3000 BCE to 2025 CE**. No React, Remotion, npm or web server is required.
+A standalone viewer of estimated populations for the world's largest cities from
+**3000 BCE to 2025 CE**. The UI is plain HTML, CSS and JavaScript — no React, Remotion,
+npm or web server is required.
 
 ## View it
 
-Open `city_population_chart.html` in any browser. Plotly and the Markdown renderer are
-embedded in the file, so it works offline and can also be served directly from GitHub Pages.
+Open `index.html` in any browser, or serve the folder with GitHub Pages. Plotly and the
+Markdown renderer are vendored under `vendor/`, so the viewer also works offline.
+
+If your browser restricts scripts on `file://` pages, serve the folder locally instead:
+
+```bash
+python -m http.server 8000
+# then open http://localhost:8000/
+```
 
 ## Interactions
 
 - **Click a legend city** — isolate its line and open its Markdown dossier in the right column.
 - **Compare cities** — opens the left column with a searchable checkbox list; check as many
-  cities as you want for side-by-side comparison. All 87 lines are visible by default.
+  cities as you want for side-by-side comparison. The search box filters by city or country.
+  All 87 lines are visible by default.
 - **Click a data point** — pins its range and source note in the card under the chart. The card
   keeps that text until another point is clicked; no tooltip floats over the plot.
 - **Show ranges / Hide ranges** — toggle uncertainty bands around the range midpoints.
 - **Linear scale** — switch the logarithmic Y axis to linear.
 
-## Files
+## Project layout
+
+The viewer is split into maintainable source files. Only the two data files are generated;
+the markup, styles and logic are edited directly.
 
 | Path | Purpose |
 | :-- | :-- |
-| `city_population_chart.html` | Generated, self-contained viewer (committed so it can be opened directly) |
-| `build_population_chart.py` | Builds the HTML from the grid and the city dossiers |
+| `index.html` | Markup and script/style includes |
+| `assets/styles.css` | Parchment theme and layout |
+| `assets/app.js` | Chart setup, filtering, dossiers, card and controls |
+| `assets/data.js` | **Generated** — `window.CHART_DATA` (anchors + city series) |
+| `assets/dossiers.js` | **Generated** — `window.CITY_DOSSIERS` (105 Markdown dossiers) |
+| `build_chart_data.py` | Builds the two generated data files from the research artifacts |
+| `vendor/plotly-2.35.2.min.js` | Vendored charting library |
+| `vendor/marked-12.0.2.min.js` | Vendored Markdown renderer |
 | `research/city_population_by_period_explained.csv` | One row per city; 39 anchor columns, each with a value and a source note |
 | `research/cities/*.md` | 105 city dossiers; `INDEX.md` maps display names to filenames |
 | `research/datapoint_XX.md` | 39 anchor-year research notes |
@@ -45,12 +63,11 @@ embedded in the file, so it works offline and can also be served directly from G
 python build_audited_csv.py        # regenerate every research artifact from the spec
 python validate_csv.py             # should print VALIDATION PASSED
 python tests/csv_roundtrip.py      # should print ROUND-TRIP OK
-python build_population_chart.py   # regenerate the HTML viewer
+python build_chart_data.py         # regenerate assets/data.js and assets/dossiers.js
 ```
 
-`build_population_chart.py` downloads Plotly and `marked` on build and inlines them into the
-HTML. If a download fails it falls back to CDN script tags, so the regenerated file still
-works online.
+`build_chart_data.py` only reads the research data and rewrites the two generated JS files.
+It does not download anything or touch the hand-maintained UI files.
 
 ## Data notes
 
@@ -61,5 +78,5 @@ works online.
   administrative agglomerations for 1950, and UN WUP 2025 File 19 DEGURBA footprints for
   2000 and 2025. The 1950/2000 definition breaks are described in the cell notes.
 - Cities that leave the ten have their departure explained in the grid note and in the dossier.
-- Edit the spec, never the generated CSVs or notes; rerun the builders to keep prose and
-  numbers in sync.
+- Edit the spec, never the generated CSVs, notes or `assets/data.js`; rerun the builders to
+  keep prose and numbers in sync.
