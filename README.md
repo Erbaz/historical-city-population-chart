@@ -9,12 +9,17 @@ npm or web server is required.
 Open `index.html` in any browser, or serve the folder with GitHub Pages. Plotly and the
 Markdown renderer are vendored under `vendor/`, so the viewer also works offline.
 
-If your browser restricts scripts on `file://` pages, serve the folder locally instead:
+For a reliable local preview, run the included server:
 
 ```bash
-python -m http.server 8000
+python serve.py
 # then open http://localhost:8000/
 ```
+
+It serves the folder and also answers `/health` with `200`. Some browser and
+dev-tool integrations probe that path when opening a localhost URL; a stock
+`python -m http.server` returns 404 for it, which can look like the page itself
+is missing. `serve.py` avoids that confusion.
 
 ## Interactions
 
@@ -40,6 +45,7 @@ the markup, styles and logic are edited directly.
 | `assets/data.js` | **Generated** — `window.CHART_DATA` (anchors + city series) |
 | `assets/dossiers.js` | **Generated** — `window.CITY_DOSSIERS` (105 Markdown dossiers) |
 | `build_chart_data.py` | Builds the two generated data files from the research artifacts |
+| `serve.py` | Local preview server; also answers `/health` |
 | `vendor/plotly-2.35.2.min.js` | Vendored charting library |
 | `vendor/marked-12.0.2.min.js` | Vendored Markdown renderer |
 | `research/city_population_by_period_explained.csv` | One row per city; 39 anchor columns, each with a value and a source note |
