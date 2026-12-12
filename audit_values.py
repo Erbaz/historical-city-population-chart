@@ -849,7 +849,7 @@ DP = [
         item("Luoyang", 30000, 20000, 50000,
              why="Western Zhou Luoyang (the Chengzhou/Loucheng remains, ~6 km2, most of it non-residential): 30,000 is deliberately below the compilation's 50,000"),
         item("San Lorenzo", 13000, 10000, 15000)],
-       "Aramaean tribes press into Babylonia as Kassite rule ends and the Sumerian cities empty out.",
+       "Kassite rule ends; Aramaean and Sutaean groups settle the Babylonian countryside, the old Sumerian temple cities shrink to their mounds, and Babylon endures as the region's great centre.",
        "Five ranked cities instead of ten is a deliberate result - trailing ranks are left blank rather than padded with guesses.",
        COMPI + " Anyang and Pi-Ramses are excluded because their documented ends (c. 1046 and c. 1100 BCE) precede this anchor.",
        "Low; this is the dataset's least documented century, with no registers and few excavated town plans",

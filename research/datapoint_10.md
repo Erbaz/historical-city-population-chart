@@ -3,7 +3,7 @@
 **Anchor Year:** 1000 BCE (Proxy: None) | **Confidence:** Low; this is the dataset's least documented century, with no registers and few excavated town plans
 **Rank 1:** Babylon (Iraq) — 50,000 | **Area / Density:** 8.5 km² / 5,882 per km²
 **Headline:** Five ranked cities instead of ten is a deliberate result - trailing ranks are left blank rather than padded with guesses.
-**On-screen card:** Aramaean tribes press into Babylonia as Kassite rule ends and the Sumerian cities empty out.
+**On-screen card:** Kassite rule ends; Aramaean and Sutaean groups settle the Babylonian countryside, the old Sumerian temple cities shrink to their mounds, and Babylon endures as the region's great centre.
 
 ## Top 10 Ranking
 
