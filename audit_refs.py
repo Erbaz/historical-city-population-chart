@@ -309,9 +309,23 @@ CITE = {
         "Population History of North America), https://users.pop.umn.edu/~rmccaa/mxpoprev/cambridg3.htm",
     # ---- Medieval 1000-1500 CE block (each identifier resolved 2026-12-11; title confirmed) ----
     "klassen2021": "https://doi.org/10.1126/sciadv.abf8441  (Klassen et al. 2021, 'Diachronic modeling of the "
-        "population within the medieval Greater Angkor Region', Science Advances - LiDAR occupation mounds + "
-        "household calibration; model periods give ~761,663 for 1002-1112, ~847,600 for 1113-1180, ~903,811 for "
-        "1181-1300 over a ~3,000 km2 low-density agro-urban region, NOT a walled-city count)",
+        "population within the medieval Greater Angkor Region', Science Advances, Table 1 - LiDAR occupation "
+        "mounds + household calibration; the civic-ceremonial core counts 89,137 for 770-888, 76,796 for "
+        "889-1001, 117,288 for 1002-1112, 122,534 for 1113-1180 and 159,852 for 1181-1300, while the ~3,000 km2 "
+        "agro-urban region totals ~248,696 / ~525,313 / ~761,663 / ~847,600 / ~903,811)",
+    "carter2021": "https://doi.org/10.1016/j.jaa.2021.101323  (Carter et al. 2021, 'The evolution of "
+        "agro-urbanism: A case study from Angkor, Cambodia', Journal of Anthropological Archaeology 62 - "
+        "restates Angkor's 9th-century initial population as approximately 160,000-250,000, growing to "
+        "688,000-900,000 at the 12th-13th-century apogee)",
+    "deblasi2016": "https://brill.com/view/journals/tpao/102/1-3/article-p74_4.xml  (DeBlasi 2016, 'Court and "
+        "Region in Medieval China: The Case of Tang Bianzhou', T'oung Pao 102 - the post-An Lushan military "
+        "commission at Bianzhou/Kaifeng, a canal transshipment hub governed through its military "
+        "commissioners; the article gives no urban headcount)",
+    "jiutangshu": "Jiu Tang Shu 38 (Zhonghua shuju 1975) - the Tianbao register for Chenliu commandery "
+        "(Bianzhou): 109,876 households and 577,507 mouths spread across the commandery's counties",
+    "yuanhetuzhi": "Yuanhe Junxian Tuzhi (Li Jifu, 813-815) - Bianzhou's registered households fall from "
+        "82,190 at Kaiyuan to 8,218 at Yuanhe, a fiscal collapse under warlord rule rather than a city "
+        "that emptied",
     "carter2019": "https://doi.org/10.1073/pnas.1821879116  (Carter et al. 2019, 'Temple occupation and the tempo "
         "of collapse at Angkor Wat', PNAS - radiocarbon shows gradual mid-14th-c. abandonment, not a sack)",
     "evans2013": "https://doi.org/10.1073/pnas.1306539110  (Evans et al. 2013, 'Uncovering archaeological "

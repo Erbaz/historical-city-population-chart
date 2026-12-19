@@ -1,24 +1,24 @@
 # Datapoint 14 — 300–201 BCE
 
-**Anchor Year:** 300 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Carthage, Rome and Alexandria are well cited, the Chinese ranks use upper bounds
+**Anchor Year:** 300 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Carthage, Rome and Alexandria are well cited, the Chinese entries use upper bounds
 **Rank 1:** Alexandria (Egypt) — 300,000 | **Area / Density:** 9.5 km² / 31,579 per km²
-**Headline:** Carthage's 500,000 as rank 1 is replaced by the 100,000-250,000 archaeological consensus (Lancel; Hoyos).
+**Headline:** Carthage's 500,000 as the leading figure is replaced by the 100,000-250,000 archaeological consensus (Lancel; Hoyos).
 **On-screen card:** The First Punic War opens the contest between Rome and Carthage for the western Mediterranean.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Alexandria | Egypt | 300,000 | 200,000–400,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
-| 2 | Pataliputra (Patna) | India | 300,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
-| 3 | Linzi | China | 250,000 | 150,000–300,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
-| 4 | Carthage | Tunisia | 200,000 | 100,000–250,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
-| 5 | Rome | Italy | 120,000 | 80,000–150,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
-| 6 | Antioch | Turkey | 100,000 | 60,000–150,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
-| 7 | Seleucia | Iraq | 100,000 | 50,000–200,000 | ~550 ha planned Greek capital (Adams 1965); sacked by Avidius Cassius 165 CE |
-| 8 | Luoyang | China | 80,000 | 50,000–100,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 9 | Xiadu | China | 80,000 | 50,000–100,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
-| 10 | Babylon | Iraq | 80,000 | 50,000–120,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Alexandria | Egypt | 300,000 | ±100,000 | 200,000–400,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
+| 2 | Pataliputra (Patna) | India | 300,000 | ±100,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
+| 3 | Linzi | China | 250,000 | ±100,000 | 150,000–300,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
+| 4 | Carthage | Tunisia | 200,000 | ±100,000 | 100,000–250,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
+| 5 | Rome | Italy | 120,000 | ±60,000 | 80,000–150,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
+| 6 | Antioch | Turkey | 100,000 | ±50,000 | 60,000–150,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
+| 7 | Seleucia | Iraq | 100,000 | ±50,000 | 50,000–200,000 | ~550 ha planned Greek capital (Adams 1965); sacked by Avidius Cassius 165 CE |
+| 8 | Luoyang | China | 80,000 | ±10,000 | 50,000–100,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 9 | Xiadu | China | 80,000 | ±10,000 | 50,000–100,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
+| 10 | Babylon | Iraq | 80,000 | ±40,000 | 50,000–120,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
 
 ## Rank-by-Rank Evidence
 
@@ -36,13 +36,13 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Antioch and Seleucia (Seleucid foundations, c. 300 BCE)
-- **Justified Declines / Exits**: Babylon 100,000 -> 80,000 as Seleucus I moved the court's population to Seleucia (c. 305 BCE); Xiadu 100,000 -> 80,000 as Warring States fortifications were redrafted; Kaushambi falls below rank 10 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985).
+- **Justified Declines / Exits**: Babylon 100,000 -> 80,000 as Seleucus I moved the court's population to Seleucia (c. 305 BCE); Xiadu 100,000 -> 80,000 as Warring States fortifications were redrafted; Kaushambi falls below the leading entry0 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985).
 - **Retroactive Re-estimates / Holds**: Rhodes excluded from this point onward: its walls enclose ~440 ha but much is non-residential, and the 200,000 flat line was never supported (Fairbank; Gabrielsen); Taranto 60,000 -> displaced after Rome's submission of the city in 272 BCE
-- **Displaced by Top-10 Cap**: Rhodes 60,000 (displaced by the rank-10 cap); Kaushambi 60,000; Qufu; Shangqiu; Taranto 55,000; Memphis recovers as a Ptolemaic nome capital under the early Ptolemies, but stays under the line until it re-enters the ten at the 200 BCE anchor
+- **Displaced by Top-10 Cap**: Rhodes 60,000 (displaced by the table's cut-off); Kaushambi 60,000; Qufu; Shangqiu; Taranto 55,000; Memphis recovers as a Ptolemaic nome capital under the early Ptolemies, but stays under the line until it re-enters the table at the 200 BCE anchor
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Carthage: Lancel 1995, Hoyos 2011; Seleucia: Adams 1965.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Carthage: Lancel 1995, Hoyos 2011; Seleucia: Adams 1965.
 
 ## Sources
 

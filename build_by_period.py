@@ -16,7 +16,8 @@ import re
 import sys
 
 from audit_values import CAUSES, DP, EVENTS, cause_for, exit_note, phase_note
-from build_audited_csv import RESEARCH, SIGNED, build_trajectories, country_name, sentence, write_csv
+from build_audited_csv import (RESEARCH, SIGNED, anchor_label, build_trajectories, COMMA,
+                               country_name, sentence, write_csv)
 
 EXPLAINED = os.path.join(RESEARCH, "city_population_by_period_explained.csv")
 RANKED = {s["dp"]: {it["city"]: it for it in s["items"]} for s in DP}
@@ -53,18 +54,18 @@ def departure_clause(city, nxt, note_len):
     reads as filler; the cause stands in only where the spec left a bare name as the exit sentence.
     """
     base = city.split(" (")[0]
-    lead = f". It leaves the ten at the {nxt['start']} {nxt['era']} anchor. "
+    lead = f". No estimate follows at the {nxt['start']} {nxt['era']} anchor. "
     got = exit_note(city, nxt["dp"])
     bucket = got[1].strip() if got else ""
     cause = cause_for(city, SIGNED(nxt["start"], nxt["era"])) or ""
     reason = bucket if bucket.rstrip(".") != base and has_event(bucket) else (cause or bucket)
     if not reason:
         if got is None:
-            return (f". It leaves the ten at the {nxt['start']} {nxt['era']} anchor, which carries no "
+            return (f". No estimate follows at the {nxt['start']} {nxt['era']} anchor, which carries no "
                     f"published figure for {base} at or above the 10,000 threshold")
         reason = bucket
     if reason.rstrip(".") == base:
-        reason = f"{base} is out of the ten at that anchor with no figure published for it"
+        reason = f"{base} has no published figure at that anchor"
     room = 860 - note_len - len(lead)
     if len(reason) > room:
         # The validator forbids an ellipsis, so keep only the leading sentences that fit.
@@ -74,16 +75,36 @@ def departure_clause(city, nxt, note_len):
             if len(candidate) > max(room, 0):
                 break
             kept = candidate
-        reason = kept or f"{base} leaves the ten here."
+        reason = kept or f"{base} has no figure here."
     return lead + (reason if reason.endswith(".") else reason + ".")
 
 
-def ranked_note(city, spec):
+def add_sentence(text, extra):
+    if not extra:
+        return text
+    text = text.rstrip()
+    if text and not text.endswith("."):
+        text += "."
+    return f"{text} {extra}".strip()
+
+
+def carried_sentence(it):
+    if not it.get("is_carried"):
+        return ""
+    a, b = it["carried_from"]
+    return (f"Linear interpolation between the dated anchors {anchor_label(DP[a - 1])} and {anchor_label(DP[b - 1])}, "
+            f"not a source estimate; the published range at this anchor was "
+            f"{COMMA(it['published_low'])}\u2013{COMMA(it['published_high'])}")
+
+
+def ranked_note(city, spec, extra=""):
     year = SIGNED(spec["start"], spec["era"])
     note = phase_note(city, year)
     proxy = spec.get("proxy") or ""
     if proxy and city.split(" (")[0] in proxy:
         note = f"Within-window proxy for this column: {proxy}. {note}"
+    if extra:
+        note = add_sentence(note, extra)
     if last_ranked_dp(city) == spec["dp"]:
         if spec["dp"] == len(DP):
             note += (f". This series ends at the {spec['start']} {spec['era']} anchor: the years after it are "
@@ -98,8 +119,8 @@ def event_at(city, spec):
     return next((e for e in EVENTS.get(city, []) if e[0] == year), None)
 
 
-LEADS = ("Not yet in the ranking here", "Unranked at this anchor", "Out of the ten at this anchor",
-         "Still out of the ten at this anchor")
+LEADS = ("No estimate yet at this anchor", "No estimate at this anchor", "No estimate in this column",
+         "Still no estimate at this anchor")
 ABSENT_WORDS = ("absent", "gone", "destroyed", "abandon", "exits", "leaves", "falls out", "not yet",
                 "no longer", "never", "ended", "razed", "sacked", "conquest", "depopulated")
 
@@ -123,7 +144,9 @@ def cell(city, spec, interp):
     """(range_text, note) for one city in one period column."""
     it = RANKED[spec["dp"]].get(city)
     if it:
-        return f"{it['low']}-{it['high']}", sentence(ranked_note(city, spec))
+        extra = carried_sentence(it)
+        prefix = "~" if it.get("is_carried") else ""
+        return f"{prefix}{it['low']}-{it['high']}", sentence(ranked_note(city, spec, extra))
 
     ev = event_at(city, spec)
     if ev:
@@ -135,8 +158,8 @@ def cell(city, spec, interp):
         reason = got[1].strip()
         lead = exit_lead(city, spec, got)
         if reason.rstrip(".") == base:
-            reason = (f"{base} is listed in this row as not yet a ranked city here" if lead == LEADS[0] else
-                      f"{base} is listed in this row as staying outside the ten, with no figure published for it")
+            reason = (f"{base} is listed in this row with no estimate yet" if lead == LEADS[0] else
+                      f"{base} is listed in this row without a published figure")
         return "", sentence(f"{lead}. {reason}")
 
     year = SIGNED(spec["start"], spec["era"])
@@ -180,10 +203,10 @@ def repeats(note, why):
 def fold_lead(lead, base):
     """The subject line that replaces a reason the cause is about to state."""
     if lead == LEADS[0]:
-        return f"{lead}. {base} is not yet a ranked city here."
+        return f"{lead}. {base} is not yet in the record."
     if lead == LEADS[1]:
-        return f"{lead}. {base} is unranked at this anchor."
-    return f"{lead}. {base} is out of the ranked ten at this anchor."
+        return f"{lead}. {base} is not carried here."
+    return f"{lead}. {base} drops out here."
 
 
 def city_cells(city, interp):
@@ -191,7 +214,7 @@ def city_cells(city, interp):
     cells = [cell(city, spec, interp) for spec in DP]
     out = []
     for j, (val, note) in enumerate(cells):
-        if j and material(cells[j - 1][0], val):
+        if j:
             got = cause_for(city, SIGNED(DP[j]["start"], DP[j]["era"]))
             if got:
                 if not val and note and repeats(note, got):
@@ -289,7 +312,8 @@ def gap_report():
     interp = interpolated_index()
     out = []
     for city in cities():
-        turns = [f"{label} {kind}: {state}" for label, kind, state in turn_audit(city, interp)
+        turns = [f"{label} {kind}: {state}" for label, kind, state in
+                 turn_audit(city, city_cells(city, interp))
                  if state in ("none", "method")]
         if turns:
             out.append((city, turns))

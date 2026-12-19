@@ -186,8 +186,8 @@ for n, r in enumerate(rows[1:], 1):
 # city's fate. build_by_period.py now generates the grid from the same spec; these checks hold it.
 EXPL = os.path.join(RESEARCH, "city_population_by_period_explained.csv")
 TRJ = os.path.join(RESEARCH, "city_population_trajectories.csv")
-LEADS = ("Not yet in the ranking here", "Unranked at this anchor", "Out of the ten at this anchor",
-         "Still out of the ten at this anchor")
+LEADS = ("No estimate yet at this anchor", "No estimate at this anchor", "No estimate in this column",
+         "Still no estimate at this anchor")
 BANNED = ("estimate taken from the compiled", "compiled historical urban-population series",
           "No later published estimate appears", "the spec carries no subject sentence")
 

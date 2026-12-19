@@ -7,18 +7,18 @@
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Tokyo | Japan | 1,100,000 | 900,000–1,250,000 | Edo at the Genroku decade: Saito & Takashima add the un-surveyed samurai wards to the 1721 CE commoner survey and get 1,138,500, and Leupp's reading of the labour quarters gives roughly a million by 1700 CE, while Chandler's class-C figure of 688,000 counts only the merchant ground |
-| 2 | Beijing | China | 800,000 | 650,000–1,000,000 | the Qing capital after 1644 CE, held at the bottom of the Ming band because the fall of the city to Li Zicheng and the Manchu occupation of that year emptied wards and burned quarters; Chandler's 650,000 for 1700 is the floor of the range |
-| 3 | London | UK | 600,000 | 550,000–680,000 | the widened parish belt after the Fire: Chandler's class-C 550,000 for 1700, checked against the Bills of Mortality whose coverage had followed the suburbs beyond the City's jurisdiction |
-| 4 | Paris | France | 500,000 | 480,000–560,000 | the rolls of the Chatelet parishes and de Vries's European comparison: Chandler reads 530,000 for 1700 and the Blanchet & Biraben model gives the same order, with the Faubourg Saint-Marcel inside the built-up figure |
-| 5 | Suzhou | China | 450,000 | 300,000–650,000 | the delta manufacturing city under the Qing: Chandler's 140,000 for the walled fu against the regional reading of half a million or more for the market network, with the Kangxi-era commercial records as the middle case |
-| 6 | Osaka | Japan | 420,000 | 380,000–460,000 | the warehouse city at its eighteenth-century height: Chandler's 380,000 for 1700, with Leupp's 'well over 400,000' and the commoner surveys of the town magistrate's districts above it |
-| 7 | Hangzhou | China | 400,000 | 300,000–700,000 | Chandler's 303,000 for the walls against the delta reconstruction that had put the city near a million in the 1630s; the Qing recovery after the 1640s CE war damage is what the band tracks between those readings |
-| 8 | Constantinople | Turkey | 350,000 | 300,000–450,000 | the 1690-91 cizye registers of 62,000 non-Muslim adult men read with Toprak's 300,000-400,000 against Chandler's and Mantran's 700,000, which the household arithmetic rejects |
-| 9 | Kyoto | Japan | 350,000 | 300,000–380,000 | the Cambridge history's 350,000 for 1700 CE, down from more than 410,000 in the 1634 count, with Chandler's 350,000 for the same year agreeing |
-| 10 | Naples | Italy | 210,000 | 180,000–240,000 | the hearth and baptism series of the viceregal and then Bourbon capital: Chandler's 207,000 for 1700 sits inside Muto's account of the debate, which refuses the older million claims |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Tokyo | Japan | 1,100,000 | ±100,000 | 900,000–1,250,000 | Edo at the Genroku decade: Saito & Takashima add the un-surveyed samurai wards to the 1721 CE commoner survey and get 1,138,500, and Leupp's reading of the labour quarters gives roughly a million by 1700 CE, while Chandler's class-C figure of 688,000 counts only the merchant ground |
+| 2 | Beijing | China | 800,000 | ±100,000 | 650,000–1,000,000 | the Qing capital after 1644 CE, held at the bottom of the Ming band because the fall of the city to Li Zicheng and the Manchu occupation of that year emptied wards and burned quarters; Chandler's 650,000 for 1700 is the floor of the range |
+| 3 | London | UK | 600,000 | ±100,000 | 550,000–680,000 | the widened parish belt after the Fire: Chandler's class-C 550,000 for 1700, checked against the Bills of Mortality whose coverage had followed the suburbs beyond the City's jurisdiction |
+| 4 | Paris | France | 500,000 | ±100,000 | 480,000–560,000 | the rolls of the Chatelet parishes and de Vries's European comparison: Chandler reads 530,000 for 1700 and the Blanchet & Biraben model gives the same order, with the Faubourg Saint-Marcel inside the built-up figure |
+| 5 | Suzhou | China | 450,000 | ±100,000 | 300,000–650,000 | the delta manufacturing city under the Qing: Chandler's 140,000 for the walled fu against the regional reading of half a million or more for the market network, with the Kangxi-era commercial records as the middle case |
+| 6 | Osaka | Japan | 420,000 | ±100,000 | 380,000–460,000 | the warehouse city at its eighteenth-century height: Chandler's 380,000 for 1700, with Leupp's 'well over 400,000' and the commoner surveys of the town magistrate's districts above it |
+| 7 | Hangzhou | China | 400,000 | ±100,000 | 300,000–700,000 | Chandler's 303,000 for the walls against the delta reconstruction that had put the city near a million in the 1630s; the Qing recovery after the 1640s CE war damage is what the band tracks between those readings |
+| 8 | Constantinople | Turkey | 350,000 | ±100,000 | 300,000–450,000 | the 1690-91 cizye registers of 62,000 non-Muslim adult men read with Toprak's 300,000-400,000 against Chandler's and Mantran's 700,000, which the household arithmetic rejects |
+| 9 | Kyoto | Japan | 350,000 | ±100,000 | 300,000–380,000 | the Cambridge history's 350,000 for 1700 CE, down from more than 410,000 in the 1634 count, with Chandler's 350,000 for the same year agreeing |
+| 10 | Naples | Italy | 210,000 | ±10,000 | 180,000–240,000 | the hearth and baptism series of the viceregal and then Bourbon capital: Chandler's 207,000 for 1700 sits inside Muto's account of the debate, which refuses the older million claims |
 
 ## Rank-by-Rank Evidence
 
@@ -36,13 +36,13 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Tokyo enters as Edo, the shogunal capital whose samurai households the surveys missed; London and Paris are now counted on built-up series rather than on the walls
-- **Justified Declines / Exits**: Beijing 900,000 -> 800,000 across the 1644 CE fall of the Ming city to Li Zicheng and the Manchu occupation, held inside the previous band because no Qing count exists for the 1650s; Hangzhou 550,000 -> 400,000 on the same conquest decade, with the Kangxi recovery only partially visible in the registers; Cairo falls out of the ten below Naples: Ottoman Egypt's tax-farming economy shrank through the seventeenth century and its plague returns of the 1640s-50s emptied quarters; Guangzhou stays below the tenth at about 200,000 in 1700 CE, still recovering from the 1646-50 Qing conquest of the south and the 1661-68 coastal evacuation order.
+- **Justified Declines / Exits**: Beijing 900,000 -> 800,000 across the 1644 CE fall of the Ming city to Li Zicheng and the Manchu occupation, held inside the previous band because no Qing count exists for the 1650s; Hangzhou 550,000 -> 400,000 on the same conquest decade, with the Kangxi recovery only partially visible in the registers; Cairo falls out of the table below Naples: Ottoman Egypt's tax-farming economy shrank through the seventeenth century and its plague returns of the 1640s-50s emptied quarters; Guangzhou stays below the cut-off at about 200,000 in 1700 CE, still recovering from the 1646-50 Qing conquest of the south and the 1661-68 coastal evacuation order.
 - **Retroactive Re-estimates / Holds**: Osaka 350,000 -> 420,000 as the rice and marine-store markets of the Genroku decade peaked; Constantinople held at 350,000 through the Celali revolts, the 1651 and 1656 janissary coups and the provisioning of the Crete war; Kyoto 350,000 held on the Cambridge reading against Chandler's identical figure; Naples 210,000 held within one band as the kingdom's only primate city
-- **Displaced by Top-10 Cap**: Cairo below the tenth for the first time since it was walled in 969 CE; Guangzhou about 200,000 in the same class-C series; Venice below the tenth and losing population to the mainland terraferma towns; Kairouan, Fez, Marrakesh and Algiers with no usable count; Mexico City, Lima and Potosi, whose silver made two of them larger than any Spanish town
+- **Displaced by Top-10 Cap**: Cairo below the cut-off for the first time since it was walled in 969 CE; Guangzhou about 200,000 in the same class-C series; Venice below the cut-off and losing population to the mainland terraferma towns; Kairouan, Fez, Marrakesh and Algiers with no usable count; Mexico City, Lima and Potosi, whose silver made two of them larger than any Spanish town
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Still no census anywhere. Chandler's class-C built-up series is the frame for all ten, cross-read against the Suijinroku commoner surveys for Edo and Osaka, the Bills of Mortality for London, the parish rolls for Paris, the cizye registers for Istanbul and the Qing commercial records for the delta cities. The Tokugawa figures count a city whose warrior households were never in the surveys the compilation uses.
+Still no census anywhere. Chandler's class-C built-up series is the frame for the whole table, cross-read against the Suijinroku commoner surveys for Edo and Osaka, the Bills of Mortality for London, the parish rolls for Paris, the cizye registers for Istanbul and the Qing commercial records for the delta cities. The Tokugawa figures count a city whose warrior households were never in the surveys the compilation uses.
 
 ## Sources
 

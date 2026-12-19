@@ -1,24 +1,24 @@
 # Datapoint 13 — 400–301 BCE
 
-**Anchor Year:** 400 BCE (Proxy: 331 BCE for Alexandria's founding; c. 324 BCE for Mauryan Pataliputra) | **Confidence:** Low-to-moderate; the Chinese and Indian ranks rest on surveyed enclosure areas, the Mediterranean ones partly on texts
+**Anchor Year:** 400 BCE (Proxy: 331 BCE for Alexandria's founding; c. 324 BCE for Mauryan Pataliputra) | **Confidence:** Low-to-moderate; the Chinese and Indian entries rest on surveyed enclosure areas, the Mediterranean ones partly on texts
 **Rank 1:** Pataliputra (Patna) (India) — 200,000 | **Area / Density:** 12.0 km² / 16,667 per km²
-**Headline:** Alexandria enters the ranking with a deliberately low founding value rather than the compilation's 300,000-500,000.
+**Headline:** Alexandria enters the table with a deliberately low founding value rather than the compilation's 300,000-500,000.
 **On-screen card:** Chandragupta founds the Mauryan empire at Pataliputra as Alexander's generals carve up Egypt.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Pataliputra (Patna) | India | 200,000 | 150,000–300,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
-| 2 | Alexandria | Egypt | 200,000 | 100,000–250,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
-| 3 | Linzi | China | 200,000 | 150,000–250,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
-| 4 | Carthage | Tunisia | 120,000 | 80,000–200,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
-| 5 | Xiadu | China | 100,000 | 80,000–150,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
-| 6 | Babylon | Iraq | 100,000 | 80,000–175,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
-| 7 | Rome | Italy | 80,000 | 60,000–100,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
-| 8 | Kaushambi | India | 80,000 | 60,000–100,000 | 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000 |
-| 9 | Luoyang | China | 80,000 | 60,000–100,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 10 | Taranto | Italy | 60,000 | 40,000–80,000 | walled Tarentum ~40-90 ha; the 150,000 figure traces to Beloch-tradition army tallies |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Pataliputra (Patna) | India | 200,000 | ±100,000 | 150,000–300,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
+| 2 | Alexandria | Egypt | 200,000 | ±100,000 | 100,000–250,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
+| 3 | Linzi | China | 200,000 | ±100,000 | 150,000–250,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
+| 4 | Carthage | Tunisia | 120,000 | ±60,000 | 80,000–200,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
+| 5 | Xiadu | China | 100,000 | ±50,000 | 80,000–150,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
+| 6 | Babylon | Iraq | 100,000 | ±50,000 | 80,000–175,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
+| 7 | Rome | Italy | 80,000 | ±10,000 | 60,000–100,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
+| 8 | Kaushambi | India | 80,000 | ±10,000 | 60,000–100,000 | 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000 |
+| 9 | Luoyang | China | 80,000 | ±10,000 | 60,000–100,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 10 | Taranto | Italy | 60,000 | ±10,000 | 40,000–80,000 | walled Tarentum ~40-90 ha; the 150,000 figure traces to Beloch-tradition army tallies |
 
 ## Rank-by-Rank Evidence
 
@@ -36,13 +36,13 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Pataliputra (Mauryan capital from c. 324 BCE); Alexandria (founded 331 BCE); Taranto (Tarentum at its Magna Graecia peak)
-- **Justified Declines / Exits**: Memphis falls out of the ranking: the Ptolemaic court ruled from Alexandria and the Delta, and the old capital's residential mass is not attested at this anchor; Thebes falls out of the ranking: Ashurbanipal sacked it in 663 BCE, the Saite court then ruled from Sais and the Persian satrap from Memphis, so Karnak kept its temple economy while the administrative population went north (Hassan 1993); Babylon 175,000 -> 100,000 after Xerxes damaged the temples (484 BCE) and Seleucus I moved the regional population to Seleucia (c. 305 BCE); Veii gone: Rome took the Faliscan city in 396 BCE and its territory; Athens stays unranked here: the attested figures count Attica's adult citizens, metics and slaves rather than a walled urban footprint, so they are not comparable with this row's town estimates (Hansen 1991).
+- **Justified Declines / Exits**: Memphis falls out of the table: the Ptolemaic court ruled from Alexandria and the Delta, and the old capital's residential mass is not attested at this anchor; Thebes falls out of the table: Ashurbanipal sacked it in 663 BCE, the Saite court then ruled from Sais and the Persian satrap from Memphis, so Karnak kept its temple economy while the administrative population went north (Hassan 1993); Babylon 175,000 -> 100,000 after Xerxes damaged the temples (484 BCE) and Seleucus I moved the regional population to Seleucia (c. 305 BCE); Veii gone: Rome took the Faliscan city in 396 BCE and its territory; Athens stays outside the table here: the attested figures count Attica's adult citizens, metics and slaves rather than a walled urban footprint, so they are not comparable with this row's town estimates (Hansen 1991).
 - **Retroactive Re-estimates / Holds**: Xiadu 100,000 as Yan's northern capital; Rome 35,000 -> 80,000 through the early Republican consolidation of Latium (Cornell 1995)
 - **Displaced by Top-10 Cap**: Cerveteri; Syracuse (its claimed size rests on Diodorus' army tallies, not on any surveyed footprint); Xinzheng; Shangqiu
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Pataliputra: Erdosy 1985 and the Cambridge World History regional study; Alexandria: Fraser 1972.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Pataliputra: Erdosy 1985 and the Cambridge World History regional study; Alexandria: Fraser 1972.
 
 ## Sources
 

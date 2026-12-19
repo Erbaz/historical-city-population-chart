@@ -7,18 +7,18 @@
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Tokyo | Japan | 1,100,000 | 1,000,000–1,300,000 | Edo in the last decade before the Meiji: Saito & Takashima's reconstruction of the warrior wards gives 1,076,500 for 1804 CE, and the band runs from that to the highest contemporary reading of the domain residences |
-| 2 | Beijing | China | 1,050,000 | 900,000–1,200,000 | the Qing capital after the White Lotus war of 1796-1804 CE was over: Chandler's 1,100,000 for 1800 against the Cao and Xu reconstructions near 987,000, with the banner garrison counted from Elliott-Campbell-Lee's national figure |
-| 3 | London | UK | 950,000 | 861,000–1,000,000 | Chandler's class-C 861,000 for 1800 against the first national enumeration of that same year; the parish and rate books of the West Riding estates carry the growth between them |
-| 4 | Guangzhou | China | 700,000 | 500,000–800,000 | Canton under the Cohong monopoly of 1757 CE, which routed every European charter through one port: Chandler's 800,000 for 1800 includes the outside-the-wall factories and the river-front shops, the delta reading supplies the floor |
-| 5 | Paris | France | 600,000 | 547,000–650,000 | Chandler's 547,000 for 1800 with the Seine-department rolls above it: the Revolutionary war and the emigration had checked the city before the Napoleonic administration rebuilt it |
-| 6 | Suzhou | China | 550,000 | 300,000–800,000 | Chandler's 243,000 for the walled fu against Cao's reading of half a million and more for the textile market network at its Qianlong-era height; the point value sits between the two |
-| 7 | Hangzhou | China | 450,000 | 340,000–700,000 | Chandler's 387,000 for 1800 with the delta reconstruction above it, the city having recovered the silk and canal trades it lost in the 1640s |
-| 8 | Constantinople | Turkey | 450,000 | 400,000–600,000 | Chandler's 570,000 for 1800 read down against the register-based ceiling of 300,000-400,000 for the seventeenth century, with the Nizam-i Cedid and Selim III years between them; the city's counted population was falling by the 1807 CE janissary revolt |
-| 9 | Naples | Italy | 430,000 | 400,000–470,000 | Chandler's 430,000 for 1800 inside Muto's account of the series, with the French decade of 1806-15 CE producing the first usable administrative counts in southern Italy |
-| 10 | Osaka | Japan | 400,000 | 383,000–450,000 | Chandler's 383,000 for 1800 against the commoner surveys, which show a city checked by the 1782-88 Tenmei famines and the mint and fire magistrates of the 1790s |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Tokyo | Japan | 1,100,000 | ±100,000 | 1,000,000–1,300,000 | Edo in the last decade before the Meiji: Saito & Takashima's reconstruction of the warrior wards gives 1,076,500 for 1804 CE, and the band runs from that to the highest contemporary reading of the domain residences |
+| 2 | Beijing | China | 1,050,000 | ±100,000 | 900,000–1,200,000 | the Qing capital after the White Lotus war of 1796-1804 CE was over: Chandler's 1,100,000 for 1800 against the Cao and Xu reconstructions near 987,000, with the banner garrison counted from Elliott-Campbell-Lee's national figure |
+| 3 | London | UK | 950,000 | ±100,000 | 861,000–1,000,000 | Chandler's class-C 861,000 for 1800 against the first national enumeration of that same year; the parish and rate books of the West Riding estates carry the growth between them |
+| 4 | Guangzhou | China | 700,000 | ±100,000 | 500,000–800,000 | Canton under the Cohong monopoly of 1757 CE, which routed every European charter through one port: Chandler's 800,000 for 1800 includes the outside-the-wall factories and the river-front shops, the delta reading supplies the floor |
+| 5 | Paris | France | 600,000 | ±100,000 | 547,000–650,000 | Chandler's 547,000 for 1800 with the Seine-department rolls above it: the Revolutionary war and the emigration had checked the city before the Napoleonic administration rebuilt it |
+| 6 | Suzhou | China | 550,000 | ±100,000 | 300,000–800,000 | Chandler's 243,000 for the walled fu against Cao's reading of half a million and more for the textile market network at its Qianlong-era height; the point value sits between the two |
+| 7 | Hangzhou | China | 450,000 | ±100,000 | 340,000–700,000 | Chandler's 387,000 for 1800 with the delta reconstruction above it, the city having recovered the silk and canal trades it lost in the 1640s |
+| 8 | Constantinople | Turkey | 450,000 | ±100,000 | 400,000–600,000 | Chandler's 570,000 for 1800 read down against the register-based ceiling of 300,000-400,000 for the seventeenth century, with the Nizam-i Cedid and Selim III years between them; the city's counted population was falling by the 1807 CE janissary revolt |
+| 9 | Naples | Italy | 430,000 | ±100,000 | 400,000–470,000 | Chandler's 430,000 for 1800 inside Muto's account of the series, with the French decade of 1806-15 CE producing the first usable administrative counts in southern Italy |
+| 10 | Osaka | Japan | 400,000 | ±100,000 | 383,000–450,000 | Chandler's 383,000 for 1800 against the commoner surveys, which show a city checked by the 1782-88 Tenmei famines and the mint and fire magistrates of the 1790s |
 
 ## Rank-by-Rank Evidence
 
@@ -35,10 +35,10 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Guangzhou returns to the ten on the Cohong monopoly's single-port trade
-- **Justified Declines / Exits**: Kyoto 350,000 -> 377,000 in Chandler's own series but below the tenth in 1800 CE as Naples and Osaka pass it; the court stayed there until 1868 CE and the city is inside the modern Kansai measure that this series carries under Osaka; Constantinople 350,000 -> 450,000 through the provisioning boom of the wars, then checked by the plague of 1808-13 CE and the janissary revolt of 1807.
+- **Rises / New Entrants**: Guangzhou returns to the table on the Cohong monopoly's single-port trade
+- **Justified Declines / Exits**: Kyoto 350,000 -> 377,000 in Chandler's own series but below the cut-off in 1800 CE as Naples and Osaka pass it; the court stayed there until 1868 CE and the city is inside the modern Kansai measure that this series carries under Osaka; Constantinople 350,000 -> 450,000 through the provisioning boom of the wars, then checked by the plague of 1808-13 CE and the janissary revolt of 1807.
 - **Retroactive Re-estimates / Holds**: Tokyo 1,100,000 held across the decade on the 1804 CE reconstruction; Beijing 800,000 -> 1,050,000 on the eighteenth-century population boom, the Canton trade's silver and the completion of the garrison and temple city; Paris 500,000 -> 600,000 and Suzhou 450,000 -> 550,000 inside the bands their two readings allow; London 600,000 -> 950,000 on the war-grain and dock-building decades, the first doubling this series records for a European city
-- **Displaced by Top-10 Cap**: Cairo at Chandler's 186,000 for 1800, still below the tenth as Muhammad Ali's army and mills concentrated the country's growth there a decade later; Venice at 146,000 under the French and Austrian administrations; Mexico City, whose 128,000 in 1800 makes it the largest city of the Americas outside China's counting; Potosi down to 15,000 after the mint, the mines and the independence wars of 1810 CE; Seoul, still inside the Joseon walls and short of 200,000
+- **Displaced by Top-10 Cap**: Cairo at Chandler's 186,000 for 1800, still below the cut-off as Muhammad Ali's army and mills concentrated the country's growth there a decade later; Venice at 146,000 under the French and Austrian administrations; Mexico City, whose 128,000 in 1800 makes it the largest city of the Americas outside China's counting; Potosi down to 15,000 after the mint, the mines and the independence wars of 1810 CE; Seoul, still inside the Joseon walls and short of 200,000
 
 ## Row-level basis (CSV `population_estimate_basis`)
 

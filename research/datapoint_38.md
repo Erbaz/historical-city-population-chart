@@ -2,23 +2,23 @@
 
 **Anchor Year:** 2000 CE (Proxy: None) | **Confidence:** High: every figure and area is machine-read from one official table, with the two series' definitions printed beside them
 **Rank 1:** Tokyo (Japan) — 30,303,000 | **Area / Density:** 1285.45 km² / 23,574 per km²
-**Headline:** The built-up satellite boundary of the UN's DEGURBA series puts Jakarta, Guangzhou, Seoul, Dhaka and Mexico City into the ten and leaves New York, London, Paris and Berlin out of it - not because they shrank but because their low-density sprawl does not fill a contiguous footprint.
-**On-screen card:** Asia takes the ten: in 2000, eight of the world's ten largest cities are outside Europe and North America.
+**Headline:** The built-up satellite boundary of the UN's DEGURBA series puts Jakarta, Guangzhou, Seoul, Dhaka and Mexico City into the table and leaves New York, London, Paris and Berlin out of it - not because they shrank but because their low-density sprawl does not fill a contiguous footprint.
+**On-screen card:** Asia dominates the list: in 2000, eight of the world's largest cities are outside Europe and North America.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Tokyo | Japan | 30,303,000 | 30,000,000–31,000,000 | File 19 of the UN's 2025 revision, which restates every agglomeration on a contiguous DEGURBA built-up footprint: Tokyo 30,303 thousand for 2000, on a land area of 4,923 km2 of which 1,285.45 km2 is built-up. This is a different boundary again from File 11a's 1950 entry |
-| 2 | Jakarta | Indonesia | 25,592,000 | 25,000,000–26,500,000 | File 19's 2000 figure of 25,592 thousand on 3,965 km2 of land and 806.72 km2 built-up: Jabodetabek's contiguous grid, which the 2025 revision places above every city except Tokyo |
-| 3 | Guangzhou | China | 18,970,000 | 18,500,000–19,500,000 | File 19's 2000 figure of 18,970 thousand printed for the Guangzhou agglomeration on 3,442 km2 of land and 608.06 km2 built-up, which is the Pearl Delta conurbation rather than the municipality alone |
-| 4 | Seoul | South Korea | 18,963,000 | 18,500,000–19,500,000 | File 19's 2000 figure of 18,963 thousand on 1,792 km2 of land and 343.77 km2 built-up: the capital and the Gyeonggi bedroom cities of Inchon, Suwon and Bundang counted as one footprint |
-| 5 | Kolkata | India | 18,355,000 | 18,000,000–19,000,000 | File 19's 2000 figure of 18,355 thousand on 1,783 km2 of land and 251.57 km2 built-up, which is the Howrah-and-suburb agglomeration rather than the corporation count of the same decade |
-| 6 | Delhi | India | 17,969,000 | 17,500,000–18,500,000 | File 19's 2000 figure of 17,969 thousand on 1,558 km2 of land and 389.34 km2 built-up; the row is labelled New Delhi in that file but it is the whole National Capital Territory agglomeration, which is the trajectory this series carries under Delhi |
-| 7 | Manila | Philippines | 17,799,000 | 17,300,000–18,300,000 | File 19's 2000 figure of 17,799 thousand on 2,052 km2 of land and 354.19 km2 built-up, the Metro Manila-plus-Rizal footprint rather than the 1,600-hectare walled Intramuros city |
-| 8 | Mexico City | Mexico | 17,598,000 | 17,000,000–18,000,000 | File 19's 2000 figure of 17,598 thousand on 1,913 km2 of land and 536.64 km2 built-up: the Federal District and the Estado de Mexico municipalities that the 1940 CE master plan let spill across the basin |
-| 9 | Dhaka | Bangladesh | 17,435,000 | 17,000,000–18,000,000 | File 19's 2000 figure of 17,435 thousand on 2,547 km2 of land and 194.09 km2 built-up, the smallest built-up footprint of any city in the ten, which makes it the densest row in this table |
-| 10 | São Paulo | Brazil | 16,702,000 | 16,300,000–17,200,000 | File 19's 2000 figure of 16,702 thousand on 1,937 km2 of land and 566.07 km2 built-up, the Paulista agglomeration carried under the accented canonical name this reference file uses |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Tokyo | Japan | 30,303,000 | ±1,000,000 | 30,000,000–31,000,000 | File 19 of the UN's 2025 revision, which restates every agglomeration on a contiguous DEGURBA built-up footprint: Tokyo 30,303 thousand for 2000, on a land area of 4,923 km2 of which 1,285.45 km2 is built-up. This is a different boundary again from File 11a's 1950 entry |
+| 2 | Jakarta | Indonesia | 25,592,000 | ±1,000,000 | 25,000,000–26,500,000 | File 19's 2000 figure of 25,592 thousand on 3,965 km2 of land and 806.72 km2 built-up: Jabodetabek's contiguous grid, which the 2025 revision places above every city except Tokyo |
+| 3 | Guangzhou | China | 18,970,000 | ±1,000,000 | 18,500,000–19,500,000 | File 19's 2000 figure of 18,970 thousand printed for the Guangzhou agglomeration on 3,442 km2 of land and 608.06 km2 built-up, which is the Pearl Delta conurbation rather than the municipality alone |
+| 4 | Seoul | South Korea | 18,963,000 | ±1,000,000 | 18,500,000–19,500,000 | File 19's 2000 figure of 18,963 thousand on 1,792 km2 of land and 343.77 km2 built-up: the capital and the Gyeonggi bedroom cities of Inchon, Suwon and Bundang counted as one footprint |
+| 5 | Kolkata | India | 18,355,000 | ±1,000,000 | 18,000,000–19,000,000 | File 19's 2000 figure of 18,355 thousand on 1,783 km2 of land and 251.57 km2 built-up, which is the Howrah-and-suburb agglomeration rather than the corporation count of the same decade |
+| 6 | Delhi | India | 17,969,000 | ±1,000,000 | 17,500,000–18,500,000 | File 19's 2000 figure of 17,969 thousand on 1,558 km2 of land and 389.34 km2 built-up; the row is labelled New Delhi in that file but it is the whole National Capital Territory agglomeration, which is the trajectory this series carries under Delhi |
+| 7 | Manila | Philippines | 17,799,000 | ±1,000,000 | 17,300,000–18,300,000 | File 19's 2000 figure of 17,799 thousand on 2,052 km2 of land and 354.19 km2 built-up, the Metro Manila-plus-Rizal footprint rather than the 1,600-hectare walled Intramuros city |
+| 8 | Mexico City | Mexico | 17,598,000 | ±1,000,000 | 17,000,000–18,000,000 | File 19's 2000 figure of 17,598 thousand on 1,913 km2 of land and 536.64 km2 built-up: the Federal District and the Estado de Mexico municipalities that the 1940 CE master plan let spill across the basin |
+| 9 | Dhaka | Bangladesh | 17,435,000 | ±1,000,000 | 17,000,000–18,000,000 | File 19's 2000 figure of 17,435 thousand on 2,547 km2 of land and 194.09 km2 built-up, the smallest built-up footprint of any city in the table, which makes it the densest row in this table |
+| 10 | São Paulo | Brazil | 16,702,000 | ±1,000,000 | 16,300,000–17,200,000 | File 19's 2000 figure of 16,702 thousand on 1,937 km2 of land and 566.07 km2 built-up, the Paulista agglomeration carried under the accented canonical name this reference file uses |
 
 ## Rank-by-Rank Evidence
 
@@ -35,14 +35,14 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Jakarta, Seoul, Delhi, Manila, Dhaka and São Paulo enter the ten for the first time; Guangzhou returns to the ten for the first time since the Canton system ended in 1842 CE
+- **Rises / New Entrants**: Jakarta, Seoul, Delhi, Manila, Dhaka and São Paulo enter the table for the first time; Guangzhou returns to the table for the first time since the Canton system ended in 1842 CE
 - **Justified Declines / Exits**: none — no city falls without a dated event in this row
 - **Retroactive Re-estimates / Holds**: Jakarta 25,592 thousand at this anchor and 41,914 thousand by 2025, the fastest doubling the series records, held here on the 2000 print rather than on any later restatement; Tokyo 30,303 thousand here and 33,413 thousand by 2025: Japan's national population peaked in 2008 CE and the city has grown only by taking the country's young people; Kolkata 4,604,000 -> 18,355,000 across the two anchors on the delta's settlement growth, with West Bengal's industrial licensing keeping the factories from the city's own land; Delhi 17,969 thousand and Mumbai 15,953 thousand in the same table, the two Indian cases the UN series separates most from their municipal counts
-- **Displaced by Top-10 Cap**: Cairo at 15,677 thousand in the same table, twelfth, and the city that returns to the ten at the next anchor as Greater Cairo's built-up grid filled the desert new towns; Mumbai 15,953 thousand, eleventh in the same table, Osaka 14,488 thousand thirteenth and Shanghai 14,035 thousand fourteenth; Beijing 9,635 thousand, which the household-registration system kept below its own municipal boundary; Lagos, Kinshasa and Karachi, which are the fastest-growing cities on the continent but are not yet in the ten at this anchor; Istanbul 10,634 thousand, whose trajectory this series carries under Constantinople to 1900
+- **Displaced by Top-10 Cap**: Cairo at 15,677 thousand in the same table, below the cut-off, and the city that returns to the table at the next anchor as Greater Cairo's built-up grid filled the desert new towns; Mumbai 15,953 thousand, Osaka 14,488 thousand and Shanghai 14,035 thousand, all below the cut-off in the same table; Beijing 9,635 thousand, which the household-registration system kept below its own municipal boundary; Lagos, Kinshasa and Karachi, which are the fastest-growing cities on the continent but are not yet in the table at this anchor; Istanbul 10,634 thousand, whose trajectory this series carries under Constantinople to 1900
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-The second definition break. These figures are File 19 of the UN's 2025 revision, which redraws every city on the ESA-CCI built-up grid: the same city is therefore a different area here than in File 11a's 1950 column, and North American and European cases in particular come out far smaller than the older agglomeration series, whose rows were drawn on successive administrative units. New York is labelled New York City here but New York-Newark in 1950, and Osaka's 1950 row was the four-city Kinki area. The ranking change at this anchor is a boundary change as much as a demographic one, and both are stated.
+The second definition break. These figures are File 19 of the UN's 2025 revision, which redraws every city on the ESA-CCI built-up grid: the same city is therefore a different area here than in File 11a's 1950 column, and North American and European cases in particular come out far smaller than the older agglomeration series, whose rows were drawn on successive administrative units. New York is labelled New York City here but New York-Newark in 1950, and Osaka's 1950 row was the four-city Kinki area. The change at this anchor is a boundary change as much as a demographic one, and both are stated.
 
 ## Sources
 

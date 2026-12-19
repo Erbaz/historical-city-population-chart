@@ -1,40 +1,33 @@
 # Kannauj (India)
 
-**Ranked at** 6 of 39 anchors, 600 CE to 1100 CE
-**Peak band in this series** 100,000-250,000 at 800 CE
-**Leaves the ten at** 1200 CE
+**Anchors** 6 of 39, 600 CE to 1100 CE
+**Peak band** 100,000-250,000 at 800 CE
 **How the estimate is made** Kanyakubja rises under Harsha (606-647 CE); no register survives
 
 ## The arc
 
-Kanyakubja, Kannauj, rises with Harsha, who made it one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, his guest, describes a city of fine brickwork, gardens and monasteries. It returns at the end of the series as the prize of the tripartite struggle between the Pratiharas, Palas and Rashtrakutas, ranked 2 at 900 CE with 100,000-250,000 - a city whose importance is political geography, the crossing of the Ganges-Jumna doab trade, rather than any single building programme.
+Kanyakubja, Kannauj, rises with Harsha, who made it one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, his guest, describes a city of fine brickwork, gardens and monasteries. It returns at the end of the series as the prize of the tripartite struggle between the Pratiharas, Palas and Rashtrakutas, among the largest in the table at 900 CE with 100,000-250,000 - a city whose importance is political geography, the crossing of the Ganges-Jumna doab trade, rather than any single building programme.
 
 ## Anchor by anchor
 
-- **600 CE** - rank 8, 30,000-80,000. Within-window proxy for this column: 605 CE for Sui Luoyang; 589 CE for Jiankang's destruction; 606 CE for Harsha's accession at Kannauj. Kanyakubja rises under Harsha (606-647 CE); no register survives.
-- **700 CE** - rank 3, 80,000-200,000. Kanyakubja rises under Harsha (606-647 CE); no register survives. What happened: Harsha made Kanyakubja one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, a guest there in 636 CE, counted ~10 Buddhist monasteries, 100 Hindu temples and a dense, wealthy citizenry (Xuanzang, trans. Beal 1884).
-- **800 CE** - rank 4, 100,000-250,000. Kanyakubja rises under Harsha (606-647 CE); no register survives.
-- **900 CE** - rank 2, 100,000-250,000. Kanyakubja rises under Harsha (606-647 CE); no register survives.
-- **1000 CE** - rank 7, 100,000-250,000. Kanyakubja rises under Harsha (606-647 CE); no register survives.
-- **1100 CE** - rank 8, 80,000-200,000. Kanyakubja rises under Harsha (606-647 CE); no register survives. It leaves the ten at the 1200 CE anchor. Kannauj gone: the Ghurids took and sacked the city in 1192-94 CE, and the Muslim governors of the Ganga-Yamuna doab made Lahore and then Delhi their seats instead of Kanauj (the Chand and Kalhana chronicles as read in the Cambridge histories).
+- **600 CE** - 30,000-80,000. Within-window proxy for this column: 605 CE for Sui Luoyang; 589 CE for Jiankang's destruction; 606 CE for Harsha's accession at Kannauj. Kanyakubja rises under Harsha (606-647 CE); no register survives.
+- **700 CE** - 80,000-200,000. Kanyakubja rises under Harsha (606-647 CE); no register survives. What happened: Harsha made Kanyakubja one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, a guest there in 636 CE, counted ~10 Buddhist monasteries, 100 Hindu temples and a dense, wealthy citizenry (Xuanzang, trans. Beal 1884).
+- **800 CE, 900 CE, 1000 CE** - 100,000-250,000. Kanyakubja rises under Harsha (606-647 CE); no register survives.
+- **1100 CE** - 80,000-200,000. Kanyakubja rises under Harsha (606-647 CE); no register survives. No estimate follows at the 1200 CE anchor. Kannauj gone: the Ghurids took and sacked the city in 1192-94 CE, and the Muslim governors of the Ganga-Yamuna doab made Lahore and then Delhi their seats instead of Kanauj (the Chand and Kalhana chronicles as read in the Cambridge histories).
 
-## Columns left blank
+## Columns without a figure
 
-- **1200 CE** - Out of the ten at this anchor. Kannauj is out of the ranked ten at this anchor. What happened: The Ghurids took and sacked Kannauj in 1192-1194 CE, and the new governors of the Ganga-Yamuna doab made Lahore and then Delhi their bases, so the Pratihara capital left the urban system.
+- **1200 CE** - No estimate in this column. Kannauj drops out here. What happened: The Ghurids took and sacked Kannauj in 1192-1194 CE, and the new governors of the Ganga-Yamuna doab made Lahore and then Delhi their bases, so the Pratihara capital left the urban system.
 
-## Turns in the series
+## Material changes
 
 - **700 CE, rises** (30,000 to 80,000 -> 80,000 to 200,000): Harsha made Kanyakubja one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, a guest there in 636 CE, counted ~10 Buddhist monasteries, 100 Hindu temples and a dense, wealthy citizenry (Xuanzang, trans. Beal 1884).
-- **1200 CE, leaves the ten** (80,000 to 200,000 -> outside the ten): The Ghurids took and sacked Kannauj in 1192-1194 CE, and the new governors of the Ganga-Yamuna doab made Lahore and then Delhi their bases, so the Pratihara capital left the urban system.
+- **1200 CE, figure ends** (80,000 to 200,000 -> no figure): The Ghurids took and sacked Kannauj in 1192-1194 CE, and the new governors of the Ganga-Yamuna doab made Lahore and then Delhi their bases, so the Pratihara capital left the urban system.
 
-## Named in the ranking as a neighbour of the ten (1 anchors)
+## Named in the anchor notes (1)
 
 - **500 CE** - Kannauj (Kanyakubja is not a royal seat until Harsha takes it c. 606 CE)
 
 ## Sources
 
 - Sharma 1987, Urban Decay in India (c. 300-1000) (Munshiram Manoharlal)
-
----
-
-Generated by `build_city_notes.py` from `audit_values.py`; the evidence and cause prose is the text in `city_population_by_period_explained.csv`. Datapoint notes: `research/datapoint_XX.md`.

@@ -1,14 +1,14 @@
 """Regenerates the per-city research folder: research/cities/<City>.md plus INDEX.md
 
-Every city that carries data in the spec - those that reach the ten and those surveyed only as
-neighbours of the ranking - gets a file with the same five parts:
+Every city that carries data in the spec - those with an anchor figure and those surveyed only in the
+notes around the figures - gets a file with the same five parts:
 
-  * the ledger line: country, ranked span, peak, rank-1 anchors, where it leaves the ten
+  * the ledger line: country, anchor span, peak band, and the anchors where the city led the record
   * the arc: a written historical narrative from city_arcs.ARCS
   * the anchor-by-anchor record, one line per column that carries a figure, whose evidence prose is
     taken verbatim from build_by_period.city_cells(), i.e. from the explained grid itself; consecutive
-    anchors that repeat the same rank, band and evidence are folded into one line
-  * the turns: every material change and every departure, with the cause sentence attached
+    anchors that repeat the same band and evidence are folded into one line
+  * the material changes: every recorded rise, fall and gap, with the cause sentence attached
   * the sources: every reference the city's rows and the spec cite, resolved through audit_refs
 
 INDEX.md collects the same ledger lines for the whole roster. Because the dossiers come from the
@@ -46,7 +46,7 @@ def slug(city):
 
 
 def unranked_as(city):
-    """Where the spec lists the city as a neighbour that stays outside the ten."""
+    """Where the spec names the city in the notes beside the figures."""
     out = []
     for spec in DP:
         for entry in spec.get("unranked", []):
@@ -56,8 +56,9 @@ def unranked_as(city):
 
 
 def stats(city, cells):
-    """Span, peak, rank-1 anchors and departures, from the same cells the grid publishes."""
-    anchors = [(DP[j], v) for j, (v, _) in enumerate(cells) if v and not v.startswith("~")]
+    """Span, peak, leading anchors and gaps, from the same cells the grid publishes."""
+    anchors = [(DP[j], v) for j, (v, _) in enumerate(cells)
+               if v and (not v.startswith("~") or city in RANKED[DP[j]["dp"]])]
     ranked = [(spec, v) for spec, v in anchors if city in RANKED[spec["dp"]]]
     proxy = [spec for spec, v in anchors if city not in RANKED[spec["dp"]]]
     out = {"ranked": ranked, "proxy": len(proxy), "never": not ranked, "rank1": [],
@@ -66,7 +67,7 @@ def stats(city, cells):
         return out
     out["first"], out["last"] = label(ranked[0][0]), label(ranked[-1][0])
     out["low"], out["high"], where = max(
-        [(int(v.split("-")[0]), int(v.split("-")[1]), spec) for spec, v in ranked],
+        [(int(v.lstrip("~").split("-")[0]), int(v.lstrip("~").split("-")[1]), spec) for spec, v in ranked],
         key=lambda x: (x[0], x[1]))
     out["peak"] = label(where)
     out["rank1"] = [label(s) for s, _ in ranked if s["items"][0]["city"] == city]
@@ -77,30 +78,28 @@ def stats(city, cells):
 def ledger(city, st):
     """The bold header lines under a dossier title."""
     if st["never"]:
-        return [f"**Status:** never inside the ten at these {len(DP)} anchors - the spec carries it as a "
-                f"neighbour of the ranking, and the reasons are in the sections below."]
-    lines = [f"**Ranked at** {len(st['ranked'])} of {len(DP)} anchors, {st['first']} to {st['last']}"
-             + (f"; held at {st['proxy']} further dated figures" if st["proxy"] else ""),
-             f"**Peak band in this series** {COMMA(st['low'])}-{COMMA(st['high'])} at {st['peak']}"]
+        return [f"**Anchors** none of the {len(DP)} carries a published estimate for this city; it is "
+                f"named in the notes around the figures."]
+    lines = [f"**Anchors** {len(st['ranked'])} of {len(DP)}, {st['first']} to {st['last']}"
+             + (f"; {st['proxy']} further dated figures" if st["proxy"] else ""),
+             f"**Peak band** {COMMA(st['low'])}-{COMMA(st['high'])} at {st['peak']}"]
     if st["rank1"]:
-        lines.append("**Rank 1 at** " + ", ".join(st["rank1"]))
-    if st["exits"]:
-        lines.append("**Leaves the ten at** " + ", ".join(st["exits"]))
+        lines.append("**Largest at** " + ", ".join(st["rank1"]))
     return lines
 
 
 def block(city, spec, value, note, rank_of):
-    """One line for one anchored figure: rank or kind, band, evidence, cause if it has one."""
+    """One line for one anchored figure: band, evidence, cause if it has one."""
     lo, hi = value.lstrip("~").split("-")
     band = f"{COMMA(lo)}-{COMMA(hi)}"
     if city in RANKED[spec["dp"]]:
-        what = f"rank {rank_of[spec['dp']][city]}"
+        head = band
     elif value.startswith("~"):
-        what = "interpolated figure, not a source estimate"
+        head = f"interpolated figure, {band}"
     else:
-        what = "dated in-window figure, not an anchor"
+        head = f"dated in-window figure, not an anchor, {band}"
     ev, cause = note.split(SPLIT, 1) if SPLIT in note else (note, None)
-    text = f"{what}, {band}. {ev.strip()}".rstrip()
+    text = f"{head}. {ev.strip()}".rstrip()
     if cause:
         text += f"{SPLIT}{cause.strip()}"
     return text, cause
@@ -109,8 +108,8 @@ def block(city, spec, value, note, rank_of):
 def anchor_lines(city, cells, rank_of):
     """The anchor-by-anchor section: one line per figure, identical consecutive figures merged.
 
-    A city ranked at forty anchors needs this section compact to stay under the line limit, and a
-    run of anchors carrying the same rank, band and evidence says nothing new after the first one.
+    A city carried at forty anchors needs this section compact to stay under the line limit, and a
+    run of anchors carrying the same band and evidence says nothing new after the first one.
     Causes are keyed to a year, so a cell that carries one is never folded into the line above it.
     """
     out = []
@@ -126,7 +125,7 @@ def anchor_lines(city, cells, rank_of):
 
 
 def turns(city, cells):
-    """Material changes and departures, each with the cause the grid carries."""
+    """Recorded rises, falls and gaps, each with the cause the grid carries."""
     out = []
 
     def band(v):
@@ -138,13 +137,13 @@ def turns(city, cells):
             continue
         prev = cells[j - 1][0]
         cause = note.split(SPLIT, 1)[1].strip()
-        what = ("leaves the ten" if not value else
-                "enters or returns" if not prev else
+        what = ("figure ends" if not value else
+                "figure begins" if not prev else
                 "falls" if int(value.lstrip("~").split("-")[0]) < int(prev.lstrip("~").split("-")[0])
                 else "rises")
         out.append(f"- **{label(DP[j])}, {what}** "
                    f"({'-' if not prev else band(prev)}"
-                   f" -> {band(value) if value else 'outside the ten'}): {cause}")
+                   f" -> {band(value) if value else 'no figure'}): {cause}")
     return out
 
 
@@ -168,29 +167,25 @@ def build_note(city, cells, st):
     if any(v for v, _ in cells):
         out += ["## Anchor by anchor", ""] + anchor_lines(city, cells, rank_of) + [""]
     outside = [(DP[j], note) for j, (value, note) in enumerate(cells)
-               if not value and note and not note.startswith("Not yet in the ranking here")]
+               if not value and note and not note.startswith("No estimate yet")]
     if outside:
-        out += ["## Columns left blank", ""]
+        out += ["## Columns without a figure", ""]
         for spec, note in outside:
             out.append(f"- **{label(spec)}** - {note.strip()}")
         out.append("")
     ms = turns(city, cells)
     if ms:
-        out += ["## Turns in the series", ""] + ms + [""]
+        out += ["## Material changes", ""] + ms + [""]
     un = unranked_as(city)
     if un:
-        out += [f"## Named in the ranking as a neighbour of the ten ({len(un)} anchors)", ""]
+        out += [f"## Named in the anchor notes ({len(un)})", ""]
         out += [f"- **{lab}** - {entry}" for lab, entry in un] + [""]
-    out += ["## Sources", ""] + [f"- {s}" for s in sources(city)] + ["",
-            "---", "",
-            f"Generated by `build_city_notes.py` from `audit_values.py`; the evidence and cause prose "
-            f"is the text in `city_population_by_period_explained.csv`. "
-            f"Datapoint notes: `research/datapoint_XX.md`.", ""]
+    out += ["## Sources", ""] + [f"- {s}" for s in sources(city)] + [""]
     return "\n".join(out)
 
 
 def roster():
-    """Ranked cities first (appearance order), then the surveyed neighbours."""
+    """Cities with an anchor figure first (appearance order), then those surveyed in the notes."""
     return cities() + sorted(set(META) - set(cities()))
 
 
@@ -208,28 +203,28 @@ def notes():
 
 
 def index(rows):
-    """research/cities/INDEX.md: the roster with its span, peak and rank-1 anchors."""
+    """research/cities/INDEX.md: the roster with its span, peak band and sources."""
     ranked = [(c, st) for c, st in rows if not st["never"]]
     rest = [(c, st) for c, st in rows if st["never"]]
     out = [f"# City dossiers ({len(rows)})", "",
-           "One file per city in `audit_values.py`: the arc, the anchor-by-anchor record, the blank"
-           " columns with their reasons, and the sources. Written by `build_city_notes.py`, so the"
+           "One file per city in `audit_values.py`: the arc, the anchor-by-anchor record, the"
+           " columns without a figure and why, and the sources. Written by `build_city_notes.py`, so the"
            " figures and prose are the ones in the CSV, not a paraphrase of them.", "",
-           "## Cities that reach the ten", "",
-           "| city | country | anchors | span | peak band | rank 1 at |", "| :-- | :-- | --: |"
-           " :-- | :-- | :-- |"]
+           "## Cities with an anchor figure", "",
+           "| city | country | anchors | span | peak band |", "| :-- | :-- | --: |"
+           " :-- | :-- |"]
     for city, st in ranked:
         out.append(f"| [{city}]({slug(city)}.md) | {country_name(city)} | {len(st['ranked'])} "
                    f"| {st['first']} - {st['last']} | {COMMA(st['low'])}-{COMMA(st['high'])} at"
-                   f" {st['peak']} | {', '.join(st['rank1']) or '-'} |")
-    out += ["", "## Surveyed, but never inside the ten at these anchors", ""]
+                   f" {st['peak']} |")
+    out += ["", "## Surveyed without an anchor figure", ""]
     for city, st in rest:
         mentions = len(unranked_as(city))
-        how = (f"named as a neighbour of the ten in {mentions} row notes" if mentions else
+        how = (f"named in the anchor notes at {mentions} anchor{'s' if mentions != 1 else ''}" if mentions else
                "kept in the reference material only, with no anchor figure to place")
         out.append(f"- [{city}]({slug(city)}.md) ({country_name(city)}) - {how}; the dossier says what"
                    " the sources do and do not establish")
-    out += ["", "---", "", "Datapoint notes: `research/datapoint_XX.md`. Grids: the CSVs beside this"
+    out += ["", "Datapoint notes: `research/datapoint_XX.md`. Grids: the CSVs beside this"
             " folder. Reference library: `../specialist_population_sources.md` and"
             " `../research_shopping_list.md`.", ""]
     return "\n".join(out)

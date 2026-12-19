@@ -1,23 +1,23 @@
 # Datapoint 10 — 1000–801 BCE
 
 **Anchor Year:** 1000 BCE (Proxy: None) | **Confidence:** Low; this is the dataset's least documented century, with no registers and few excavated town plans
-**Rank 1:** Babylon (Iraq) — 50,000 | **Area / Density:** 8.5 km² / 5,882 per km²
-**Headline:** Five ranked cities instead of ten is a deliberate result - trailing ranks are left blank rather than padded with guesses.
-**On-screen card:** Kassite rule ends; Aramaean and Sutaean groups settle the Babylonian countryside, the old Sumerian temple cities shrink to their mounds, and Babylon endures as the region's great centre.
+**Rank 1:** Babylon (Iraq) — 55,000 | **Area / Density:** 8.5 km² / 6,471 per km²
+**Headline:** Five published figures instead of ten is a deliberate result - the missing entries are left blank rather than padded with guesses.
+**On-screen card:** After the Bronze Age collapse, Sumerian city populations disperse into smaller towns while Babylon strengthens.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Babylon | Iraq | 50,000 | 30,000–70,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
-| 2 | Thebes | Egypt | 50,000 | 30,000–60,000 | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
-| 3 | Memphis | Egypt | 40,000 | 30,000–50,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
-| 4 | Luoyang | China | 30,000 | 20,000–50,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 5 | San Lorenzo | Mexico | 13,000 | 10,000–15,000 | San Lorenzo Tenochtitlan at its Formative apogee: the excavated terraced platform complex and its lower town, sized by house-count models over the surveyed occupation (Hirth & Cyphers 2020). The depopulation of the heartland belongs to the following phase, not to these cells |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Babylon | Iraq | ~55,000 | ±10,000 | ~35,000–70,000 (published 30,000–70,000) | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
+| 2 | Thebes | Egypt | 50,000 | ±10,000 | 30,000–60,000 | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
+| 3 | Memphis | Egypt | 40,000 | ±10,000 | 30,000–50,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
+| 4 | Luoyang | China | 30,000 | ±10,000 | 20,000–50,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 5 | San Lorenzo | Mexico | 13,000 | ±1,000 | 10,000–15,000 | San Lorenzo Tenochtitlan at its Formative apogee: the excavated terraced platform complex and its lower town, sized by house-count models over the surveyed occupation (Hirth & Cyphers 2020). The depopulation of the heartland belongs to the following phase, not to these cells |
 
 ## Rank-by-Rank Evidence
 
-- **1. Babylon (Iraq) — 50,000**: the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) Sources: Van De Mieroop 1997, The Ancient Mesopotamian City (OUP) ; Marchetti, Bortolini, Menghi Sartorio, Orru & Zaina 2024, 'Long-Term Urban and Population Trends in the Southern Mesopotamian Floodplains', Journal of Archaeological Research 33:117-158, https://doi.org/10.1007/s10814-024-09197-3 ; Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292 ; https://doi.org/10.1038/sdata.2016.34
+- **1. Babylon (Iraq) — ~55,000**: the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) Linear interpolation between the dated anchors 1200 BCE and 800 BCE, not a source estimate; published range at this anchor was 30,000–70,000; original basis: the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020). Sources: Van De Mieroop 1997, The Ancient Mesopotamian City (OUP) ; Marchetti, Bortolini, Menghi Sartorio, Orru & Zaina 2024, 'Long-Term Urban and Population Trends in the Southern Mesopotamian Floodplains', Journal of Archaeological Research 33:117-158, https://doi.org/10.1007/s10814-024-09197-3 ; Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Thebes (Egypt) — 50,000**: no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) Sources: Kemp 2006, Ancient Egypt: Anatomy of a Civilisation (Routledge) ; Hassan 1993, 'Population', in Dawn of Civilization (U. Chicago Press) ; https://doi.org/10.1038/sdata.2016.34
 - **3. Memphis (Egypt) — 40,000**: footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) Sources: https://doi.org/10.5334/pia.201 ; Kemp 2006, Ancient Egypt: Anatomy of a Civilisation (Routledge) ; https://doi.org/10.1038/sdata.2016.34
 - **4. Luoyang (China) — 30,000**: Western Zhou Luoyang (the Chengzhou/Loucheng remains, ~6 km2, most of it non-residential): 30,000 is deliberately below the compilation's 50,000 Sources: Bielenstein 1976, Lo-yang in Later Han Times, BMFEA 48 ; Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; https://doi.org/10.1038/sdata.2016.34
@@ -32,7 +32,7 @@
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Anyang and Pi-Ramses are excluded because their documented ends (c. 1046 and c. 1100 BCE) precede this anchor.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Anyang and Pi-Ramses are excluded because their documented ends (c. 1046 and c. 1100 BCE) precede this anchor.
 
 ## Sources
 

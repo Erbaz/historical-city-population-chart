@@ -1,8 +1,7 @@
 # Kaushambi (India)
 
-**Ranked at** 3 of 39 anchors, 800 BCE to 400 BCE
-**Peak band in this series** 60,000-100,000 at 400 BCE
-**Leaves the ten at** 300 BCE
+**Anchors** 3 of 39, 800 BCE to 400 BCE
+**Peak band** 60,000-100,000 at 400 BCE
 **How the estimate is made** 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000
 
 ## The arc
@@ -11,28 +10,24 @@ Kosam, on the main Ganges route at the confluence of the Yamuna, grew through th
 
 ## Anchor by anchor
 
-- **800 BCE** - rank 6, 20,000-40,000. 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000.
-- **600 BCE** - rank 5, 40,000-80,000. 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000. What happened: The Ganges valley's second urbanisation: from c. 800 BCE iron tools, wet rice and river trade supported kings and coinage, and Kaushambi, capital of Vatsa at the Ganges-Yamuna crossing, grew from ~12 to ~50 hectares (Allchin & Erdosy 1995; Smith 2006).
-- **400 BCE** - rank 8, 60,000-100,000. 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000. It leaves the ten at the 300 BCE anchor. Kaushambi falls below rank 10 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985). What happened: Vatsa's capital on the main Ganges route kept expanding: brick-built quarters, ring-wells, storage and punch-marked coinage appear, and the occupied town grows from roughly 50 to 200 hectares in this window (Allchin & Erdosy 1995).
+- **800 BCE** - 20,000-40,000. 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000.
+- **600 BCE** - 40,000-80,000. 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000. What happened: The Ganges valley's second urbanisation: from c. 800 BCE iron tools, wet rice and river trade supported kings and coinage, and Kaushambi, capital of Vatsa at the Ganges-Yamuna crossing, grew from ~12 to ~50 hectares (Allchin & Erdosy 1995; Smith 2006).
+- **400 BCE** - 60,000-100,000. 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000. No estimate follows at the 300 BCE anchor. Kaushambi falls below the leading entry0 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985). What happened: Vatsa's capital on the main Ganges route kept expanding: brick-built quarters, ring-wells, storage and punch-marked coinage appear, and the occupied town grows from roughly 50 to 200 hectares in this window (Allchin & Erdosy 1995).
 
-## Columns left blank
+## Columns without a figure
 
-- **300 BCE** - Out of the ten at this anchor. Kaushambi falls below rank 10 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985). What happened: The Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods repeatedly cut into the old town; Kosam survived as a modest cult site marked by Ashoka's pillar, below the ranked ten (Smith 2006; Erdosy 1985).
-- **200 BCE** - Still out of the ten at this anchor. Kaushambi abandoned after the Mauryan collapse c. 185 BCE; Linzi continues at its Qi-era scale inside the ten.
-- **200 CE** - Still out of the ten at this anchor. Kaushambi stays below the tenth: the Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods cut into the old town, leaving a cult site marked by Ashoka's pillar (Smith 2006; Erdosy 1985).
+- **300 BCE** - No estimate in this column. Kaushambi falls below the leading entry0 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985). What happened: The Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods repeatedly cut into the old town; Kosam survived as a modest cult site marked by Ashoka's pillar, below the cut-off (Smith 2006; Erdosy 1985).
+- **200 BCE** - Still no estimate at this anchor. Kaushambi abandoned after the Mauryan collapse c. 185 BCE; Linzi continues at its Qi-era scale in the table.
+- **200 CE** - Still no estimate at this anchor. Kaushambi stays below the cut-off: the Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods cut into the old town, leaving a cult site marked by Ashoka's pillar (Smith 2006; Erdosy 1985).
 
-## Turns in the series
+## Material changes
 
 - **600 BCE, rises** (20,000 to 40,000 -> 40,000 to 80,000): The Ganges valley's second urbanisation: from c. 800 BCE iron tools, wet rice and river trade supported kings and coinage, and Kaushambi, capital of Vatsa at the Ganges-Yamuna crossing, grew from ~12 to ~50 hectares (Allchin & Erdosy 1995; Smith 2006).
 - **400 BCE, rises** (40,000 to 80,000 -> 60,000 to 100,000): Vatsa's capital on the main Ganges route kept expanding: brick-built quarters, ring-wells, storage and punch-marked coinage appear, and the occupied town grows from roughly 50 to 200 hectares in this window (Allchin & Erdosy 1995).
-- **300 BCE, leaves the ten** (60,000 to 100,000 -> outside the ten): The Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods repeatedly cut into the old town; Kosam survived as a modest cult site marked by Ashoka's pillar, below the ranked ten (Smith 2006; Erdosy 1985).
+- **300 BCE, figure ends** (60,000 to 100,000 -> no figure): The Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods repeatedly cut into the old town; Kosam survived as a modest cult site marked by Ashoka's pillar, below the cut-off (Smith 2006; Erdosy 1985).
 
 ## Sources
 
 - https://doi.org/10.1007/s10814-006-9002-7
 - Erdosy 1985, 'The Origin of the Second Urbanisation in the Ganges valley', JESHO 28:1 (pennds PDF copy)
 - https://doi.org/10.1038/sdata.2016.34
-
----
-
-Generated by `build_city_notes.py` from `audit_values.py`; the evidence and cause prose is the text in `city_population_by_period_explained.csv`. Datapoint notes: `research/datapoint_XX.md`.

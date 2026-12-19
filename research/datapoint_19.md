@@ -1,24 +1,24 @@
 # Datapoint 19 — 300–399 CE
 
-**Anchor Year:** 300 CE (Proxy: 330 CE for Constantinople's refoundation; 361 CE for the Ammianus figure) | **Confidence:** Low-to-moderate; the Roman and Egyptian ranks are the best documented, Antioch and Ctesiphon are area-scaled
+**Anchor Year:** 300 CE (Proxy: 330 CE for Constantinople's refoundation; 361 CE for the Ammianus figure) | **Confidence:** Low-to-moderate; the Roman and Egyptian entries are the best documented, Antioch and Ctesiphon are area-scaled
 **Rank 1:** Rome (Italy) — 900,000 | **Area / Density:** 13.86 km² / 64,935 per km²
 **Headline:** Constantinople's 320,000 is a mid-century value: Byzantium before 330 CE is the same entity, not a second city.
 **On-screen card:** Constantine refounds Byzantium in 330 CE with its own senate, and the new Rome fills in a generation.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Rome | Italy | 900,000 | 650,000–1,100,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
-| 2 | Constantinople | Turkey | 320,000 | 300,000–400,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
-| 3 | Alexandria | Egypt | 300,000 | 200,000–450,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
-| 4 | Pataliputra (Patna) | India | 300,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
-| 5 | Carthage | Tunisia | 250,000 | 150,000–300,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
-| 6 | Luoyang | China | 250,000 | 200,000–300,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 7 | Jiankang | China | 200,000 | 100,000–300,000 | Southern Dynasties capital; registered households only, no walled-area census (Chittick 2020) |
-| 8 | Antioch | Turkey | 200,000 | 120,000–250,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
-| 9 | Ctesiphon | Iraq | 150,000 | 100,000–400,000 | royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) |
-| 10 | Chang'an | China | 100,000 | 50,000–150,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Rome | Italy | 900,000 | ±100,000 | 650,000–1,100,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
+| 2 | Constantinople | Turkey | 320,000 | ±100,000 | 300,000–400,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
+| 3 | Alexandria | Egypt | 300,000 | ±100,000 | 200,000–450,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
+| 4 | Pataliputra (Patna) | India | 300,000 | ±100,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
+| 5 | Carthage | Tunisia | 250,000 | ±100,000 | 150,000–300,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
+| 6 | Luoyang | China | 250,000 | ±100,000 | 200,000–300,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 7 | Jiankang | China | 200,000 | ±100,000 | 100,000–300,000 | Southern Dynasties capital; registered households only, no walled-area census (Chittick 2020) |
+| 8 | Antioch | Turkey | 200,000 | ±100,000 | 120,000–250,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
+| 9 | Ctesiphon | Iraq | 150,000 | ±80,000 | 100,000–400,000 | royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) |
+| 10 | Chang'an | China | ~117,000 | ±60,000 | ~50,000–167,000 (published 50,000–150,000) | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
 
 ## Rank-by-Rank Evidence
 
@@ -31,18 +31,18 @@
 - **7. Jiankang (China) — 200,000**: Eastern Jin capital from 317 CE: the northern refugee migrations turned the Yangzi town into a real city Sources: Chittick 2020, The Jiankang Empire in Chinese and World History (OUP), ISBN 9780190937546 ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1038/sdata.2016.34
 - **8. Antioch (Turkey) — 200,000**: walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) Sources: Liebeschuetz 1972, Antioch: City and Imperial Administration (OUP), ISBN 9780198142959 ; Downey 1961, 'The Population of Ancient Antioch', ArtB 43:2 ; De Giorgi 2016, 'Antioch on the Orontes', in Cities and Memory (Brepols) ; https://doi.org/10.1038/sdata.2016.34
 - **9. Ctesiphon (Iraq) — 150,000**: royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) Sources: Adams 1965, Land Behind Baghdad (U. Chicago Press), ISBN 9780226004259 ; https://doi.org/10.1038/sdata.2016.34
-- **10. Chang'an (China) — 100,000**: AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 Sources: Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; Xiong 2000, Sui-Tang Chang'an (CNI / U. Michigan), ISBN 9780892641376 ; Nylan, Bailey & Poo eds 2015, Chang'an 26 BCE (U. Washington Press), ISBN 9780295994055 ; https://doi.org/10.1038/sdata.2016.34
+- **10. Chang'an (China) — ~117,000**: AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 Linear interpolation between the dated anchors 200 CE and 500 CE, not a source estimate; published range at this anchor was 50,000–150,000; original basis: AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2. Sources: Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; Xiong 2000, Sui-Tang Chang'an (CNI / U. Michigan), ISBN 9780892641376 ; Nylan, Bailey & Poo eds 2015, Chang'an 26 BCE (U. Washington Press), ISBN 9780295994055 ; https://doi.org/10.1038/sdata.2016.34
 
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Constantinople (refounded 330 CE); Jiankang (Eastern Jin capital, 317 CE)
 - **Justified Declines / Exits**: Seleucia exits permanently: destroyed after 165 CE and absorbed by Ctesiphon - the old dataset froze it at 200,000 for 240 more years; Rome 1,000,000 -> 900,000 after the 3rd-century crisis and the 330 CE capital transfer; Alexandria 400,000 -> 300,000 after the 297-298 CE siege.
 - **Retroactive Re-estimates / Holds**: Carthage 180,000 -> 250,000 as the African grain capital; Antioch 200,000 (Liebeschuetz's 4th-century figure)
-- **Displaced by Top-10 Cap**: Teotihuacan 95,000 (displaced by the rank-10 cap; re-ranked at the next anchor); Pataliputra holds rank 4; Linzi (an ordinary commandery town since the Han deported Qi's households west, with no Jin-period count of its own); Babylon under the Sasanians: a small town among the temple ruins, below the ten (Radner 2020)
+- **Displaced by Top-10 Cap**: Teotihuacan 95,000 (left out of the table here; returns at the next anchor); Pataliputra, at 300,000, is carried in the table; Linzi (an ordinary commandery town since the Han deported Qi's households west, with no Jin-period count of its own); Babylon under the Sasanians: a small town among the temple ruins, below the cut-off (Radner 2020)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Constantinople: Mango 1959 with Ward-Perkins' comparison against Rome; Jiankang: Chittick 2020.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Constantinople: Mango 1959 with Ward-Perkins' comparison against Rome; Jiankang: Chittick 2020.
 
 ## Sources
 

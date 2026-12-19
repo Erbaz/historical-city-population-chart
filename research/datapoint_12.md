@@ -2,23 +2,23 @@
 
 **Anchor Year:** 600 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Babylon and the Yan/Qi capitals have surveyed areas, the Italian and Egyptian values are modelled
 **Rank 1:** Babylon (Iraq) — 175,000 | **Area / Density:** 8.5 km² / 20,588 per km²
-**Headline:** Babylon's rank-1 value now rests on the 850-900 ha walled area, not on a compilation table alone.
+**Headline:** Babylon's leading value now rests on the 850-900 ha walled area, not on a compilation table alone.
 **On-screen card:** Nebuchadnezzar II rebuilds Babylon into the largest walled city the world had yet seen.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Babylon | Iraq | 175,000 | 150,000–200,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
-| 2 | Linzi | China | 80,000 | 60,000–150,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
-| 3 | Carthage | Tunisia | 80,000 | 50,000–150,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
-| 4 | Xiadu | China | 60,000 | 40,000–100,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
-| 5 | Kaushambi | India | 60,000 | 40,000–80,000 | 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000 |
-| 6 | Thebes | Egypt | 40,000 | 20,000–40,000 | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
-| 7 | Memphis | Egypt | 40,000 | 30,000–50,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
-| 8 | Luoyang | China | 40,000 | 30,000–50,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 9 | Rome | Italy | 35,000 | 25,000–50,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
-| 10 | Veii | Italy | 25,000 | 20,000–30,000 | ~190 ha walled x 100-150/ha; destroyed and abandoned in 396 BCE |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Babylon | Iraq | 175,000 | ±10,000 | 150,000–200,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
+| 2 | Linzi | China | 80,000 | ±40,000 | 60,000–150,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
+| 3 | Carthage | Tunisia | 80,000 | ±40,000 | 50,000–150,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
+| 4 | Xiadu | China | 60,000 | ±30,000 | 40,000–100,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
+| 5 | Kaushambi | India | 60,000 | ±10,000 | 40,000–80,000 | 12 -> 50 -> 200 -> 226 ha across the NBPW phases, giving 50,000-100,000 |
+| 6 | Thebes | Egypt | 40,000 | ±10,000 | 20,000–40,000 | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
+| 7 | Memphis | Egypt | 40,000 | ±10,000 | 30,000–50,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
+| 8 | Luoyang | China | 40,000 | ±10,000 | 30,000–50,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 9 | Rome | Italy | 35,000 | ±10,000 | 25,000–50,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
+| 10 | Veii | Italy | 25,000 | ±10,000 | 20,000–30,000 | ~190 ha walled x 100-150/ha; destroyed and abandoned in 396 BCE |
 
 ## Rank-by-Rank Evidence
 
@@ -35,14 +35,14 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Rome enters the ranking at 35,000 - it was absent from the earlier rows of the dataset; Veii and the Etruscan cities at their maximum; Marib removed: no peer-reviewed estimate supports 45,000; Jerusalem removed: destroyed by Nebuchadnezzar in 586 BCE and largely unoccupied through this period
+- **Rises / New Entrants**: Rome enters the table at 35,000 - it was absent from the earlier rows of the dataset; Veii and the Etruscan cities at their maximum; Marib removed: no peer-reviewed estimate supports 45,000; Jerusalem removed: destroyed by Nebuchadnezzar in 586 BCE and largely unoccupied through this period
 - **Justified Declines / Exits**: Nineveh exits: sacked and destroyed in 612 BCE by the Babylonians and Medes; Nimrud exits with the same sack of 612 BCE: Kalhu was burnt and never re-urbanised, shrinking to a village on the mound; Thebes 40,000 held after the 663 BCE sack, then declines at the next anchor; Xiadu 20,000 -> 60,000 (a rise, logged here as the anchor moves) as Yan's southern seat consolidates after the partition of Jin in 453 BCE; King Zhao's patronage, 311-279 BCE, belongs to the next columns.
 - **Retroactive Re-estimates / Holds**: Kaushambi held at 60,000 as the leading Kuru-Panchala city before Pataliputra overtakes it
-- **Displaced by Top-10 Cap**: Cerveteri 20,000 (displaced by the rank-10 cap); Susa; Marib
+- **Displaced by Top-10 Cap**: Cerveteri 20,000 (displaced by the table's cut-off); Susa; Marib
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Babylon: Van De Mieroop 1997 with the JRA footprint survey; Rome: Cornell 1995.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Babylon: Van De Mieroop 1997 with the JRA footprint survey; Rome: Cornell 1995.
 
 ## Sources
 

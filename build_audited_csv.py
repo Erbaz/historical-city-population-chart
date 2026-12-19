@@ -1,7 +1,7 @@
 """Regenerates the audited timeline dataset from one spec (audit_values.py).
 
 Outputs, all written under research/ and derived from the same spec so they cannot disagree:
-  * research/historical_city_population_timeline.csv   (one row per anchor x 52 cols, CRLF, QUOTE_MINIMAL)
+  * research/historical_city_population_timeline.csv   (one row per anchor x 62 cols, CRLF, QUOTE_MINIMAL)
   * research/city_population_trajectories.csv          (real published ranges, no synthetic bands)
   * research/datapoint_XX.md                           (researcher-skill template, < 200 lines)
 
@@ -13,6 +13,7 @@ Run:  python build_audited_csv.py            (write)
 """
 import csv
 import io
+import math
 import os
 import sys
 
@@ -29,6 +30,7 @@ HEADER = (
     + [f"rank_{i}_city" for i in range(1, 11)]
     + [f"rank_{i}_modern_country" for i in range(1, 11)]
     + [f"rank_{i}_population_estimate" for i in range(1, 11)]
+    + [f"rank_{i}_give_or_take" for i in range(1, 11)]
     + [f"rank_{i}_citations" for i in range(1, 11)]
     + ["summary", "small_description", "description", "population_estimate_basis",
        "urban_area_estimate_km2", "density_estimate_per_km2", "confidence",
@@ -37,6 +39,30 @@ HEADER = (
 
 COMMA = lambda n: f"{int(n):,}"
 SIGNED = lambda start, era: int(start) if era == "CE" else -int(start)
+
+
+def _one_sig(value):
+    """Round a positive number to one significant figure (half up)."""
+    step = 10 ** int(math.floor(math.log10(value)))
+    return int(math.floor(value / step + 0.5)) * step
+
+
+def give_or_take(it):
+    """One coarse margin: the larger side of the published range, rounded to the nearest power of ten.
+
+    The range ends are themselves estimates, so an order-of-magnitude figure is as much precision
+    as a reader can use; the exact range stays in the row description and in the datapoint's
+    Scholarly Range column. The margin is capped at half the estimate so the band never reaches
+    below zero, and a capped value takes one significant figure instead (e.g. \u00b140,000).
+    """
+    margin = max(it["pop"] - it["low"], it["high"] - it["pop"])
+    if margin <= 0:
+        return "\u00b10"
+    margin = 10 ** int(round(math.log10(margin)))
+    cap = it["pop"] // 2
+    if margin > cap:
+        margin = _one_sig(cap)
+    return f"\u00b1{COMMA(margin)}"
 
 
 def refs_text(keys):
@@ -67,6 +93,18 @@ def period_label(start, end, era):
     return f"{start}\u2013{end} {era}"
 
 
+def carried_labels(it):
+    a, b = it["carried_from"]
+    return anchor_label(DP[a - 1]), anchor_label(DP[b - 1])
+
+
+def carried_basis_text(it):
+    a, b = carried_labels(it)
+    return (f"Linear interpolation between the dated anchors {a} and {b}, not a source estimate; "
+            f"published range at this anchor was {COMMA(it['published_low'])}\u2013{COMMA(it['published_high'])}; "
+            f"original basis: {it['basis']}")
+
+
 def build_row(spec):
     start, end, era = spec["start"], spec["end"], spec["era"]
     items = spec["items"]  # list of dicts: city, pop, low, high, basis, refs
@@ -83,6 +121,7 @@ def build_row(spec):
     row += [n for n in names] + [""] * (10 - len(names))
     row += [country_name(n) for n in names] + [""] * (10 - len(names))
     row += [str(it["pop"]) for it in items] + [""] * (10 - len(items))
+    row += [give_or_take(it) for it in items] + [""] * (10 - len(items))
     row += [refs_text(it["refs"]) for it in items] + [""] * (10 - len(items))
 
     r1 = items[0]
@@ -94,10 +133,16 @@ def build_row(spec):
     )
     if spec.get("summary_tail"):
         summary += " " + spec["summary_tail"]
+    interp_top = [it["city"] for it in items[:3] if it.get("is_carried")]
+    if interp_top:
+        subj = interp_top[0] if len(interp_top) == 1 else ", ".join(interp_top[:-1]) + " and " + interp_top[-1]
+        summary += (f" {subj} {'is a linear interpolation between neighbouring anchors' if len(interp_top) == 1 else 'are linear interpolations between neighbouring anchors'}, "
+                    f"{'not a source estimate' if len(interp_top) == 1 else 'not source estimates'}.")
 
     ranked = "; ".join(
         f"{i + 1}. {it['city']} ({country_name(it['city'])}) {COMMA(it['pop'])} "
-        f"(published range {COMMA(it['low'])}\u2013{COMMA(it['high'])}; {it['basis']})"
+        + (f"({carried_basis_text(it)})" if it.get("is_carried") else
+           f"(published range {COMMA(it['low'])}\u2013{COMMA(it['high'])}; {it['basis']})")
         for i, it in enumerate(items)
     )
     description = (
@@ -121,6 +166,15 @@ def build_row(spec):
                  f"trailing ranks are left blank rather than padded ({len(items)} cities ranked).")
     if spec.get("notes_extra"):
         notes.append(spec["notes_extra"])
+    carried = [it for it in items if it.get("is_carried")]
+    if carried:
+        bits = []
+        for it in carried:
+            a, b = carried_labels(it)
+            bits.append(f"{it['city']} {COMMA(it['pop'])} from the {a} and {b} anchors "
+                        f"(published range {COMMA(it['published_low'])}\u2013{COMMA(it['published_high'])})")
+        notes.append("Interpolated here between neighbouring dated anchors, not source estimates: "
+                     + "; ".join(bits) + ".")
     methodology = " ".join(notes)
 
     area_km2 = r1.get("area")
@@ -218,11 +272,18 @@ def build_trajectories():
     for spec in DP:
         for it in spec["items"]:
             years = SIGNED(spec["start"], spec["era"])
-            note = sentence(f"Published range {it['low']}\u2013{it['high']}; basis: {it['basis']}. "
-                            f"{CITE.get(it['refs'][0], it['refs'][0]) if it['refs'] else ''}")
+            if it.get("is_carried"):
+                note = sentence(
+                    f"{carried_basis_text(it)}. "
+                    f"{CITE.get(it['refs'][0], it['refs'][0]) if it['refs'] else ''}")
+                note = trim(note, 520)
+            else:
+                note = sentence(f"Published range {it['low']}\u2013{it['high']}; basis: {it['basis']}. "
+                                f"{CITE.get(it['refs'][0], it['refs'][0]) if it['refs'] else ''}")
+                note = trim(note)
             rows.append([it["city"], country_name(it["city"]), str(years), spec["era"],
                          str(spec["start"]), str(spec["dp"]), str(it["pop"]),
-                         str(it["low"]), str(it["high"]), "ranked", trim(note)])
+                         str(it["low"]), str(it["high"]), "ranked", note])
     rows += event_rows()
     stops = departure_rows()
     rows += stops
@@ -266,8 +327,8 @@ MD_TEMPLATE = """# Datapoint {dp:02d} \u2014 {period}
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 {table}
 
 ## Rank-by-Rank Evidence
@@ -301,14 +362,26 @@ MD_TEMPLATE = """# Datapoint {dp:02d} \u2014 {period}
 def build_markdown(spec):
     items = spec["items"]
     r1 = items[0]
+
+    def table_range(it):
+        if it.get("is_carried"):
+            return (f"~{COMMA(it['low'])}\u2013{COMMA(it['high'])} "
+                    f"(published {COMMA(it['published_low'])}\u2013{COMMA(it['published_high'])})")
+        return f"{COMMA(it['low'])}\u2013{COMMA(it['high'])}"
+
     table = "\n".join(
-        f"| {i + 1} | {it['city']} | {country_name(it['city'])} | {COMMA(it['pop'])} | "
-        f"{COMMA(it['low'])}\u2013{COMMA(it['high'])} | {it['basis']} |"
+        f"| {i + 1} | {it['city']} | {country_name(it['city'])} | "
+        f"{'~' if it.get('is_carried') else ''}{COMMA(it['pop'])} | "
+        f"{give_or_take(it)} | "
+        f"{table_range(it)} | {it['basis']} |"
         for i, it in enumerate(items)
     )
     evidence = "\n".join(
-        f"- **{i + 1}. {it['city']} ({country_name(it['city'])}) \u2014 {COMMA(it['pop'])}**: "
-        f"{it.get('why', it['basis'])} Sources: {refs_text(it['refs'])}"
+        f"- **{i + 1}. {it['city']} ({country_name(it['city'])}) \u2014 "
+        f"{'~' if it.get('is_carried') else ''}{COMMA(it['pop'])}**: "
+        f"{it.get('why', it['basis'])}"
+        + (f" {carried_basis_text(it)}." if it.get("is_carried") else "")
+        + f" Sources: {refs_text(it['refs'])}"
         for i, it in enumerate(items)
     )
     srcs = []

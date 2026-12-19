@@ -1,9 +1,9 @@
 """Audited datapoint spec (research pass of 2026-12-10).
 
-Every ranked city carries a published range and at least one specialist citation, or is
+Every city in the table carries a published range and at least one specialist citation, or is
 explicitly labelled compilation-derived. Sources: `specialist_population_sources.md` plus
 four web research passes (Rome/Italy, Egypt-Mesopotamia, China/India, late-antique
-Mesoamerica/Islamic world). `dp()` sorts items by population, so ranks are always
+Mesoamerica/Islamic world). `dp()` sorts items by population, so the order is always
 descending; equal estimates keep the authored order.
 """
 from audit_refs import CITE, COUNTRY
@@ -202,7 +202,7 @@ def event(city, year, est, low, high, note):
 
 
 def exit_note(city, after_dp):
-    """The spec sentence that puts `city` outside the ten at `after_dp`.
+    """The spec sentence that puts `city` outside the table at `after_dp`.
 
     Returns (bucket, line) or None. Only a sentence whose subject is this city counts, so
     a note in the matrix never explains somebody else's departure.
@@ -318,7 +318,7 @@ phase("Chang'an", -200, 25,
       "The 2 CE Han shu register gives 246,200 intramural households and 682,468 for the whole Jingzhao commandery, so "
       "the city figure and the region figure are often conflated (Nylan 2015; Bielenstein 1947)")
 phase("Chang'an", 26, 189,
-      "Eastern Han Chang'an: a western capital of second rank behind Luoyang, sized from the 140 CE commandery "
+      "Eastern Han Chang'an: a western capital secondary to Luoyang, sized from the 140 CE commandery "
       "registers rather than any city census (Bielenstein 1947; Nylan 2015)")
 phase("Chang'an", 190, 580,
       "the reduced city: after Dong Zhuo's burning of 190 CE, Chang'an spends the Cao Wei, Jin and Sixteen-Kingdom "
@@ -383,7 +383,7 @@ phase("Babylon", -311, 99,
       "population; the figures are temple-and-text based, not a survey (Van De Mieroop 1997; Radner 2020)")
 phase("Constantinople", -657, 329,
       "as Byzantium: a Greek colonial town on the Golden Horn with a few tens of hectares behind Hellenistic walls and "
-      "no provincial-capital rank before 330 CE. The ~600 ha core used for the later cells is Theodosian, so the "
+      "no provincial-capital status before 330 CE. The ~600 ha core used for the later cells is Theodosian, so the "
       "pre-330 CE figure is a different city (Mango 1959; Kaldellis in Bassett 2022)")
 phase("Constantinople", 330, 900,
       "Constantinople after the refoundation of 330 CE: the walls of Constantine enclose ~200 ha and the Theodosian "
@@ -406,21 +406,19 @@ meta("Kaifeng", "Northern Song register city: the Kaifeng fu counts of 260,000-4
      "whether guard households are inside, and Song hu are fiscal registrations rather than resident families "
      "(Smith, CHC 5.1). Shiba counts the canal suburbs and the garrison wards and reads a million-class city; "
      "the figures here sit between the two readings",
-     ["shiba1969", "hartwell2008", "ge1986", "smithCHC5", "chandler1987", "reba2016"],
+     ["deblasi2016", "jiutangshu", "yuanhetuzhi", "shiba1969", "hartwell2008", "ge1986", "smithCHC5", "chandler1987", "reba2016"],
      area=30.0, area_src="the walled inner city of ~17 km2 plus the outer wall ring of 1066-69 to ~30-34 km2",
      why="the Song capital from 960 CE, fed by four canal grain routes and registered at 260,000-466,000 households "
          "in 1078-79",
      dens_note="wall-plus-suburb average; the ward grid inside the inner city ran far higher")
-meta("Angkor", "LiDAR mound model, not a headcount: Klassen et al. 2021 map 7,216 occupation mounds across the "
-     "~3,000 km2 Greater Angkor Region, calibrate a dwelling at ~600 m2 for 5 persons, and model 525,313 for "
-     "889-1001, 761,663 for 1002-1112, 847,600 for 1113-1180 and 903,811 for 1181-1300. That is a low-density "
-     "agro-urban region and is not comparable with a walled-city register",
-     ["klassen2021", "carter2019", "evans2013", "reba2016"],
-     area=154.8, area_src="~15,481 ha civic-ceremonial complex at 13-75 persons/ha (Klassen et al. 2021); the "
-         "modelled total spreads over the ~3,000 km2 region at ~1.6/ha",
-     why="the Khmer capital's mound-grid landscape, dated by temple and reservoir chronology rather than by any "
-         "register",
-     dens_note="civic-ceremonial core only; the regional average is an order of magnitude lower")
+meta("Angkor", "LiDAR mound model of the civic-ceremonial core: Klassen et al. 2021 estimate 89,137 for 770-888, "
+     "76,796 for 889-1001, 117,288 for 1002-1112, 122,534 for 1113-1180 and 159,852 for 1181-1300 at 14-38 "
+     "persons/ha; the ~3,000 km2 region around it is agro-urban hinterland at ~1.7/ha and is not counted as the city",
+     ["klassen2021", "carter2021", "carter2019", "evans2013", "reba2016"],
+     area=42.1, area_src="civic-ceremonial core: 3,200-8,498 ha by period (Klassen et al. 2021, Table 1), 4,207 ha "
+         "at the 1181-1300 apogee",
+     why="the Khmer capital's civic core, dated by temple and reservoir chronology rather than by any register",
+     dens_note="core only; the ~3,000 km2 region around it averages ~1.7 persons/ha")
 meta("Hangzhou", "Southern Song Lin'an fu: register households multiplied by an assumed family size, with Gernet "
      "reading the literati descriptions up to 1.5 million and the modern consensus treating those as topoi. The "
      "bands here keep the register-based reading and the suburban doubt visible",
@@ -461,8 +459,8 @@ meta("Beijing", "Yuan Dadu, abandoned after 1368 and rebuilt as the Ming capital
      ["naquin2000", "elliott2016", "ge1986", "chandler1987", "reba2016"],
      why="the Ming capital after the 1421 transfer and the Qing city of the Forbidden City, the banner garrison and "
          "the outer merchant town")
-meta("Nanjing", "Ming capital from 1368 to 1421, whose ~35 km2 wall circuit is measurable but whose population is a "
-     "register-and-topos reading; CONTESTED",
+meta("Nanjing", "Ming capital from 1368 to 1421, whose some 35 km wall circuit with thirteen gates is measurable "
+     "but whose population is a register-and-topos reading; CONTESTED",
      ["ge1986", "skinner1977", "chandler1987", "reba2016"])
 meta("Delhi", "the successive Delhi-Tughluqabad-Firozabad settlements of the Sultanate: no pre-modern count "
      "survives, so the figures scale the walled circuits against the chronicles and are CONTESTED",
@@ -498,7 +496,7 @@ meta("Potosí", "the mining ville of the Cerro Rico: the 1572 Toledo census near
      "compilation-only and CONTESTED",
      ["bakewell1984", "chandler1987", "reba2016"])
 meta("Jakarta", "the Sunda Kelapa-Batavia trajectory on the UN's current agglomeration definition, which is why "
-     "Jakarta's rank swings from 30th to 1st across the 2000-2025 break (Box 2.2 of the WUP 2025 summary)",
+     "Jakarta's place in the UN table moves from 30th to 1st across the 2000-2025 break (Box 2.2 of the WUP 2025 summary)",
      ["wup2025", "wup2018", "chandler1987", "reba2016"])
 meta("Dhaka", "the UN agglomeration series for Bengal, with the 1947 partition and the 1971 war as the political "
      "breaks behind the curve; no pre-modern count survives the Arakanese and Mughal periods",
@@ -584,7 +582,7 @@ def dp(n, start, end, era, items, small, headline, basis, confidence, **kw):
     return spec
 
 
-COMPI = ("Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, "
+COMPI = ("Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, "
          "with specialist archaeology and historical demography per city in the citation columns.")
 
 NO_AREA = {}
@@ -601,7 +599,7 @@ DP = [
        "Uruk's temple estates run on the world's first written accounts, inventing the true city.",
        "Adams' 400 ha x 100-125 persons/ha gives 40,000-50,000 at Early Dynastic I; Sandeford's independent model lands at 59,441.",
        COMPI,
-       "Low-to-moderate; rank 1 is cross-checked by two independent models, ranks 2-7 are compilation-derived site-scale estimates",
+       "Low-to-moderate; the leading figure is cross-checked by two independent models, the next six are compilation-derived site-scale estimates",
        holds=["Uruk, Umma and Lagash-Girsu are re-scaled once for the whole series with area x 100-125/ha instead of mixing Modelski's 1997 and 2003 tables"],
        unranked=["Mohenjo-daro (urban only from c. 2600 BCE)", "Tell Leilan (urban only 2600-2200 BCE, Weiss 1993)",
                  "Shahr-i Sokhta (urban only from c. 2500 BCE)"],
@@ -620,7 +618,7 @@ DP = [
         item("Nippur", 15000, 10000, 20000)],
        "Uruk raises its great mudbrick wall circuit, the one later epic will credit to Gilgamesh.",
        "Sandeford's archaeological range for Uruk is 54,070-108,140; the point estimate sits on the model value.",
-       COMPI, "Low-to-moderate; rank 1 has two independent estimates, ranks 2-8 are compilation-derived",
+       COMPI, "Low-to-moderate; the leading figure has two independent estimates, the next seven are compilation-derived",
        holds=["Uruk 40,000 -> 60,000 on the ~600 ha Jemdet Nasr expansion (Matthews & Richardson 2019)"],
        unranked=["Mohenjo-daro (the planned Indus city is laid out from c. 2600 BCE; before that the Ravi-phase settlement is sub-urban)",
                  "Ur (the Royal Cemetery mounds are a funerary complex, not a town figure, before the Ur III dynasty from c. 2112 BCE)",
@@ -641,10 +639,10 @@ DP = [
         item("Nippur", 20000, 15000, 25000)],
        "Sumer's city-states peak as the Indus builds planned cities and Ebla begins archiving.",
        "Lagash-Girsu is capped for lack of excavated density; Mari is re-scaled from Margueron's 100-150 ha walled area.",
-       COMPI, "Low-to-moderate; ranks 1-3 are well documented, ranks 4-10 mix excavation totals with compilation figures",
+       COMPI, "Low-to-moderate; the first three are well documented, the rest mix excavation totals with compilation figures",
        holds=["Uruk held at 60,000 (continuity of the ED I-III occupation is not contested)",
               "Mari reduced from the compilation's 50,000 to 25,000 on Margueron's 100-150 ha walled area"],
-       unranked=["Tell Brak (its Khabur urban peak 2600-2200 BCE puts it at the same scale as the ranked tenth, so it stays outside rather than forcing a tie)", "Urkesh (Tell Mozan)",
+       unranked=["Tell Brak (its Khabur urban peak 2600-2200 BCE puts it at the same scale as the table's lowest figure, so it stays outside rather than forcing a tie)", "Urkesh (Tell Mozan)",
                  "Tell Leilan 15,000 (Khabur triangle urban peak 2600-2200 BCE, Weiss 1993)"],
        search="Lagash Girsu Telloh reconstruction; Mari Tell Hariri Syria; Uruk Eanna temple; Mohenjo-daro Indus citadel; Ebla Tell Mardikh"),
 
@@ -660,15 +658,15 @@ DP = [
         item("Umma", 25000, 20000, 30000),
         item("Shahr-i Sokhta", 20000, 15000, 30000)],
        "Sargon of Akkad conquers Sumer and founds the first empire, with Akkad as its capital.",
-       "Tell Brak (Nagar) and Tell Leilan both continue in the Khabur but fall outside the ten ranked slots here.",
+       "Tell Brak (Nagar) and Tell Leilan both continue in the Khabur but fall outside the table here.",
        COMPI, "Low-to-moderate; Akkad's site is unidentifiable, so its figure is capital-scale inference only",
        entrants=["Akkad (Sargon's capital, c. 2340-2154 BCE)", "Shahr-i Sokhta at its Period II-III maximum"],
        declines=["Umma 30,000 -> 25,000 after Lagash's victory under Lugalanda (Stele of the Vultures, c. 2400 BCE)",
-                 "Shuruppak falls out of the ten here: the Ur III level at Fara is the site's last stratum, "
+                 "Shuruppak falls out of the table here: the Ur III level at Fara is the site's last stratum, "
                  "considerably smaller than the Early Dynastic town and ending with the dynasty's catastrophic "
                  "fall c. 2004 BCE (Schmidt 1931)"],
        holds=["Lagash-Girsu 40,000 -> 50,000 during the Early Dynastic III temple-building boom"],
-       unranked=["Tell Brak (still a Mitanni administrative town, below the ranked tenth)", "Tell Leilan 15,000",
+       unranked=["Tell Brak (still a Mitanni administrative town, below the cut-off)", "Tell Leilan 15,000",
                  "Nippur (the Ekur keeps its charter under Akkad and Ur III patronage, but no surveyed residential estimate exists for the town)"]),
 
     dp(5, 2000, 1801, "BCE",
@@ -687,7 +685,7 @@ DP = [
        "Isin's 150 ha ruin field supports 20,000-30,000; the point estimate is conservative after it lost Ur c. 1923 BCE.",
        COMPI, "Low-to-moderate; Ur III and Isin-Larsa values combine compilation figures with surveyed mound areas",
        entrants=["Ur (Ur III royal capital from c. 2112 BCE)", "Isin (dynasty founded c. 2017 BCE)", "Larsa",
-                 "Nippur returns to the ranked ten: Ur-Namma and Shulgi rebuilt the Ekur and took their legitimacy from it"],
+                 "Nippur returns to the table: Ur-Namma and Shulgi rebuilt the Ekur and took their legitimacy from it"],
        declines=["Uruk 60,000 -> 50,000 as political weight shifted to Ur and Isin",
                  "Lagash-Girsu 50,000 -> 25,000 after the Elamite sack of c. 2005 BCE ended Ur III patronage",
                  "Akkad abandoned after the collapse of the Akkadian state (c. 2154 BCE)",
@@ -697,7 +695,7 @@ DP = [
                  "the royal ration depot at Drehem (Puzrish-Dagan), one of the largest archives the period left "
                  "(Bartash 2015; Van De Mieroop 1997)",
                  "Tell Brak on the Khabur keeps its Early Dynastic Nagar footprint as a Middle Bronze town "
-                 "after the Ur III withdrawal from the steppe, below the ranked tenth (Soltysiak 2015)",
+                 "after the Ur III withdrawal from the steppe, below the cut-off (Soltysiak 2015)",
                  "Namazga-tepe (no defensible Bronze Age estimate exists: removed for good)"],
        notes_extra="Namazga-tepe is dropped from the dataset: its 14,000 was a compilation placeholder.",
        search="Ur Royal Cemetery ziggurat Iraq; Isin Iraq ancient city; Larsa Senkereh; Uruk Eanna temple; Mohenjo-daro aerial"),
@@ -718,19 +716,19 @@ DP = [
         item("Nippur", 20000, 15000, 25000,
              why="the Isin and Larsa kings kept the Ekur endowed and used Nippur's religious charter until the canal shift c. 1800-1700 BCE")],
        "Hammurabi makes Babylon the seat of a kingdom that briefly holds all of Sumer.",
-       "Erlitou's maximum is c. 1750-1600 BCE, so it is ranked at the 1600 BCE anchor rather than here.",
+       "Erlitou's maximum is c. 1750-1600 BCE, so it is carried at the 1600 BCE anchor rather than here.",
        COMPI, "Low-to-moderate; Mari and Larsa are anchored by excavation, Babylon's Old Babylonian footprint is debated",
        entrants=["Babylon (Hammurabi, 1792 BCE)", "Thebes (12th-Dynasty reunification)"],
        declines=["Memphis 30,000 -> 20,000 as the 12th-Dynasty court concentrated on the Fayum rather than the old capital",
                  "Mohenjo-daro 40,000 -> 30,000 with the Late Harappan deurbanisation (c. 1900 BCE); it is gone by the next anchor",
-                 "Isin 25,000 -> 20,000 after losing Ur c. 1923 BCE and its canals c. 1900-1800 BCE (captured by Rim-Sin I c. 1793 BCE), and it leaves the ranking at this anchor"],
+                 "Isin 25,000 -> 20,000 after losing Ur c. 1923 BCE and its canals c. 1900-1800 BCE (captured by Rim-Sin I c. 1793 BCE), and it leaves the table at this anchor"],
        holds=["Larsa held at 30,000 on the way to its Rim-Sin I peak (1763-1740 BCE)",
               "Nippur held at 20,000 on the Ekur's endowments rather than on a residential survey",
-              "Umma falls below the ten: the Ur III administration that made the province visible in the "
+              "Umma falls below the table: the Ur III administration that made the province visible in the "
               "archives ended with the Elamite overthrow of Ur c. 2004 BCE, and in the same region "
               "Umm al-Aqarib was abandoned when its channel shifted and the neighbouring land turned to "
               "swamp, leaving mounds no expedition has areally surveyed (Almamori 2014b; Bartash 2015)",
-                  "Lagash-Girsu falls below the ten: the Elamite sack c. 2005-2004 BCE ended the Ur III royal "
+                  "Lagash-Girsu falls below the table: the Elamite sack c. 2005-2004 BCE ended the Ur III royal "
                   "endowments and the Isin-Larsa canal wars contracted the southern irrigation network, so the "
                   "mound stayed occupied but below town scale (Marchetti et al. 2024; Van De Mieroop 1997)"],
        area_note="Not established for Babylon at this anchor: the Old Babylonian levels lie under the modern "
@@ -756,7 +754,7 @@ DP = [
        "Kassite kings overthrow the last Sealand dynasty and re-endow the temple cities of Sumer.",
        "Forstner-Muller's 28,800-34,600 replaces the compilation's 100,000 for Avaris; the southern cities decline rather than vanish.",
        COMPI + " The Egyptian sequence is calibrated by Kemp's household method (Amarna: 20,400-28,790).",
-       "Low; several ranks rest on palatial rather than residential evidence, and second-millennium Egyptian towns lack density calibrations",
+       "Low; several entries rest on palatial rather than residential evidence, and second-millennium Egyptian towns lack density calibrations",
        entrants=["Avaris (Hyksos capital, c. 1640-1530 BCE)", "Erlitou at its phase III-IV maximum",
                  "Hattusa (early Hittite capital)", "Knossos (the New Palace rebuilt after c. 1700 BCE)"],
        declines=["Babylon 60,000 -> 40,000 after the Hittite sack of 1595 BCE and the Kassite takeover",
@@ -773,10 +771,10 @@ DP = [
        unranked=["Nekhen (a minor New Kingdom provincial town; its peak was c. 3400-3200 BCE)",
                  "Ur and Larsa (both continue as Kassite temple towns - Kassite royal inscriptions record work at the ziggurats - but no published second-millennium town estimate puts either above the 10,000 line, so they are absent for lack of a figure rather than for lack of life)",
                  "Nineveh: the Ishtar temple is rebuilt under Mitanni overlordship, but the town around it stays "
-                 "outside the ten until the 1400 BCE anchor",
+                 "outside the table until the 1400 BCE anchor",
                  "Shangqiu: no excavated Shang enclosure estimate exists at this anchor",
                  "Lachish and Hazor (Levantine walled towns below the 10,000 floor)"],
-       notes_extra="Avaris 100,000 -> 30,000 and the removal of Nekhen are the two largest single changes in the Bronze Age half of the dataset. The southern Mesopotamian cities are kept in the ranking as declining entries rather than deleted, because Kassite temple building at Uruk and Nippur is attested throughout this window.",
+       notes_extra="Avaris 100,000 -> 30,000 and the removal of Nekhen are the two largest single changes in the Bronze Age half of the dataset. The southern Mesopotamian cities are kept in the table as declining entries rather than deleted, because Kassite temple building at Uruk and Nippur is attested throughout this window.",
        area_note="Not established for Babylon at this anchor: the Old Babylonian levels lie under the modern "
            "water table, and the ~850-900 ha walled area is Nebuchadnezzar II's, six centuries later",
        search="Tell el-Daba Avaris Egypt Hyksos; Babylon ruins Iraq; Erlitou China palace foundation; Knossos Crete palace; Hattusa Bogazkale Lion Gate; Warka Uruk Inanna temple Kassite"),
@@ -799,13 +797,13 @@ DP = [
        "Low-to-moderate; the Egyptian sequence is method-derived, the Shang and Aegean values rest on excavated footprints",
        entrants=["Zhengzhou (Erligang/Shang walled city, inner town ~300 ha)",
                  "Nineveh returns with the Middle Assyrian restoration of the Ishtar temple under Ashur-uballit I (c. 1363-1328 BCE)",
-                 "Mycenae (ranked from this anchor on the late 16th-15th century citadel build-out)"],
+                 "Mycenae (carried from this anchor on the late 16th-15th century citadel build-out)"],
        declines=["Avaris gone after the Hyksos expulsion (c. 1530 BCE)",
                  "Erlitou exits: it loses its elite functions c. 1530-1500 BCE as Zhengzhou takes over",
                  "Kish exits with no figure of its own at this anchor: the new Kassite royal city drew off the "
                  "region's royal role, leaving Kish a temple town (Knott 2016)",
-                 "Shangqiu falls out: no excavated Shang enclosure supports a town here once Zhengzhou is ranked",
-                 "Tiryns and Athens are not ranked: each is a citadel of a few hectares at this anchor, so the compilation's 10,000-15,000 is not carried"],
+                 "Shangqiu falls out: no excavated Shang enclosure supports a town here once Zhengzhou is counted",
+                 "Tiryns and Athens are not counted: each is a citadel of a few hectares at this anchor, so the compilation's 10,000-15,000 is not carried"],
        holds=["Babylon held at 40,000 through the Kassite period",
               "Uruk held at 25,000 and Nippur at 20,000 on the Kassite temple endowments (Karaindash at the Inanna temple; the Ekur at Nippur)",
               "Thebes 30,000 -> 60,000 on the 18th-Dynasty temple economy (method-derived and disclosed)"],
@@ -849,8 +847,8 @@ DP = [
         item("Luoyang", 30000, 20000, 50000,
              why="Western Zhou Luoyang (the Chengzhou/Loucheng remains, ~6 km2, most of it non-residential): 30,000 is deliberately below the compilation's 50,000"),
         item("San Lorenzo", 13000, 10000, 15000)],
-       "Kassite rule ends; Aramaean and Sutaean groups settle the Babylonian countryside, the old Sumerian temple cities shrink to their mounds, and Babylon endures as the region's great centre.",
-       "Five ranked cities instead of ten is a deliberate result - trailing ranks are left blank rather than padded with guesses.",
+       "After the Bronze Age collapse, Sumerian city populations disperse into smaller towns while Babylon strengthens.",
+       "Five published figures instead of ten is a deliberate result - the missing entries are left blank rather than padded with guesses.",
        COMPI + " Anyang and Pi-Ramses are excluded because their documented ends (c. 1046 and c. 1100 BCE) precede this anchor.",
        "Low; this is the dataset's least documented century, with no registers and few excavated town plans",
        declines=["Pi-Ramses abandoned c. 1100 BCE when the Pelusiac branch of the Nile silted up (the court moved to Tanis)",
@@ -896,7 +894,7 @@ DP = [
        "Assyria rebuilds Kalhu as an arsenal city, stocked by mass deportation from conquered lands.",
        "Nineveh stays modest here because its 750 ha Neo-Assyrian peak begins only after 705 BCE.",
        COMPI + " Nimrud, Nineveh and Kalhu follow Reade and Parpola; Carthage follows Lancel's excavation sequence.",
-       "Low-to-moderate; the Assyrian and Babylonian ranks are survey-anchored, the Greek and Indian ones are area models",
+       "Low-to-moderate; the Assyrian and Babylonian entries are survey-anchored, the Greek and Indian ones are area models",
        entrants=["Nimrud (Assyrian capital from 879 BCE)", "Carthage (Phoenician foundation, tradition 814 BCE)",
                  "Nineveh re-enters at 20,000 as Assyrian power recovers", "Linzi, Xiadu and Kaushambi enter as the Chinese and Gangetic urban network re-expands"],
        declines=["Thebes 50,000 -> 40,000 under the fragmented 22nd-23rd Dynasties",
@@ -921,10 +919,10 @@ DP = [
              why="Cornell's reading of Regal/early Republican Rome: one of the largest settlements in Italy after the forum was drained c. 600 BCE, but far below the medieval compilations' claims"),
         item("Veii", 25000, 20000, 30000)],
        "Nebuchadnezzar II rebuilds Babylon into the largest walled city the world had yet seen.",
-       "Babylon's rank-1 value now rests on the 850-900 ha walled area, not on a compilation table alone.",
+       "Babylon's leading value now rests on the 850-900 ha walled area, not on a compilation table alone.",
        COMPI + " Babylon: Van De Mieroop 1997 with the JRA footprint survey; Rome: Cornell 1995.",
        "Low-to-moderate; Babylon and the Yan/Qi capitals have surveyed areas, the Italian and Egyptian values are modelled",
-       entrants=["Rome enters the ranking at 35,000 - it was absent from the earlier rows of the dataset",
+       entrants=["Rome enters the table at 35,000 - it was absent from the earlier rows of the dataset",
                  "Veii and the Etruscan cities at their maximum", "Marib removed: no peer-reviewed estimate supports 45,000",
                  "Jerusalem removed: destroyed by Nebuchadnezzar in 586 BCE and largely unoccupied through this period"],
        declines=["Nineveh exits: sacked and destroyed in 612 BCE by the Babylonians and Medes",
@@ -934,7 +932,7 @@ DP = [
                  "after the partition of Jin in 453 BCE; King Zhao's patronage, 311-279 BCE, belongs to the "
                  "next columns"],
        holds=["Kaushambi held at 60,000 as the leading Kuru-Panchala city before Pataliputra overtakes it"],
-       unranked=["Cerveteri 20,000 (displaced by the rank-10 cap)", "Susa", "Marib"],
+       unranked=["Cerveteri 20,000 (displaced by the table's cut-off)", "Susa", "Marib"],
        search="Babylon Ishtar gate reconstruction; Linzi Qi wall foundations; Carthage ancient harbours; Xiadu Yan capital; Rome Servian wall"),
 
     dp(13, 400, 301, "BCE",
@@ -951,19 +949,19 @@ DP = [
         item("Luoyang", 80000, 60000, 100000),
         item("Taranto", 60000, 40000, 80000)],
        "Chandragupta founds the Mauryan empire at Pataliputra as Alexander's generals carve up Egypt.",
-       "Alexandria enters the ranking with a deliberately low founding value rather than the compilation's 300,000-500,000.",
+       "Alexandria enters the table with a deliberately low founding value rather than the compilation's 300,000-500,000.",
        COMPI + " Pataliputra: Erdosy 1985 and the Cambridge World History regional study; Alexandria: Fraser 1972.",
-       "Low-to-moderate; the Chinese and Indian ranks rest on surveyed enclosure areas, the Mediterranean ones partly on texts",
+       "Low-to-moderate; the Chinese and Indian entries rest on surveyed enclosure areas, the Mediterranean ones partly on texts",
        entrants=["Pataliputra (Mauryan capital from c. 324 BCE)", "Alexandria (founded 331 BCE)",
                  "Taranto (Tarentum at its Magna Graecia peak)"],
-       declines=["Memphis falls out of the ranking: the Ptolemaic court ruled from Alexandria and the Delta, "
+       declines=["Memphis falls out of the table: the Ptolemaic court ruled from Alexandria and the Delta, "
                  "and the old capital's residential mass is not attested at this anchor",
-                 "Thebes falls out of the ranking: Ashurbanipal sacked it in 663 BCE, the Saite court then ruled "
+                 "Thebes falls out of the table: Ashurbanipal sacked it in 663 BCE, the Saite court then ruled "
                  "from Sais and the Persian satrap from Memphis, so Karnak kept its temple economy while the "
                  "administrative population went north (Hassan 1993)",
                  "Babylon 175,000 -> 100,000 after Xerxes damaged the temples (484 BCE) and Seleucus I moved the regional population to Seleucia (c. 305 BCE)",
                  "Veii gone: Rome took the Faliscan city in 396 BCE and its territory",
-                 "Athens stays unranked here: the attested figures count Attica's adult citizens, metics and "
+                 "Athens stays outside the table here: the attested figures count Attica's adult citizens, metics and "
                  "slaves rather than a walled urban footprint, so they are not comparable with this row's "
                  "town estimates (Hansen 1991)"],
        holds=["Xiadu 100,000 as Yan's northern capital", "Rome 35,000 -> 80,000 through the early Republican consolidation of Latium (Cornell 1995)"],
@@ -985,20 +983,20 @@ DP = [
         item("Xiadu", 80000, 50000, 100000),
         item("Babylon", 80000, 50000, 120000)],
        "The First Punic War opens the contest between Rome and Carthage for the western Mediterranean.",
-       "Carthage's 500,000 as rank 1 is replaced by the 100,000-250,000 archaeological consensus (Lancel; Hoyos).",
+       "Carthage's 500,000 as the leading figure is replaced by the 100,000-250,000 archaeological consensus (Lancel; Hoyos).",
        COMPI + " Carthage: Lancel 1995, Hoyos 2011; Seleucia: Adams 1965.",
-       "Low-to-moderate; Carthage, Rome and Alexandria are well cited, the Chinese ranks use upper bounds",
+       "Low-to-moderate; Carthage, Rome and Alexandria are well cited, the Chinese entries use upper bounds",
        entrants=["Antioch and Seleucia (Seleucid foundations, c. 300 BCE)"],
        declines=["Babylon 100,000 -> 80,000 as Seleucus I moved the court's population to Seleucia (c. 305 BCE)",
                  "Xiadu 100,000 -> 80,000 as Warring States fortifications were redrafted",
-                 "Kaushambi falls below rank 10 with no published figure at this anchor: the compilation's "
+                 "Kaushambi falls below the leading entry0 with no published figure at this anchor: the compilation's "
                  "180,000 is an aggressive upper bound the excavated mounds at Kosam do not support "
                  "(Smith 2006; Erdosy 1985)"],
        holds=["Rhodes excluded from this point onward: its walls enclose ~440 ha but much is non-residential, and the 200,000 flat line was never supported (Fairbank; Gabrielsen)",
              "Taranto 60,000 -> displaced after Rome's submission of the city in 272 BCE"],
-       unranked=["Rhodes 60,000 (displaced by the rank-10 cap)", "Kaushambi 60,000", "Qufu", "Shangqiu", "Taranto 55,000",
+       unranked=["Rhodes 60,000 (displaced by the table's cut-off)", "Kaushambi 60,000", "Qufu", "Shangqiu", "Taranto 55,000",
                  "Memphis recovers as a Ptolemaic nome capital under the early Ptolemies, but stays under the "
-                 "line until it re-enters the ten at the 200 BCE anchor"],
+                 "line until it re-enters the table at the 200 BCE anchor"],
        search="Alexandria Egypt Brucheion; Pataliputra Mauryan palisade; Linzi Qi walls; Carthage Tophet; Rome republican walls"),
 
     dp(15, 200, 1, "BCE",
@@ -1017,19 +1015,19 @@ DP = [
              why="re-enters under the Ptolemies: still Egypt's second city and the religious capital before Alexandria's monopoly tightened"),
         item("Babylon", 100000, 60000, 120000)],
        "Carthage burns in 146 BCE while the Han court rebuilds Chang'an as China's imperial capital.",
-       "Carthage's 150,000 here is Punic, before the 146 BCE destruction; the site is then unranked for 117 years.",
+       "Carthage's 150,000 here is Punic, before the 146 BCE destruction; the site is then outside the table for 117 years.",
        COMPI + " Xianyang is excluded: it was burnt in 206 BCE, before this anchor, and its population is inseparable from Chang'an.",
-       "Low-to-moderate; the Roman, Egyptian and Babylonian ranks are best supported, the Indian one is interpolated between Mauryan and Gupta peaks",
+       "Low-to-moderate; the Roman, Egyptian and Babylonian entries are best supported, the Indian one is interpolated between Mauryan and Gupta peaks",
        entrants=["Chang'an (as the Han western capital)", "Memphis re-enters at 100,000 under Ptolemaic and then Roman Egypt"],
        declines=["Carthage 200,000 -> 150,000 across the Second Punic War (Zama, 202 BCE), then destroyed in 146 BCE",
-                 "Luoyang leaves the ten: the Han court moved west to Chang'an in 202 BCE and the city kept only its commandery-administration scale",
+                 "Luoyang leaves the table: the Han court moved west to Chang'an in 202 BCE and the city kept only its commandery-administration scale",
                  "Pataliputra held at 300,000 only until the Mauryan collapse c. 185 BCE",
                  "Xiadu, Xinzheng and Shangqiu all exit with the Qin conquests (230-221 BCE)",
                  "Xianyang never appears: burnt by Xiang Yu in 206 BCE"],
        holds=["Rome 120,000 -> 200,000 as the imperial tribute economy forms", "Seleucia 200,000 at its Parthian peak"],
-       unranked=["Kaushambi abandoned after the Mauryan collapse c. 185 BCE; Linzi continues at its Qi-era scale inside the ten",
+       unranked=["Kaushambi abandoned after the Mauryan collapse c. 185 BCE; Linzi continues at its Qi-era scale in the table",
                  "Rhodes (a Roman-era town of 15,000-30,000)", "Qufu",
-                 "Taranto (Hannibal held the town from 212 BCE until Fabius Maximus retook it for Rome in 209 BCE, and the damage to its Sallentine plain kept it below the tenth in the second century BCE)"],
+                 "Taranto (Hannibal held the town from 212 BCE until Fabius Maximus retook it for Rome in 209 BCE, and the damage to its Sallentine plain kept it below the cut-off in the second century BCE)"],
        search="Rome republican forum; Alexandria Egypt royal quarter; Chang'an Han foundations; Seleucia Tell Umar; Babylon Ishtar gate"),
 
     dp(16, 1, 99, "CE",
@@ -1048,17 +1046,17 @@ DP = [
        "Augustus finds Rome brick and leaves it marble, with a state grain dole feeding the capital.",
        "Rome's range spans Storey's 450,000 to the annona-based 800,000; Chang'an uses the AD 2 census register.",
        COMPI + " Rome: Storey 1997 for the floor, Lo Cascio 1994 and Morley 1996 for the ceiling; Chang'an: Bielenstein 1947.",
-       "Moderate for ranks 1-4 (documented registers and grain lists); low for the Mesoamerican and Indian ranks",
-       entrants=["Memphis re-enters the ten as the Roman nome capital of Lower Egypt",
+       "Moderate for the first four entries (documented registers and grain lists); low for the Mesoamerican and Indian entries",
+       entrants=["Memphis re-enters the table as the Roman nome capital of Lower Egypt",
                  "El Mirador (Late Preclassic Maya lowlands)",
-                 "Teotihuacan is first ranked at the next anchor: its grid appears in the 1st century CE"],
-       declines=["Babylon falls out of the ranked ten: c. 305-300 BCE Seleucus I moved the region's administration "
+                 "Teotihuacan is first carried at the next anchor: its grid appears in the 1st century CE"],
+       declines=["Babylon falls out of the table: c. 305-300 BCE Seleucus I moved the region's administration "
                  "and court to his new Seleucia on the Tigris, and the lower Euphrates channel began shifting "
                  "across the old city (Appian, Syr. 57-58; Van De Mieroop 1997)",
                  "Memphis 100,000 -> 80,000 as Alexandria takes the royal residence, the customs and the grain fleet",
                  "Xianyang gone since 206 BCE"],
        holds=["Rhodes dropped from every row from here on: after Delos became a free port in 167 BCE it was no longer a metropolis"],
-       unranked=["Carthage after the 146 BCE destruction: nothing fills the Punic shells until the Augustan refoundation of c. 29 BCE, and the colony only re-enters the ten in the 2nd century CE",
+       unranked=["Carthage after the 146 BCE destruction: nothing fills the Punic shells until the Augustan refoundation of c. 29 BCE, and the colony only re-enters the table in the 2nd century CE",
                  "Babylon 50,000", "Jiankang (still a county town, not yet a capital)"],
        notes_extra="The old file kept Carthage at 500,000 through this anchor even though it recorded the 146 BCE destruction in its own notes; the city is now absent from 146-29 BCE and re-enters at colonial scale.",
        search="Rome Augustan marble city; Alexandria Egypt royal quarter; Chang'an Han Weiyang palace; El Mirador Mirador basin; Carthage Roman baths"),
@@ -1083,7 +1081,7 @@ DP = [
        "Trajan's Rome is the first city anywhere to reach a million, fed by Egypt's state grain fleet.",
        "The 1,000,000 figure is the annona-based consensus; Storey's household-density method is retained as the range floor.",
        COMPI + " Rome: Storey 1997 versus Lo Cascio 1994 and Morley 1996 (both schools kept in the range).",
-       "Moderate for ranks 1-4; low for Teotihuacan and the Indian ranks, where no register survives",
+       "Moderate for the first four entries; low for Teotihuacan and the Indian entries, where no register survives",
        entrants=["Teotihuacan enters - the previous dataset omitted the largest pre-industrial city in the Americas entirely",
                  "Carthage re-enters at 100,000: the colony filled out through the Julio-Claudian and Flavian grain trade"],
        declines=["Chang'an 250,000 -> 150,000 after the 23 CE sack and the loss of capital status",
@@ -1091,9 +1089,9 @@ DP = [
                  "Seleucia 200,000 -> 150,000 on the way to its destruction by Avidius Cassius in 165 CE"],
        holds=["Alexandria held at its Delia/Scheidel ceiling of 500,000", "El Mirador absent: abandoned c. 150 CE inside this window"],
        unranked=["El Mirador (abandoned c. 150 CE)",
-                 "Babylon 40,000 continues below the tenth: the drain of people and administration to Seleucia and "
+                 "Babylon 40,000 continues below the cut-off: the drain of people and administration to Seleucia and "
                  "then Sasanian Ctesiphon left it a temple town (Adams 1965; Van De Mieroop 1997)",
-                 "Memphis 60,000 stays below the tenth: under Roman rule Egypt's administration, tax and grain "
+                 "Memphis 60,000 stays below the cut-off: under Roman rule Egypt's administration, tax and grain "
                  "export ran through Alexandria, leaving Memphis a nome town with its Ptah and Apis cults "
                  "(Bagnall & Frier 1994)"],
        search="Rome Trajan's Forum and markets; Luoyang Han capital; Alexandria Serapeum; Teotihuacan Pyramid of the Sun; Antioch Turkey mosaics"),
@@ -1116,19 +1114,19 @@ DP = [
        "Septimius Severus' patronage turns Carthage into the grain capital of the Latin West.",
        "Roman Carthage reaches 100,000-300,000 (Grocock & Wilson, Carthage Papers), second only to Rome in the West.",
        COMPI + " Roman Carthage: Grocock & Wilson in Carthage Papers (JRA Suppl. 28); Ctesiphon: Adams 1965.",
-       "Low-to-moderate; several ranks use published upper bounds, Seleucia sits deliberately inside its post-165 CE decline",
+       "Low-to-moderate; several entries use published upper bounds, Seleucia sits deliberately inside its post-165 CE decline",
        entrants=["Ctesiphon (Parthian royal residence, then Sasanian capital from 226 CE)"],
        declines=["Seleucia 150,000 -> 60,000: sacked in 165 CE and again under Septimius Severus (c. 194 CE)",
                  "Chang'an 150,000 -> 100,000 after Dong Zhuo's evacuation of the court in 190 CE",
                  "Alexandria 500,000 -> 400,000 after the suppressions of the 270s (Zenobia's revolt, Domitius Domitianus)"],
        holds=["Rome held at 1,000,000 through the Severan age - the regionary building counts of c. 312 CE support the plateau"],
-       unranked=["Linzi falls out as an ordinary commandery town with no figure reaching the ten at this "
+       unranked=["Linzi falls out as an ordinary commandery town with no figure reaching the table at this "
                  "anchor (Bielenstein 1947; Beck 1986)",
-                 "Babylon 30,000 continues below the tenth, emptied toward Seleucia and Ctesiphon while the "
+                 "Babylon 30,000 continues below the cut-off, emptied toward Seleucia and Ctesiphon while the "
                  "Euphrates channel shifted across its quarters (Adams 1965; Van De Mieroop 1997)",
-                 "Memphis 50,000 stays below the tenth as the Roman administration and the Nile grain trade ran "
+                 "Memphis 50,000 stays below the cut-off as the Roman administration and the Nile grain trade ran "
                  "through Alexandria (Bagnall & Frier 1994)",
-                 "Kaushambi stays below the tenth: the Mauryan court moved to Pataliputra c. 300 BCE and the "
+                 "Kaushambi stays below the cut-off: the Mauryan court moved to Pataliputra c. 300 BCE and the "
                  "Yamuna's floods cut into the old town, leaving a cult site marked by Ashoka's pillar "
                  "(Smith 2006; Erdosy 1985)"],
        search="Rome Severan era; Carthage Antonine baths; Luoyang Eastern Han; Teotihuacan Avenue of the Dead; Ctesiphon Taq Kasra"),
@@ -1152,15 +1150,15 @@ DP = [
        "Constantine refounds Byzantium in 330 CE with its own senate, and the new Rome fills in a generation.",
        "Constantinople's 320,000 is a mid-century value: Byzantium before 330 CE is the same entity, not a second city.",
        COMPI + " Constantinople: Mango 1959 with Ward-Perkins' comparison against Rome; Jiankang: Chittick 2020.",
-       "Low-to-moderate; the Roman and Egyptian ranks are the best documented, Antioch and Ctesiphon are area-scaled",
+       "Low-to-moderate; the Roman and Egyptian entries are the best documented, Antioch and Ctesiphon are area-scaled",
        entrants=["Constantinople (refounded 330 CE)", "Jiankang (Eastern Jin capital, 317 CE)"],
        declines=["Seleucia exits permanently: destroyed after 165 CE and absorbed by Ctesiphon - the old dataset froze it at 200,000 for 240 more years",
                  "Rome 1,000,000 -> 900,000 after the 3rd-century crisis and the 330 CE capital transfer",
                  "Alexandria 400,000 -> 300,000 after the 297-298 CE siege"],
        holds=["Carthage 180,000 -> 250,000 as the African grain capital", "Antioch 200,000 (Liebeschuetz's 4th-century figure)"],
-       unranked=["Teotihuacan 95,000 (displaced by the rank-10 cap; re-ranked at the next anchor)", "Pataliputra holds rank 4",
+       unranked=["Teotihuacan 95,000 (left out of the table here; returns at the next anchor)", "Pataliputra, at 300,000, is carried in the table",
                  "Linzi (an ordinary commandery town since the Han deported Qi's households west, with no Jin-period count of its own)",
-                 "Babylon under the Sasanians: a small town among the temple ruins, below the ten (Radner 2020)"],
+                 "Babylon under the Sasanians: a small town among the temple ruins, below the cut-off (Radner 2020)"],
        proxy="330 CE for Constantinople's refoundation; 361 CE for the Ammianus figure",
        search="Rome Regionary catalogues; Constantinople Theodosian walls; Alexandria late antique; Ctesiphon Sasanian palace; Jiankang Nanjing Six Dynasties"),
 
@@ -1185,7 +1183,7 @@ DP = [
        "Low-to-moderate; the Roman and Byzantine figures are the most contested, Antioch and Ctesiphon are area-scaled",
        entrants=["Teotihuacan re-enters at its 100,000 plateau"],
        declines=["Rome 900,000 -> 700,000 after the Visigothic sack of 410 CE and the loss of African grain",
-                 "Luoyang 200,000 -> 90,000 after the 311 CE sack and the Later Qin warfare, dropping it below the ten; the Northern Wei court declares it the new capital in 493 CE",
+                 "Luoyang 200,000 -> 90,000 after the 311 CE sack and the Later Qin warfare, dropping it below the cut-off; the Northern Wei court declares it the new capital in 493 CE",
                  "Pataliputra 300,000 -> 250,000 with the late Gupta contraction"],
        holds=["Constantinople 320,000 -> 480,000 (Theodosian walls, dole expansion)",
              "Alexandria 300,000 -> 250,000 continuing the post-298 contraction"],
@@ -1212,7 +1210,7 @@ DP = [
        "Justinian's Constantinople is the world's largest city when the plague of 541 arrives.",
        "The old file's five-way 500,000 tie is replaced by ordered, individually sourced estimates.",
        COMPI + " Constantinople: Ward-Perkins 2007 and Mango; Jiankang: Chittick 2020; Rome: Wickham 2005.",
-       "Low-to-moderate; ranks 1-2 are well argued, the Indian and Mesoamerican ranks are inferences",
+       "Low-to-moderate; the first two entries are well argued, the Indian and Mesoamerican entries are inferences",
        entrants=["Luoyang re-enters at 400,000 as the Northern Wei capital (493-534 CE)", "Kannauj absent here: Kanyakubja only rises under Harsha (606-647 CE)"],
        declines=["Rome 700,000 -> 100,000: the 455 CE Vandal sack and the 537-540 Gothic war ended annona-scale provisioning",
                  "Carthage exits: captured by the Vandals in 439 CE and reduced under Vandal and later Byzantine rule (the 533-534 reconquest did not restore its 300,000)",
@@ -1245,7 +1243,7 @@ DP = [
              why="a papal and Lombard-town landscape: Wickham puts early medieval Rome at 30,000-50,000"),
         item("Teotihuacan", 35000, 20000, 40000,
              why="collapse c. 550-650 CE: the administrative core was burnt and the population fell to 30,000 or fewer")],
-       "Sui China digs the Grand Canal and builds a new eastern capital; Teotihuacan's era is over.",
+       "The Sui sack Jiankang in 589 CE and rebuild China around the Grand Canal; Teotihuacan's era is over.",
        "Constantinople is no longer frozen at 400,000: the 7th-century evidence shows real contraction to 150,000-300,000.",
        COMPI + " Constantinople's contraction: Mango 1990, Magdalino, and Kaldellis in Bassett ed. 2022; Tikal: Lentz et al. 2014.",
        "Low-to-moderate; several Chinese estimates are rounded, Teotihuacan's terminal value is a modelled collapse range",
@@ -1256,7 +1254,7 @@ DP = [
                  "Teotihuacan 100,000 -> 35,000 across the burning of its administrative core",
                  "Rome 100,000 -> 50,000 under Lombard pressure and the shrinking papal estate",
                  "Pataliputra exits: Xuanzang in 637 CE recorded about 1,000 houses inside the ruins of the Mauryan walls",
-                 "Carthage survives until 698 CE but falls below the ranked ten under Vandal and Byzantine rule"],
+                 "Carthage survives until 698 CE but falls below the cut-off under Vandal and Byzantine rule"],
        holds=["Chang'an 150,000 -> 300,000 on the Sui-Tang refoundation", "Luoyang's 400,000 is a new Sui figure, not a carry-forward"],
        area_note="Not established for Luoyang at this anchor: the Sui Eastern Capital's walled area has no single published survey figure",
        proxy="605 CE for Sui Luoyang; 589 CE for Jiankang's destruction; 606 CE for Harsha's accession at Kannauj",
@@ -1281,7 +1279,7 @@ DP = [
        "Tang Chang'an becomes the world's greatest city as the Umayyads install themselves at Fustat.",
        "Constantinople's 70,000 replaces the old frozen 400,000 and follows the archaeological contraction consensus.",
        COMPI + " Chang'an: Xiong 2000 on the 742 CE register; Fustat: Kubiak 1987; Tikal: Lentz et al. 2014.",
-       "Low-to-moderate; Tang and Islamic ranks rest on registers and excavation, Mesoamerican ones on LiDAR scaling",
+       "Low-to-moderate; Tang and Islamic entries rest on registers and excavation, Mesoamerican ones on LiDAR scaling",
        entrants=["Fustat (the first Muslim capital of Egypt, after 641 CE)", "Guangzhou (maritime trade quarter under the Tang)"],
        declines=["Ctesiphon absent: conquered in 637 CE and eclipsed by Baghdad's foundation in 762 CE - the old file carried it at 250,000 through 900 CE",
                  "Alexandria 170,000 -> 110,000 once the Arab administration moved Egypt's capital to Fustat (641 CE)",
@@ -1296,6 +1294,9 @@ DP = [
        [item("Chang'an", 800000, 500000, 1000000),
         item("Baghdad", 500000, 280000, 900000,
              why="the IROWS 'Baghdad Problem' spans Chandler's 700,000-900,000, Modelski's 175,000 and Lassner's 560,000 bath-count estimate"),
+        item("Angkor", 90000, 60000, 120000,
+             why="the 770-888 CE core estimate is 89,137 at 15.2 persons/ha; the ~3,000 km2 region's 248,696 "
+                 "is agro-urban hinterland, not the city"),
         item("Kannauj", 180000, 100000, 250000),
         item("Luoyang", 200000, 150000, 300000,
              why="devastated when the An Lushan rebellion captured it in 756 CE; never regained its 742 CE scale"),
@@ -1306,19 +1307,25 @@ DP = [
              why="recovery under the Phrygian and Macedonian dynasties toward 100,000-150,000"),
         item("Kyoto", 80000, 50000, 150000,
              why="Heian-kyo, founded 794 CE: the western half (Ukyo) was already depopulating toward the Sakyo (McCullough, CHJ vol. 2)"),
-        item("Tikal", 60000, 45000, 90000),
-        item("Cordoba", 40000, 25000, 50000,
-             why="the emiral capital from 756 CE; the 450,000 figure belongs to the 10th-century caliphate, not to 800 CE")],
-       "Harun al-Rashid's round city of Baghdad draws soldiers and scholars; Heian-kyo is founded in 794.",
-       "Baghdad's compilation peak of 700,000 is replaced by Lassner's method with the whole debate shown as a range.",
-       COMPI + " Baghdad: Lassner 1970/1980 with the IROWS comparison table; Cordoba: Torres Balbas 1971 and the Brill companion.",
-       "Moderate for the Tang and Abbasid capitals; low for the Mesoamerican, Indian and Guangzhou ranks",
-       entrants=["Baghdad (founded 762 CE)", "Cordoba (emiral capital from 756 CE)", "Kyoto (Heian-kyo, founded 794 CE)"],
+        item("Tikal", 60000, 45000, 90000)],
+       "Harun al-Rashid's Baghdad and Tang Chang'an are the great capitals, and the Japanese court moves to Heian-kyo in 794.",
+       "Baghdad's compilation peak of 700,000 is replaced by Lassner's method with the whole debate shown as a "
+       "range; Angkor's civic core enters the table.",
+       COMPI + " Baghdad: Lassner 1970/1980 with the IROWS comparison table; Cordoba: Torres Balbas 1971 and "
+       "the Brill companion; Angkor: Klassen et al. 2021 with the Carter et al. 2021 summary range.",
+       "Moderate for the Tang and Abbasid capitals; low for the Mesoamerican, Indian and Guangzhou entries and "
+       "for the modelled Angkor core",
+       entrants=["Baghdad (founded 762 CE)", "Kyoto (Heian-kyo, founded 794 CE)",
+                 "Angkor (the civic-ceremonial core of the Roluos-to-Yasodharapura mound grid)"],
        declines=["Antioch exits: the 526 CE earthquake and Khosrow I's sack of 540 CE, which deported much of the population to Persia, left it a regional town (Downey 1961)",
                  "Luoyang 400,000 -> 200,000 after the An Lushan rebellion (755-763 CE)",
-                 "Carthage absent: the Umayyad conquest of 698 CE ended the city, and Tunis took over (the old file still ranked it at 500,000)"],
+                 "Carthage absent: the Umayyad conquest of 698 CE ended the city, and Tunis took over (the old file still carried it at 500,000)"],
        holds=["Chang'an at the High Tang plateau of 800,000", "Constantinople 70,000 -> 110,000 on the 9th-century recovery"],
-       unranked=["Rome 30,000 inside the Aurelian wall with the annona long gone", "Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it above the tenth)",
+       unranked=["Cordoba 40,000, displaced from the table by Angkor's entry",
+                 "Rome 30,000 inside the Aurelian wall with the annona long gone",
+                 "Kaifeng (Bianzhou) 55,000, the Xuanwu military commission's canal port behind Li Mian's 781 "
+                 "wall, an 8.34 km2 garrison town rather than the 577,507 mouths the 742 register gives for "
+                 "the whole of Chenliu commandery", "Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it above the cut-off)",
                  "Nishapur (the twin towns of Nishapur and Kanarudih are described by the geographers, but the count that makes them a city is the Samanid tax book of 1015-16 CE, not the 8th century)",
                  "Merv (ten quarters behind walls of several hundred hectares, described and surveyed but never counted before the Seljuq era; the Abbasid garrison town of Khurasan has no published headcount)"],
        search="Baghdad Round City 762; Chang'an Tang market wards; Kyoto Heian-kyo Suzaku gate; Cordoba emiral; Fustat arcades"),
@@ -1326,7 +1333,12 @@ DP = [
     dp(25, 900, 999, "CE",
        [item("Baghdad", 320000, 150000, 400000,
              why="the Samarra relocation (836-892 CE) and Buyid instability cut the city well below its early-Abbasid peak"),
-        item("Kannauj", 200000, 100000, 250000),
+        item("Angkor", 75000, 50000, 100000,
+             why="the 889-1001 CE core estimate is 76,796 at 13.8 persons/ha; the ~3,000 km2 region's 525,313 "
+                 "is agro-urban hinterland, not the city"),
+        item("Kannauj", 200000, 100000, 250000,
+             why="the Pratihara imperial seat from c. 816 CE: Mahendrapala I holds north India from the city until "
+                 "his death c. 910, and Indra III's Rashtrakutas sack it in 916, inside this window"),
         item("Chang'an", 150000, 100000, 200000,
              why="sacked by Huang Chao in 880-881 CE and formally dismantled as a capital in 904 CE, when the population was relocated to Luoyang"),
         item("Fustat", 150000, 100000, 200000),
@@ -1335,24 +1347,29 @@ DP = [
         item("Kyoto", 120000, 80000, 150000),
         item("Luoyang", 100000, 50000, 150000,
              why="devastated in the same 880-881 CE fighting that took Chang'an, then briefly repopulated as the forced relocation arrived"),
-        item("Cordoba", 80000, 50000, 100000),
-        item("Rome", 25000, 20000, 40000,
-             why="the late-9th-century city of the papal aristocracy: Wickham's range of 20,000-30,000")],
-       "The Abbasid caliphate fragments, Maya cities stand abandoned, and Tang China falls in 907.",
-       "Chang'an's frozen 600,000 is replaced by the documented post-880 collapse; Baghdad falls from 500,000 to 320,000.",
-       COMPI + " Baghdad: Lassner; Kyoto: McCullough in CHJ vol. 2; Rome: Wickham 2005.",
+        item("Cordoba", 80000, 50000, 100000)],
+       "Tang China falls in 907 as the Abbasids fragment; Cordoba's emirs flourish and the Khmer capital moves to Yasodharapura.",
+       "Chang'an's frozen 600,000 is replaced by the documented post-880 collapse; Baghdad falls from 500,000 "
+       "to 320,000.",
+       COMPI + " Baghdad: Lassner; Kyoto: McCullough in CHJ vol. 2; Angkor: Klassen et al. 2021 core model; "
+       "Rome: Wickham 2005.",
        "Low-to-moderate; the 10th-century transition is the least documented end of the series",
-       entrants=["Rome re-enters at 25,000, the smallest rank-10 entry in the dataset"],
+       entrants=["Angkor (the civic core, 76,796 in 889-1001 CE)"],
        declines=["Baghdad 500,000 -> 320,000 (Samarra 836-892 CE, then Buyid fragmentation)",
                  "Chang'an 800,000 -> 150,000 (the Huang Chao sack of 880-881 CE, the 904 CE abandonment)",
                  "Luoyang 200,000 -> 100,000 (devastated 880-881 CE)",
                  "Tikal exits: the last dated monument is 869 CE and the site is abandoned in the following decades"],
        holds=["Constantinople recovers slowly toward 130,000",
-             "Pataliputra is unranked here: the Gupta capital had shrunk to a river-eroded town since the 6th century CE and the road of empire ran west to Kannauj",
-             "Ctesiphon is unranked here: the Arab capture of al-Mada'in in 637 CE and the garrison foundation of Kufa in 638 CE moved the population across the Tigris, leaving the royal city a ruin field",
-             "Carthage is unranked here: the Umayyad conquest of 698 CE ended the walled city and its harbour trade passed to Tunis",
-             "Alexandria stays below the ranked ten at ~80,000 after the shift of power to Fustat/Cairo"],
-       search="Baghdad Samarra 9th century; Chang'an Huang Chao sack; Kyoto Heian period; Fustat Cairo; Cordoba Mezquita early"),
+              "Angkor 90,000 -> 75,000 as the model moves from the 770-888 to the 889-1001 period, while Yasovarman I moved the capital to Yasodharapura",
+             "Pataliputra is outside the table here: the Gupta capital had shrunk to a river-eroded town since the 6th century CE and the road of empire ran west to Kannauj",
+             "Ctesiphon is outside the table here: the Arab capture of al-Mada'in in 637 CE and the garrison foundation of Kufa in 638 CE moved the population across the Tigris, leaving the royal city a ruin field",
+             "Carthage is outside the table here: the Umayyad conquest of 698 CE ended the walled city and its harbour trade passed to Tunis",
+             "Alexandria stays below the cut-off at ~80,000 after the shift of power to Fustat/Cairo"],
+       unranked=["Rome 25,000, displaced from the table by Angkor's entry rather than by any loss",
+                 "Kaifeng (Bianzhou) 70,000, Zhu Quanzhong's Xuanwu base and the canal entrepot the Five "
+                 "Dynasties take as their capital"],
+       search="Baghdad Samarra 9th century; Chang'an Huang Chao sack; Kyoto Heian period; Fustat Cairo; "
+              "Cordoba Mezquita early; Kannauj Pratihara brick temples Ganges"),
 
     # ---- the 1000-2025 CE extension ------------------------------------------------
     # Definition classes change twice inside this block: once at 1800, when the counts move from
@@ -1360,7 +1377,9 @@ DP = [
     # harmonized series takes over. Both breaks are named in every affected basis cell.
     dp(26, 1000, 1099, "CE",
        [item("Kaifeng", 550000, 400000, 700000),
-        item("Angkor", 500000, 350000, 530000),
+        item("Angkor", 75000, 50000, 100000,
+             why="the 889-1001 CE core estimate is 76,796, unchanged from 900 CE; the region's 525,313 is "
+                 "agro-urban hinterland"),
         item("Cordoba", 300000, 200000, 450000,
              why="the caliphate proclaimed in 929 CE, Madinat al-Zahra from 936 CE and the court, factory and "
                  "guard corps they carried into the city"),
@@ -1380,25 +1399,24 @@ DP = [
        "Kaifeng first tops the series: the Song court made it the eastern capital in 960 CE and fed it by four "
        "canal grain routes, which is the mechanism behind the largest city the world had yet registered.",
        COMPI + " Kaifeng and Hangzhou: Shiba 1969 with Hartwell 2008's register critique and Smith's fiscal-unit "
-       "warning in CHC 5.1; Angkor: the Klassen et al. 2021 LiDAR model, a low-density regional count rather than a "
-       "walled-city headcount; Cairo: Creswell's measured fabric and the al-Maqrizi market topography.",
-       "Low-to-moderate; no medieval city in this row has a headcount, and the Chinese ranks are register "
+       "warning in CHC 5.1; Angkor: Klassen et al. 2021's core model; Cairo: Creswell's measured fabric and the "
+       "al-Maqrizi market topography.",
+       "Low-to-moderate; no medieval city in this row has a headcount, and the Chinese entries are register "
        "multiplied by a disputed household size",
        entrants=["Kaifeng (the Song eastern capital from 960 CE, fed by the Bian, Jin, Cai and Guang canals)",
-                 "Angkor (Yasodharapura, whose occupation mounds the LiDAR survey dates to this century)",
                  "Cairo (the Fatimid walled city of 969 CE, counted together with Fustat from this anchor)"],
        declines=["Chang'an gone: sacked by Huang Chao in 880-881 CE, its walls dismantled and its people moved to "
                  "Luoyang in 904 CE, and never rebuilt as a capital under the Five Dynasties (Xiong 2000)",
                  "Fustat absorbed: the Fatimid walled Cairo of 969 CE took Egypt's court, garrison and "
                  "administration, so the two are counted as one conurbation from this anchor (Creswell 1932-60)",
-                 "Luoyang continues below the ten here: the Song made Kaifeng the capital in 960 CE and left "
+                 "Luoyang continues below the cut-off here: the Song made Kaifeng the capital in 960 CE and left "
                  "Luoyang a secondary Western Capital without its Tang granary administration (Bielenstein 1947)",
-                 "Rome continues below the ten here: the city of the papal aristocracy stayed at 20,000-30,000, "
-                 "below every rank in this row (Wickham 2005)",
+                 "Rome continues below the cut-off here: the city of the papal aristocracy stayed at 20,000-30,000, "
+                 "below every figure in this row (Wickham 2005)",
                  "Baghdad 320,000 -> 200,000: the Buyid brother-wars of the 970s and 980s, the destruction of the "
                  "caliphal palaces and the salinisation of the Sawad grain lands cut the city back (Kennedy 2004; "
                  "Morgan 1986)"],
-       holds=["Cordoba 80,000 -> 300,000 between the emiral and the caliphal city, the only European rank above "
+       holds=["Cordoba 80,000 -> 300,000 between the emiral and the caliphal city, the only European entry above "
               "200,000 in this row",
               "Constantinople 130,000 -> 250,000 on the 9th- and 10th-century Macedonian recovery",
               "Kannauj at 180,000 while the Pratihara state still held Kanauj against the Palas",
@@ -1409,8 +1427,9 @@ DP = [
               "Fustat Cairo excavations"),
 
     dp(27, 1100, 1199, "CE",
-       [item("Angkor", 700000, 650000, 800000,
-             why="the model's 1002-1112 period gives 761,663 people across the Greater Angkor Region"),
+       [item("Angkor", 115000, 80000, 150000,
+             why="the 1002-1112 CE core estimate is 117,288 at 36.7 persons/ha; the region's 761,663 is "
+                 "agro-urban hinterland"),
         item("Kaifeng", 600000, 500000, 800000),
         item("Constantinople", 300000, 250000, 400000,
              why="the Komnenian peak, with the Italian merchant quarters outside the walls along the Golden Horn"),
@@ -1422,12 +1441,11 @@ DP = [
         item("Kannauj", 140000, 80000, 200000),
         item("Kyoto", 130000, 100000, 200000),
         item("Guangzhou", 125000, 60000, 200000)],
-       "Sulawesi and the Khmer baray: Angkor overtakes every walled city in the world without a single street grid.",
-       "Angkor takes rank 1 as a region-scale settlement counted from mapped mounds, which is a different "
-       "definition from the register cities below it and is stated in every cell.",
-       COMPI + " Angkor: Klassen et al. 2021 (doi:10.1126/sciadv.abf8441) model periods; Kaifeng: Shiba 1969 with "
+       "Emperor Huizong's Kaifeng, the Komnenian restoration at Constantinople and Seljuk Merv flourish.",
+       "Kaifeng leads on the Song registers, with Constantinople and Hangzhou tied behind it.",
+       COMPI + " Angkor: Klassen et al. 2021 (doi:10.1126/sciadv.abf8441) core model; Kaifeng: Shiba 1969 with "
        "the 1102 guard-unit and grain-transport figures; Merv: Barthold 1977 on Seljuk Khurasan.",
-       "Low; the Khmer total is modelled and the Khurasan ranks rest on geographers' descriptions",
+       "Low; the Khmer core is modelled and the Khurasan entries rest on geographers' descriptions",
        entrants=["Merv (the Seljuk capital of Khurasan, at the head of the oasis canal system)"],
        declines=["Cordoba gone: the fitna of 1009-1031 and the abolition of the caliphate in 1031 broke the city "
                  "into taifa factions, and Alfonso VI took Toledo in 1085 with Cordoba next (Collins; the Brill "
@@ -1437,6 +1455,7 @@ DP = [
                  "Baghdad 200,000 -> 170,000 under Seljuk military government, the court at Isfahan rather than on "
                  "the Tigris"],
        holds=["Constantinople 250,000 -> 300,000 across the Komnenian restoration (Mango 1990)",
+              "Angkor 76,796 -> 117,288 as the 11th-century temple foundations expanded the civic core",
               "Hangzhou 220,000 -> 300,000 as the Song southern prefecture grew toward its capital role",
               "Cairo held near 190,000 after the famine years of al-Mustansir",
               "Kaifeng at 600,000 with the Wang Anshi reforms' registers and the 1102 guard musters"],
@@ -1447,8 +1466,9 @@ DP = [
        search="Angkor Wat bas-reliefs city; Kaifeng Along the River during Qingming; Merv Seljuk oasis; Constantinople Komnenian; Cordoba taifa"),
 
     dp(28, 1200, 1299, "CE",
-       [item("Angkor", 850000, 800000, 900000,
-             why="Jayavarman VII's rebuilding after the 1177 Cham sack puts the 1181-1300 model period at 903,811"),
+       [item("Angkor", 160000, 110000, 210000,
+             why="Jayavarman VII's rebuilding after the 1177 Cham sack raises the 1181-1300 core estimate to "
+                 "159,852; the region's 903,811 is agro-urban hinterland"),
         item("Kaifeng", 450000, 400000, 700000,
              why="the Jin capital of Kaifeng fu after 1127, whose northern registers Hartwell reads as overstating "
                  "surviving urban population"),
@@ -1456,7 +1476,10 @@ DP = [
              why="the Southern Song capital from 1138, the Lin'an palace city and its canal suburbs"),
         item("Constantinople", 320000, 250000, 400000,
              why="the largest the city ever got before the Fourth Crusade took it in 1204"),
-        item("Cairo", 195000, 150000, 250000),
+        item("Cairo", 195000, 150000, 250000,
+             why="the Ayyubid building programme after the Fatimid caliphate fell in 1171: the Citadel on the "
+                 "Muqattam begun 1176-83 and carried on under al-Adil I (1200-1207), the unified wall joining Cairo "
+                 "to Fustat, and the roofed markets and crowded streets Ibn Jubayr described in 1183-84"),
         item("Merv", 190000, 150000, 250000),
         item("Guangzhou", 180000, 80000, 250000,
              why="the Yuan maritime trade office and the Muslim merchant quarter of the fanfang"),
@@ -1465,15 +1488,15 @@ DP = [
         item("Baghdad", 130000, 80000, 150000,
              why="the caliph al-Nasir rebuilt the Ridwan-street core, but the city was no longer the capital of a "
                  "united caliphate")],
-       "The year before the Mongols: Angkor, Hangzhou and Merv are all bigger than any European city has ever been.",
+       "Jayavarman VII rules from Angkor Thom while Song Hangzhou and Jin Kaifeng flourish, on the eve of the Mongol conquests.",
        "Constantinople's 320,000 is the pre-1204 ceiling; the sack that follows is the sharpest documented "
        "collapse in the whole series.",
        COMPI + " Khurasan: Barthold 1977 and Morgan 1986 on the 1220-21 destructions; Guangzhou: Chaffee 2018 on "
        "the Muslim merchant quarter; Hangzhou: Gernet 1962 read against the register critique.",
-       "Low-to-moderate; the Khurasan ranks are the best-documented pre-Mongol figures in the series and the "
+       "Low-to-moderate; the Khurasan entries are the best-documented pre-Mongol figures in the series and the "
        "post-Mongol ones are archaeology, not text",
        entrants=["Nishapur (the twin towns of Nishapur and Kanarudih under the Khwarezmshahs)",
-                 "Baghdad re-enters at 130,000, the smallest rank in the row"],
+                 "Baghdad re-enters at 130,000, the smallest figure in the row"],
        declines=["Kannauj gone: the Ghurids took and sacked the city in 1192-94 CE, and the Muslim governors of "
                  "the Ganga-Yamuna doab made Lahore and then Delhi their seats instead of Kanauj (the Chand and "
                  "Kalhana chronicles as read in the Cambridge histories)",
@@ -1481,16 +1504,19 @@ DP = [
                  "the libraries, and the 1128-1142 resettlement left the city a northern provincial capital",
                  "Cairo 190,000 -> 195,000 is a hold, not a rise: the Ayyubid building programme after 1176 CE "
                  "offset the last Fatimid contraction"],
-       holds=["Angkor at 850,000 across the 1181-1300 model period (Klassen et al. 2021)",
+       holds=["Angkor at 160,000 across the 1181-1300 core estimate (Klassen et al. 2021)",
               "Constantinople 300,000 -> 320,000 on the Angelos-era Italian trade quarters",
               "Hangzhou 300,000 -> 400,000 as the Southern Song court, army and mint concentrated after 1138 CE"],
        unranked=["Tabriz, the Ilkhanid capital only after 1258 CE", "Damascus and Aleppo under the Ayyubids",
                  "Chengdu and Suzhou on Song registers alone", "Anhilwara Patan after the Chalukya fall",
                  "Venice and Florence below 100,000 before the taille rolls"],
-       search="Angkor Jayavarman VII Ta Prohm; Kaifeng Jin capital; Hangzhou Southern Song Lin'an; Merv Khwarezmshah; Baghdad Nasir"),
+       search="Angkor Jayavarman VII Ta Prohm; Kaifeng Jin capital; Hangzhou Southern Song Lin'an; Merv Khwarezmshah; Baghdad Nasir; "
+              "Cairo Ayyubid citadel 1176 al-Adil; Ibn Jubayr Cairo roofed markets 1184"),
 
     dp(29, 1300, 1399, "CE",
-       [item("Angkor", 900000, 800000, 950000),
+       [item("Angkor", 160000, 110000, 210000,
+             why="the 1181-1300 core estimate is 159,852, held from 1200 CE; the region's 903,811 is "
+                 "agro-urban hinterland"),
         item("Hangzhou", 450000, 300000, 600000,
              why="the Yuan Lin'an lu registers and Marco Polo's description of a city of ten-thousand bridges"),
         item("Beijing", 300000, 200000, 400000,
@@ -1506,12 +1532,13 @@ DP = [
         item("Kyoto", 150000, 100000, 250000),
         item("Venice", 85000, 60000, 100000,
              why="the church-hearth enumerations behind the Russell series as digitised by Cesaretti et al. 2016")],
-       "The century that empties Khurasan and fills Paris: the Mongol peace ends and the Chinese canals turn south.",
-       "Paris and Venice enter on the digitised medieval hearth and taille rolls rather than on the compilation, "
-       "so their ranks are auditable against the rolls themselves.",
+       "Marco Polo's Hangzhou, Mamluk Cairo and Philip IV's Paris trade across the Mongol peace.",
+       "Hangzhou and Paris trade under the Mongol peace, and Angkor's court turns to Theravada Buddhism.",
        COMPI + " Paris and Venice: Cesaretti et al. 2016 (doi:10.1371/journal.pone.0162678); Dadu/Beijing: the "
        "Fudan Yuan and Ming volumes; Cairo: the al-Maqrizi waqf and dole material; Angkor: Klassen et al. 2021.",
-       "Low-to-moderate; the European ranks are roll-based, the Asian ones register- and model-based",
+       "Low-to-moderate; the European entries are roll-based, the Asian ones register- and model-based",
+       area_note="Not established: no published survey gives a built-up area for Hangzhou at this anchor, so no "
+                 "density is derived",
        entrants=["Paris (the Capetian capital of the taille rolls, the first European city above 200,000 since "
                  "Cordoba)",
                  "Beijing as Dadu (the Yuan capital walled from 1267-72 CE)",
@@ -1526,7 +1553,7 @@ DP = [
                  "1328-1332 fighting drained its canal trade (Hartwell 2008)",
                  "Cairo 195,000 -> 220,000 is a rise, not a hold: the Mamluk capital absorbed the refugee trade of "
                  "the post-1258 Near East and the sultans' waqf building"],
-       holds=["Angkor 850,000 -> 900,000 at the model's 1181-1300 ceiling (Klassen et al. 2021)",
+       holds=["Angkor 160,000 held at the 1181-1300 core estimate (Klassen et al. 2021)",
               "Hangzhou 400,000 -> 450,000 as the Yuan provincial market it remained after 1276 CE",
               "Guangzhou and Kyoto held at their 1200 CE levels",
               "Constantinople 320,000 -> 180,000: the 1204 Latin occupation, the 1235-1261 decline and the "
@@ -1535,16 +1562,14 @@ DP = [
                  "1260 Mongol raids", "Delhi under the Khaljis: the sultanate's capital since 1206 CE, but "
                  "Alauddin Khalji's accounts of 1308-1312 CE tax houses and ration the markets rather than "
                  "count inhabitants", "Quanzhou at its Yuan maritime peak",
-                 "Florence below the tenth before the 1348 plague", "Tula, abandoned by c. 1150 CE"],
+                 "Florence below the cut-off before the 1348 plague", "Tula, abandoned by c. 1150 CE"],
        search="Dadu Kublai Khan canal 1293; Paris taille roll 1292; Venice Rialto hearth counts; Angkor Thom face towers; Kaifeng Yuan decline"),
 
     dp(30, 1400, 1499, "CE",
-       [item("Angkor", 450000, 300000, 600000,
-             why="the radiocarbon sequence shows temple discontinuities from the mid-14th century, not a sack"),
-        item("Hangzhou", 350000, 250000, 450000),
+       [item("Hangzhou", 350000, 250000, 450000),
         item("Nanjing", 300000, 250000, 500000,
-             why="the Ming capital from 1368 CE behind a wall circuit of some 35 km2, the largest city wall in the "
-                 "world at that date"),
+             why="the Ming capital from 1368 CE behind some 35 km of brick wall with thirteen gates, completed in "
+                 "1393 - the longest city wall circuit in the world at that date"),
         item("Cairo", 200000, 120000, 250000,
              why="the Mamluk city after the 1348-1349 plague, which the chronicles put at a third or more of "
                  "population lost"),
@@ -1562,17 +1587,18 @@ DP = [
                  "describing villages inside the walls")],
        "Plague, Timur and the Ming refounding of Beijing: three ways a fifteenth-century city can lose a hundred "
        "thousand people.",
-       "Beijing's 120,000 is the emptiest it ever was, and the reason it triples at the next anchor is a court "
-       "decree rather than a harvest.",
+       "Beijing's 120,000 is the emptiest it ever was; the Yongle transfer will refill it by decree, not by harvest.",
        COMPI + " Venice and Paris: Cesaretti et al. 2016; Nanjing and Beijing: the Fudan Ming volume with Naquin "
        "2000 for the later city; Angkor: Carter et al. 2019 (doi:10.1073/pnas.1821879116).",
        "Low; the 14th-century European rolls are post-plague troughs and the Chinese figures are register bands",
+       area_note="Not established: no published survey gives a built-up area for Hangzhou at this anchor, so no "
+                 "density is derived",
        entrants=["Nanjing (the Hongwu Ming capital from 1368 CE)",
-                 "Vijayanagara's survey is cited below the ten here, since no defensible 1400 CE count exists"],
+                 "Vijayanagara's survey is cited below the cut-off here, since no defensible 1400 CE count exists"],
        declines=["Kaifeng gone: the Yuan provincial downgrade, the 1344-1360 Yellow River floods and breaches and "
                  "the Ming transfer of the capital to Nanjing in 1368 CE left it a regional market town "
                  "(Hartwell 2008; the Fudan Ming volume)",
-                 "Angkor 900,000 -> 450,000 as the hydraulic system of the civic-ceremonial centre was "
+                 "Angkor 160,000 -> out of the table as the hydraulic system of the civic-ceremonial centre was "
                  "reorganised and the court moved south to the Bassac, a gradual abandonment dated by radiocarbon "
                  "from c. 1350 CE (Carter et al. 2019; Klassen et al. 2021)",
                  "Paris 225,000 -> 125,000: the Black Death reached the city in 1348-1349 CE and the war, famine "
@@ -1586,7 +1612,7 @@ DP = [
               "Cairo held at 200,000 with the Mamluk waqf economy intact after the 1348-1349 CE plague",
               "Guangzhou and Kyoto held near their 1300 CE levels",
               "Venice 85,000 -> 100,000 on the pre-plague hearth series and its recovery after 1348 CE"],
-       unranked=["Florence after the 1348 CE plague, below the tenth", "Delhi after Timur's sack of 1398 CE",
+       unranked=["Florence after the 1348 CE plague, below the cut-off", "Delhi after Timur's sack of 1398 CE",
                  "Damascus and Aleppo after Timur's sack of 1400-1401 CE", "Tabriz under the Qara Qoyunlu",
                  "Fez under the Marinids", "Suzhou and Quanzhou on register totals only"],
        search="Nanjing Ming city wall 1366; Angkor abandonment 1400; Constantinople Clavijo 1403; Paris 1400Enguerrand de Monstrelet; Beijing Yongle"),
@@ -1610,8 +1636,7 @@ DP = [
              why="Mehmed II's repopulation by forced settlement after the conquest of 1453 CE, read against the "
                  "early Ottoman tax registers"),
         item("Venice", 110000, 80000, 130000)],
-       "The Yongle wall-outs, the Aztec capital at contact and Vijayanagara's granite markets are the three "
-       "largest cities the world had not yet counted.",
+       "Yongle's Beijing, the Aztec island capital and Vijayanagara's granite markets stand at their height.",
        "Tenochtitlan is deliberately given a 60,000-300,000 band, because the conquest accounts and the modern "
        "archaeology differ by a factor of five and no method closes the gap.",
        COMPI + " Beijing: the Fudan Ming volume with Naquin 2000 and Elliott-Campbell-Lee 2016 for the banner "
@@ -1625,7 +1650,7 @@ DP = [
                  "Constantinople re-enters after the 1453 CE conquest and Mehmed's resettlement"],
        declines=["Nanjing gone: the Yongle transfer of the court to Beijing in 1421 CE took the bureaucracy, the "
                  "guard corps and the palace economy with it, leaving Nanjing a secondary capital and a textile "
-                 "market below the tenth",
+                 "market below the cut-off",
                  "Angkor gone: the civic-ceremonial centre was abandoned through the 15th century and the Khmer "
                  "court sat at Longvek and Oudong, outside every countable series (Carter et al. 2019)",
                  "Kyoto 175,000 -> 160,000 across the Onin War of 1467-1477 CE, which burned the eastern half of "
@@ -1640,7 +1665,7 @@ DP = [
        unranked=["Isfahan, Tabriz and Samarkand after the Timurid reorganisation",
                  "Delhi and Agra: the Lodi sultans held Delhi until Babur took it after Panipat in April 1526 CE "
                  "and made Agra his base, so the surviving accounts list garrisons and households, not a town total",
-                 "Florence, Seville, Milan and Lisbon below the tenth",
+                 "Florence, Seville, Milan and Lisbon below the cut-off",
                  "Potosi, whose silver was not found until 1545 CE", "Suzhou and Jiaxing on Ming registers alone"],
        search="Beijing Yongle Forbidden City 1421; Tenochtitlan lake city spaniards; Vijayanagara Hampi marketplace; Nanjing 1421 capital transfer; Constantinople Mehmed repopulation"),
 
@@ -1649,7 +1674,7 @@ DP = [
     # but not in China or the Ottomans. From 1850 the carrier is Chandler's class-C built-up series,
     # which counts a city and its contiguous suburbs - the same decision the UN series later makes,
     # at a different line on the map. Every basis below names which of these three worlds a figure
-    # belongs to, because the ranking of 1900 is not the same object as the ranking of 1500.
+    # belongs to, because the list of 1900 is not the same object as the list of 1500.
     dp(32, 1600, 1699, "CE",
        [item("Beijing", 900000, 700000, 1240000,
              basis="late-Ming Peking before the 1644 CE fall: Chandler's class-C built-up reading is 706,000 for "
@@ -1735,14 +1760,14 @@ DP = [
                  "built-up area for the city at this anchor, so no density is derived",
        entrants=["Osaka, Suzhou and London enter on their first defensible counts",
                  "Naples enters as the hearth series of the kingdom's capital become usable"],
-       exits=["Guangzhou leaves the ten at Chandler's 180,000 for 1600 CE, below the tenth, as the Macao trade "
+       exits=["Guangzhou leaves the table at Chandler's 180,000 for 1600 CE, below the cut-off, as the Macao trade "
               "ran European traffic through Whampoa anchorage and the frontier wars of the 1620s-40s CE broke "
               "the ward counts",
-              "Venice falls below the tenth at 151,000 in 1600 CE as the Atlantic trades redirect northern "
+              "Venice falls below the cut-off at 151,000 in 1600 CE as the Atlantic trades redirect northern "
               "finance away from the Rialto, and the 1629-31 plague then takes a quarter of the city",
               "Vijayanagara is gone: the Deccan sultanates won the field of Talikota on 23 January 1565 CE, the "
               "capital was sacked for days and abandoned, and the Nayak successors ruled from smaller towns",
-              "Mexico City is below the tenth at 58,500 in 1600 CE, after the cocoliztli epidemics of 1545-48 and "
+              "Mexico City is below the cut-off at 58,500 in 1600 CE, after the cocoliztli epidemics of 1545-48 and "
               "1576-81 CE emptied the native quarters of New Spain"],
        declines=["Constantinople 110,000 -> 350,000 is the recovery of a capital, not a re-reading: the water "
                  "supply, the imperial building campaigns and the Galata suburbs of the late 1500s CE refilled "
@@ -1756,7 +1781,7 @@ DP = [
               "thin but continuous"],
        unranked=["Isfahan, made a Safavid capital in 1598 CE but counted only by travelers whose claims the "
                  "specialist literature labels speculation, with no quasi-official count before the 1870s",
-                 "Florence, Milan, Seville and Lisbon below the tenth",
+                 "Florence, Milan, Seville and Lisbon below the cut-off",
                  "Delhi and Agra: Akbar held court at Agra and then Fatehpur Sikri from 1571 CE, so Delhi stayed "
                  "a provincial town until Shah Jahan refounded it as Shahjahanabad from 1639 CE, and the Mughal "
                  "accounts give households rather than totals",
@@ -1834,7 +1859,7 @@ DP = [
        "Edo passes a million without a king or a court, and London passes Paris for the first time.",
        "The Genroku culture of Edo and the post-Fire rebuild of London are the two newest great cities: neither "
        "grew from a royal court, one from the shogun's resident-lord system and one from trade and brick.",
-       "Still no census anywhere. Chandler's class-C built-up series is the frame for all ten, cross-read against "
+       "Still no census anywhere. Chandler's class-C built-up series is the frame for the whole table, cross-read against "
        "the Suijinroku commoner surveys for Edo and Osaka, the Bills of Mortality for London, the parish rolls "
        "for Paris, the cizye registers for Istanbul and the Qing commercial records for the delta cities. The "
        "Tokugawa figures count a city whose warrior households were never in the surveys the compilation uses.",
@@ -1848,18 +1873,18 @@ DP = [
                  "occupation, held inside the previous band because no Qing count exists for the 1650s",
                  "Hangzhou 550,000 -> 400,000 on the same conquest decade, with the Kangxi recovery only "
                  "partially visible in the registers",
-                 "Cairo falls out of the ten below Naples: Ottoman Egypt's tax-farming economy shrank through the "
+                 "Cairo falls out of the table below Naples: Ottoman Egypt's tax-farming economy shrank through the "
                  "seventeenth century and its plague returns of the 1640s-50s emptied quarters",
-                 "Guangzhou stays below the tenth at about 200,000 in 1700 CE, still recovering from the 1646-50 "
+                 "Guangzhou stays below the cut-off at about 200,000 in 1700 CE, still recovering from the 1646-50 "
                  "Qing conquest of the south and the 1661-68 coastal evacuation order"],
        holds=["Osaka 350,000 -> 420,000 as the rice and marine-store markets of the Genroku decade peaked",
               "Constantinople held at 350,000 through the Celali revolts, the 1651 and 1656 janissary coups and "
               "the provisioning of the Crete war",
               "Kyoto 350,000 held on the Cambridge reading against Chandler's identical figure",
               "Naples 210,000 held within one band as the kingdom's only primate city"],
-       unranked=["Cairo below the tenth for the first time since it was walled in 969 CE",
+       unranked=["Cairo below the cut-off for the first time since it was walled in 969 CE",
                  "Guangzhou about 200,000 in the same class-C series",
-                 "Venice below the tenth and losing population to the mainland terraferma towns",
+                 "Venice below the cut-off and losing population to the mainland terraferma towns",
                  "Kairouan, Fez, Marrakesh and Algiers with no usable count",
                  "Mexico City, Lima and Potosi, whose silver made two of them larger than any Spanish town"],
        search="Edo Genroku period town 1700; Edo sankin-kotai daimyo residences; London after the Great Fire "
@@ -1944,8 +1969,8 @@ DP = [
        area_note="Not established: the castle, ward and domain-residence footprint of early-nineteenth-century "
                  "Edo is mapped, but no published survey gives a single built-up area for the city at this "
                  "anchor, so no density is derived",
-       entrants=["Guangzhou returns to the ten on the Cohong monopoly's single-port trade"],
-       declines=["Kyoto 350,000 -> 377,000 in Chandler's own series but below the tenth in 1800 CE as Naples and "
+       entrants=["Guangzhou returns to the table on the Cohong monopoly's single-port trade"],
+       declines=["Kyoto 350,000 -> 377,000 in Chandler's own series but below the cut-off in 1800 CE as Naples and "
                  "Osaka pass it; the court stayed there until 1868 CE and the city is inside the modern Kansai "
                  "measure that this series carries under Osaka",
                  "Constantinople 350,000 -> 450,000 through the provisioning boom of the wars, then checked by "
@@ -1956,7 +1981,7 @@ DP = [
               "Paris 500,000 -> 600,000 and Suzhou 450,000 -> 550,000 inside the bands their two readings allow",
               "London 600,000 -> 950,000 on the war-grain and dock-building decades, the first doubling this "
               "series records for a European city"],
-       unranked=["Cairo at Chandler's 186,000 for 1800, still below the tenth as Muhammad Ali's army and mills "
+       unranked=["Cairo at Chandler's 186,000 for 1800, still below the cut-off as Muhammad Ali's army and mills "
                  "concentrated the country's growth there a decade later",
                  "Venice at 146,000 under the French and Austrian administrations",
                  "Mexico City, whose 128,000 in 1800 makes it the largest city of the Americas outside China's "
@@ -1969,7 +1994,7 @@ DP = [
     dp(35, 1850, 1899, "CE",
        [item("London", 2362000, 2320000, 2450000,
              basis="the Metropolitan Commission of Sewers district enumerated in 1851 and printed by Farr: "
-                   "2,362,236 against Chandler's class-C 2,320,000 for 1850. This is the first rank-1 figure in "
+                   "2,362,236 against Chandler's class-C 2,320,000 for 1850. This is the first figure for a leading city in "
                    "the series that a published census print carries",
              refs=["farr1853", "chandlerV2", "dyb1955", "reba2016"],
              why="the terminus of the railway network, the coal and cotton re-export trade, and the first city "
@@ -2035,7 +2060,7 @@ DP = [
        "London becomes the first city counted by its own government at two million, and the first the world calls metropolis.",
        "The 1851 enumeration of the Metropolis makes London twice the size of any city in this table, and the "
        "Opium War's treaty ports begin to move China's commerce from Canton and the Grand Canal to the sea.",
-       "The first anchor with real enumerations at rank 1: Farr's printed 1851 total for London's district and the "
+       "The first anchor with real enumerations at the leading entry: Farr's printed 1851 total for London's district and the "
        "federal census for New York, against Chandler's class-C built-up series everywhere else. No national count "
        "yet exists for China or the Ottoman Empire, and Japan's figure is the fall of Edo's warrior households. "
        "These boundaries are not the UN's DEGURBA agglomerations of the last two anchors.",
@@ -2045,11 +2070,11 @@ DP = [
                  "a built-up area, and no contemporary survey publishes one, so no density is derived",
        entrants=["New York and Saint Petersburg enter on their first industrial-decade counts",
                  "Berlin enters as the customs-union city, ahead of every German residence town"],
-       exits=["Suzhou falls below the tenth at 330,000 in 1850 and is taken by the Taiping armies in 1860 CE, "
+       exits=["Suzhou falls below the cut-off at 330,000 in 1850 and is taken by the Taiping armies in 1860 CE, "
               "whose rule and the Qing reconquest of 1863-64 CE broke the delta's loom districts",
               "Naples at 413,000 is passed by Hangzhou on the same class-C series; it is the capital of the "
               "kingdom that becomes Italy's in 1861 CE, and the brigandage war of 1861-65 CE follows",
-              "Osaka at 320,000 leaves the ten as the shogunate's rice markets close and Edo takes its place as "
+              "Osaka at 320,000 leaves the table as the shogunate's rice markets close and Edo takes its place as "
               "the imperial capital"],
        declines=["Tokyo 1,100,000 -> 780,000 on the Meiji-era dissolution of the samurai households of "
                  "1862-71 CE, the largest fall in the series before the air war of the 1940s",
@@ -2060,11 +2085,11 @@ DP = [
               "Paris 600,000 -> 1,400,000 on the faubourg population that Haussmann's Boulevard line later "
               "annexed, with cholera epidemics of 1832 and 1849 CE inside the band",
               "Constantinople 450,000 -> 800,000 on the Tanzimat public works and the Balkan refugee influxes"],
-       unranked=["Cairo at 260,000 below the tenth, with the cotton and Suez works of the 1860s still ahead",
+       unranked=["Cairo at 260,000 below the cut-off, with the cotton and Suez works of the 1860s still ahead",
                  "Venice at 141,000 under Austrian administration",
                  "Mexico City at 170,000 and Potosi at 23,000 after the silver depletion",
                  "Kyoto, whose 323,000 in 1850 makes it Japan's second city until the court moves to Tokyo",
-                 "Vienna at 426,415 and Manchester at 404,000 just below the tenth"],
+                 "Vienna at 426,415 and Manchester at 404,000 just below the cut-off"],
        search="Metropolitan Commission of Sewers 1851 Farr; London Great Exhibition 1851; New York Erie canal "
               "grain 1850; Berlin Zollverein railway 1838; Taiping Taokang Suzhou Hangzhou 1860"),
     dp(36, 1900, 1949, "CE",
@@ -2078,7 +2103,7 @@ DP = [
         item("New York", 3437000, 3437000, 4242000,
              basis="the Twelfth Census print of 3,437,202 for the city as consolidated in 1898 CE, five boroughs "
                    "retro-applied, against Chandler's class-C 4,242,000 which reaches into New Jersey; the band "
-                   "shows exactly how far an agglomeration definition moves a ranking",
+                   "shows exactly how far an agglomeration definition moves the order",
              refs=["nycensus1901", "chandlerV2", "dyb1955", "reba2016"],
              why="the borough consolidation of 1898 CE, the Ellis Island immigration of eight million people "
                  "before 1920 CE, and the skyline of steel frames finished after 1900"),
@@ -2136,15 +2161,15 @@ DP = [
              refs=["chandlerV2", "wup2018f11a", "reba2016"],
              why="the re-export warehouse of the world's cotton, the Manchester Ship Canal opened in 1894 CE, and "
                  "the engineering works that supplied the mills of three continents")],
-       "For the first time the ten largest cities are counted by their own governments, and seven of them are Western.",
+       "For the first time the largest cities are counted by their own governments, and seven of them are Western.",
        "The 1890s make London and New York the twin capitals of a world trade in grain, cotton and capital, while "
        "the Meiji and Tanzimat states rebuild Tokyo and Istanbul as industrial capitals. Beijing, Guangzhou and "
-       "Suzhou drop out of the ten for the first time since the fourteenth century.",
-       "The first anchor in which printed national enumerations exist for most of the ten: Britain's 1901 census "
+       "Suzhou drop out of the table for the first time since the fourteenth century.",
+       "The first anchor in which printed national enumerations exist for most of the table: Britain's 1901 census "
        "print for the Administrative County and the US Twelfth-Census print for the 1898-consolidated New York. "
        "Chandler's class-C conurbation figures remain the frame everywhere else, and no Russian, German, Austrian "
        "or French print of the agglomeration is held here; the definition is still the built-up area rather than "
-       "the UN's DEGURBA agglomerations of the last two anchors. The ranking is European and North American here "
+       "the UN's DEGURBA agglomerations of the last two anchors. The list is European and North American here "
        "partly because those are the states that counted.",
        "High for Britain and the United States, moderate-to-high for continental Europe and Japan, low for the "
        "Ottoman case, whose 1900s counts are register-based",
@@ -2152,17 +2177,17 @@ DP = [
                  "figure is a built-up reading, and no survey of 1900 publishes the conurbation's area, so no "
                  "density is derived",
        entrants=["Chicago, Vienna and Manchester enter on their first conurbation counts",
-                 "Osaka returns to the ten as the Meiji mill age begins"],
-       exits=["Beijing 1,648,000 -> 1,100,000 in Chandler's own series by 1900 and below the tenth: the treaty-port "
+                 "Osaka returns to the table as the Meiji mill age begins"],
+       exits=["Beijing 1,648,000 -> 1,100,000 in Chandler's own series by 1900 and below the cut-off: the treaty-port "
               "trade moved to Shanghai, the Taiping and Nian wars had drained the canal cities, and the court "
               "fled the city on 15 August 1900 CE before the allied assault",
-              "Guangzhou 875,000 -> 585,000 by 1900 and out of the ten, as the 1842-44 CE treaties diverted the "
+              "Guangzhou 875,000 -> 585,000 by 1900 and out of the table, as the 1842-44 CE treaties diverted the "
               "Canton system's trade to Shanghai and Hong Kong and the Taiping war cut the Pearl delta traffic",
-              "Constantinople 785,000 -> 900,000 in absolute terms but below the tenth in 1900 CE as the Balkan "
+              "Constantinople 785,000 -> 900,000 in absolute terms but below the cut-off in 1900 CE as the Balkan "
               "wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow",
               "Hangzhou 434,000 in 1850 and 350,000 by 1900, never recovered from the Taiping occupation of "
               "1860-64 CE, whose reconquest left the ward registers empty",
-              "Naples 413,000 -> 563,000 by 1900 but below the tenth, as the emigration of the 1880s-1910s CE "
+              "Naples 413,000 -> 563,000 by 1900 but below the cut-off, as the emigration of the 1880s-1910s CE "
               "sent southern Italy's labour to the Americas instead of to its own capital"],
        declines=["Tokyo 780,000 -> 1,497,000 and then 5,300,000 by 1925: the Great Kanto earthquake of 1 September "
                  "1923 CE killed tens of thousands and the reconstruction moved the city's centre down the "
@@ -2176,8 +2201,8 @@ DP = [
               "Saint Petersburg 502,000 -> 1,439,000 through the 1905 and 1917 CE revolutions, the renaming to "
               "Petrograd in 1914 CE and the transfer of the capital to Moscow in 1918 CE, which removed the "
               "government's half of the city's growth"],
-       unranked=["Philadelphia about 1,418,000 in the same series, eleventh by a whisker",
-                 "Cairo below the tenth again in 1900: the British occupation after 1882 CE and the cotton boom of "
+       unranked=["Philadelphia about 1,418,000 in the same series, a whisker below the cut-off",
+                 "Cairo below the cut-off again in 1900: the British occupation after 1882 CE and the cotton boom of "
                  "1914-18 CE moved Egypt's trade and its growth to Alexandria, and no Egyptian census of the "
                  "capital's built-up area is held here",
                  "Moscow 1,120,000 before it became the Soviet capital, and 1,764,000 by 1925 CE",
@@ -2191,7 +2216,7 @@ DP = [
     dp(37, 1950, 1999, "CE",
        [item("New York", 12338000, 12000000, 12600000,
              basis="the UN's 1950 estimate for the New York-Newark urban agglomeration in File 11a of the 2018 "
-                   "revision, printed as 12.338471 million; this is the first anchor whose ranking comes from an "
+                   "revision, printed as 12.338471 million; this is the first anchor whose figures come from an "
                    "official international series rather than from a compilation",
              refs=["wup2018f11a", "chandlerV2", "dyb1955", "reba2016"],
              why="the port of the Marshall Plan, the banking and theatre district of a superpower, and the "
@@ -2258,11 +2283,11 @@ DP = [
              refs=["wup2018f11a", "chandlerV2", "cao2024", "reba2016"],
              why="the treaty-port finance and textile industry of the 1930s, the Japanese occupation of 1937-45 "
                  "CE, and the capital flight of 1949 CE that turned the city over to state industry")],
-       "The 1950s: the ten largest cities are the surviving industrial capitals of the Second World War.",
+       "The 1950s: the largest cities are the surviving industrial capitals of the Second World War.",
        "New York passes twelve million people, Tokyo rebuilds from the firebombing of 1945 CE, and Calcutta and "
-       "Shanghai enter the ten on the migrations of 1947 and 1949 CE, the first non-Western entries since the "
+       "Shanghai enter the table on the migrations of 1947 and 1949 CE, the first non-Western entries since the "
        "eighteenth century.",
-       "The definition break of this series. From this column the ranking is an urban agglomeration in the UN's "
+       "The definition break of this series. From this column the table is an urban agglomeration in the UN's "
        "own sense, taken from File 11a of the 2018 revision, the only official series that reaches 1950 with "
        "agglomeration boundaries; Chandler's class-C figures are shown beside each city as a check. The file's "
        "notes name each national definition - Japan's major metropolitan area, the Kinki entry that contains "
@@ -2275,23 +2300,23 @@ DP = [
        entrants=["Kolkata and Shanghai enter on the migrations that followed the end of empire and of the "
                  "Chinese civil war",
                  "Buenos Aires enters as the largest city of the southern hemisphere"],
-       exits=["Berlin falls below the tenth at 3,337,621 in the same table: the wall of 13 August 1961 CE and the "
+       exits=["Berlin falls below the cut-off at 3,337,621 in the same table: the wall of 13 August 1961 CE and the "
               "division of 1945-49 CE left the western sectors cut off from their Silesian and Brandenburg "
               "hinterland, and the population of the city proper was lower than the 1930s reading",
-              "Vienna falls below the tenth after 1938 CE: the Anschluss added the Reichsgau's industry for ten "
+              "Vienna falls below the cut-off after 1938 CE: the Anschluss added the Reichsgau's industry for ten "
               "years, the 1945 CE siege and the occupation removed it again, and the 1955 CE State Treaty made "
               "the city a border town inside a divided continent",
-              "Manchester falls below the tenth as the cotton trades of 1945-65 CE and the clearance programme of "
+              "Manchester falls below the cut-off as the cotton trades of 1945-65 CE and the clearance programme of "
               "the 1956-66 CE Comprehensive Development Areas broke the mill towns into separate counts",
-              "Saint Petersburg falls below the tenth at 2,902,789: the 872-day blockade of 8 September 1941 CE "
+              "Saint Petersburg falls below the cut-off at 2,902,789: the 872-day blockade of 8 September 1941 CE "
               "to 27 January 1944 CE killed perhaps a million people, and the 1950 figure is the city rising out "
               "of that hole",
-              "Philadelphia falls below the tenth as its shipyards, steel and textile plants began the "
+              "Philadelphia falls below the cut-off as its shipyards, steel and textile plants began the "
               "deindustrialisation of the 1950s-70s CE that moved the work to the Sun Belt"],
-       declines=["Guangzhou stays below the tenth in 1950: the Japanese occupation of 1938-43 CE emptied the "
+       declines=["Guangzhou stays below the cut-off in 1950: the Japanese occupation of 1938-43 CE emptied the "
                  "delta city, and the 1949-79 CE system moved national industry and the entrepot trade to "
                  "Shanghai and Tianjin, so its built-up area was still well under the agglomeration this row "
-                 "ranks",
+                 "counts",
                  "London 8,361,000 -> the 2000s on this series but held here: the County of London was abolished "
                  "in 1965 CE and the new Greater London's 7.4 million is smaller than the conurbation this table "
                  "counts",
@@ -2302,15 +2327,15 @@ DP = [
               "Paris 6,283,000 with the commune's own decline inside the wider band",
               "Moscow 5,356,000 as the Soviet capital whose 1960 CE boundary extension took in the new town "
               "districts"],
-       unranked=["Los Angeles at 4,045,514 in the same table, eleventh, and Detroit, Boston and the Rhine-Ruhr "
-                 "towns below the tenth",
+       unranked=["Los Angeles at 4,045,514 in the same table, just below the cut-off, with Detroit, Boston and the Rhine-Ruhr "
+                 "towns below the cut-off",
                  "Beijing 1,671,400 in the UN's Chinese series at this anchor, the largest Chinese city by "
                  "municipal definition outside Shanghai",
                  "Cairo at 2,493,514 as the file prints al-Qahirah, and Rio de Janeiro at 3,026,195 before "
                  "Brasilia took the capital in 1960 CE",
-                 "Mexico City at 3,365,081 in a sixty-mile municipal agglomeration, just below the tenth",
+                 "Mexico City at 3,365,081 in a sixty-mile municipal agglomeration, just below the cut-off",
                  "Jakarta, Manila, Seoul and Lagos, all of which are counted in the 2000 and 2025 columns and "
-                 "none of which is inside the ten here"],
+                 "none of which is in the table here"],
        search="UN World Urbanization Prospects 1950 agglomerations; Kinki major metropolitan area 1950; Gran "
               "Buenos Aires conurbano 1950; Berlin wall 1961 sectors; Leningrad blockade 1941 1944"),
 
@@ -2378,7 +2403,7 @@ DP = [
                  "Spanish-speaking city on earth"),
         item("Dhaka", 17435000, 17000000, 18000000,
              basis="File 19's 2000 figure of 17,435 thousand on 2,547 km2 of land and 194.09 km2 built-up, the "
-                   "smallest built-up footprint of any city in the ten, which makes it the densest row in this "
+                   "smallest built-up footprint of any city in the table, which makes it the densest row in this "
                    "table",
              refs=["wup2025f19", "wup2025", "chandlerV2", "reba2016"],
              why="the capital of a state created in 1971 CE, the jute and garment-export economy, and the "
@@ -2390,36 +2415,36 @@ DP = [
              why="the auto, chemical and finance belt of the ABC municipalities, the internal migration from "
                  "Minas and the north-east of the 1950-80 CE decades, and the favela growth along the rail "
                  "cuttings")],
-       "Asia takes the ten: in 2000, eight of the world's ten largest cities are outside Europe and North America.",
+       "Asia dominates the list: in 2000, eight of the world's largest cities are outside Europe and North America.",
        "The built-up satellite boundary of the UN's DEGURBA series puts Jakarta, Guangzhou, Seoul, Dhaka and "
-       "Mexico City into the ten and leaves New York, London, Paris and Berlin out of it - not because they "
+       "Mexico City into the table and leaves New York, London, Paris and Berlin out of it - not because they "
        "shrank but because their low-density sprawl does not fill a contiguous footprint.",
        "The second definition break. These figures are File 19 of the UN's 2025 revision, which redraws every "
        "city on the ESA-CCI built-up grid: the same city is therefore a different area here than in File 11a's "
        "1950 column, and North American and European cases in particular come out far smaller than the older "
        "agglomeration series, whose rows were drawn on successive administrative units. New York is labelled "
        "New York City here but New York-Newark in 1950, and Osaka's 1950 row was the four-city Kinki area. The "
-       "ranking change at this anchor is a boundary change as much as a demographic one, and both are stated.",
+       "change at this anchor is a boundary change as much as a demographic one, and both are stated.",
        "High: every figure and area is machine-read from one official table, with the two series' definitions "
        "printed beside them",
-       entrants=["Jakarta, Seoul, Delhi, Manila, Dhaka and São Paulo enter the ten for the first time",
-                 "Guangzhou returns to the ten for the first time since the Canton system ended in 1842 CE"],
-       exits=["New York falls outside the ten on the built-up footprint of a row labelled New York City, "
+       entrants=["Jakarta, Seoul, Delhi, Manila, Dhaka and São Paulo enter the table for the first time",
+                 "Guangzhou returns to the table for the first time since the Canton system ended in 1842 CE"],
+       exits=["New York falls outside the table on the built-up footprint of a row labelled New York City, "
               "13,044 thousand, where the 1950 column had counted the New York-Newark agglomeration at 12,338 "
               "thousand; the city's own growth was real but the boundary moved the other way",
-              "London falls below the tenth at 7,655 thousand, partly because the 1965 CE Greater London boundary "
+              "London falls below the cut-off at 7,655 thousand, partly because the 1965 CE Greater London boundary "
               "and the new towns moved people out of the conurbation the 1950 row counted",
-              "Paris falls below the tenth at 8,385 thousand as the 1962 CE decentralisation policy and the "
+              "Paris falls below the cut-off at 8,385 thousand as the 1962 CE decentralisation policy and the "
               "Grands Ensembles' saturation ended the city's growth",
-              "Moscow falls below the tenth at 11,195 thousand after the 1991 CE collapse of the Soviet "
+              "Moscow falls below the cut-off at 11,195 thousand after the 1991 CE collapse of the Soviet "
               "administrative machine that had directed its industry",
-              "Buenos Aires falls below the tenth as the 1976-83 CE dictatorship's deindustrialisation and the "
+              "Buenos Aires falls below the cut-off as the 1976-83 CE dictatorship's deindustrialisation and the "
               "growth of Cordoba and Rosario ended the primacy of the capital federal",
-              "Chicago falls below the tenth as the stockyards closed in 1971 CE, the steel mills of the Calumet "
+              "Chicago falls below the cut-off as the stockyards closed in 1971 CE, the steel mills of the Calumet "
               "region after 1977 CE, and the population moved to the Sun Belt metros",
-              "Shanghai falls below the tenth at 14,035 thousand in the same table, even though it had not yet "
-              "begun the 1990-2010 CE Pudong build-out that returns it to the ten at the next anchor",
-              "Osaka falls below the tenth at 14,488 thousand as the single Osaka DEGURBA footprint replaced the "
+              "Shanghai falls below the cut-off at 14,035 thousand in the same table, even though it had not yet "
+              "begun the 1990-2010 CE Pudong build-out that returns it to the table at the next anchor",
+              "Osaka falls below the cut-off at 14,488 thousand as the single Osaka DEGURBA footprint replaced the "
               "four-city Kinki area of 1950 and Japan's growth moved to Tokyo"],
        holds=["Jakarta 25,592 thousand at this anchor and 41,914 thousand by 2025, the fastest doubling the series "
               "records, held here on the 2000 print rather than on any later restatement",
@@ -2429,21 +2454,21 @@ DP = [
               "West Bengal's industrial licensing keeping the factories from the city's own land",
               "Delhi 17,969 thousand and Mumbai 15,953 thousand in the same table, the two Indian cases the UN "
               "series separates most from their municipal counts"],
-       unranked=["Cairo at 15,677 thousand in the same table, twelfth, and the city that returns to the ten at "
+       unranked=["Cairo at 15,677 thousand in the same table, below the cut-off, and the city that returns to the table at "
                  "the next anchor as Greater Cairo's built-up grid filled the desert new towns",
-                 "Mumbai 15,953 thousand, eleventh in the same table, Osaka 14,488 thousand thirteenth and "
-                 "Shanghai 14,035 thousand fourteenth",
+                 "Mumbai 15,953 thousand, Osaka 14,488 thousand and "
+                 "Shanghai 14,035 thousand, all below the cut-off in the same table",
                  "Beijing 9,635 thousand, which the household-registration system kept below its own "
                  "municipal boundary",
                  "Lagos, Kinshasa and Karachi, which are the fastest-growing cities on the continent but are not "
-                 "yet in the ten at this anchor",
+                 "yet in the table at this anchor",
                  "Istanbul 10,634 thousand, whose trajectory this series carries under Constantinople to 1900"],
        search="WUP2025 File 19 DEGURBA 2000; Jabodetabek 2000; Guangzhou Pearl Delta factories 2000; Seoul "
               "Gangnam apartment 1973; Dhaka bari slum 2000; Mexico City Iztapalapa lake bed"),
 
     dp(39, 2025, 2025, "CE",
        [item("Jakarta", 41914000, 41000000, 43000000,
-             basis="File 19 of the UN's 2025 revision, which ranks this agglomeration first in 2025 at 41,914 "
+             basis="File 19 of the UN's 2025 revision, which places this agglomeration first in 2025 at 41,914 "
                    "thousand on 4,883 km2 of land and 1,162.15 km2 built-up: the contiguous grid of Jakarta, "
                    "Bogor, Depok, Tangerang, South Tangerang and Bekasi",
              refs=["wup2025f19", "wup2025", "wup2018f11a", "reba2016"],
@@ -2457,7 +2482,7 @@ DP = [
                  "region faster than any city on earth"),
         item("Dhaka", 36585000, 36000000, 37500000,
              basis="File 19's 2025 figure of 36,585 thousand on 6,812 km2 of land and 455.77 km2 built-up, the "
-                   "smallest built-up area of any city in the ten and therefore its densest",
+                   "smallest built-up area of any city in the table and therefore its densest",
              refs=["wup2025f19", "wup2025", "chandlerV2", "reba2016"],
              why="the garment-export economy of the Ashulia and Narayanganj belt, the river-erosion and cyclone "
                  "migration of the 1990s and 2000s, and the bari settlements that grow faster than the city's "
@@ -2477,7 +2502,7 @@ DP = [
                  "Bihar, and the 2000-2020 CE expansion of the metro network over the old cantonment grid"),
         item("Shanghai", 29559000, 29000000, 30500000,
              basis="File 19's 2025 figure of 29,559 thousand on 3,130 km2 of land and 803.24 km2 built-up, "
-                   "returning the city to the ten it left at the previous anchor",
+                   "returning the city to the table it left at the previous anchor",
              refs=["wup2025f19", "wup2025", "cao2024", "wup2018f11a", "reba2016"],
              why="the Pudong New Area opened in 1990 CE, the container port of Yangshan, the free-trade zone of "
                  "2013 CE and the migrant workforce that the household-registration system counts late"),
@@ -2513,46 +2538,137 @@ DP = [
              why="the semiconductor complexes of Hwaseong and Pyeongtaek, the Incheon free-trade port of 2003 CE, "
                  "and a national fertility rate below one child since 2023 CE, which makes this the last "
                  "generation of the city's growth")],
-       "Jakarta is the largest city on earth: nine of the ten largest are in Asia, and the tenth is Cairo.",
+       "Jakarta is the largest city on earth: nine of the largest are in Asia, and Cairo is the last of them.",
        "The built-up footprint of satellite data makes Jakarta the first city in this series to pass forty "
        "million, while Tokyo - the largest city of 1950 in Asia - is now third and shrinking, and Cairo returns to "
-       "the ten for the first time since 1600 CE.",
+       "the table for the first time since 1600 CE.",
        "The last anchor, on File 19 of the UN's 2025 revision: agglomerations drawn on the contiguous ESA-CCI "
        "built-up grid, with land and built-up areas printed for each city and 1975-2050 given as a time series. "
        "This is a third city definition in three modern anchors: 1950 is File 11a's administrative agglomeration, "
        "2000 and 2025 are DEGURBA footprints, and 1600-1900 are pre-census and class-C readings. The UN's own "
        "Box 2.2 documents the change, which is why no city in this table should be read across the 1950 and 2000 "
        "columns as one continuous line.",
-       "High for the figures, which are machine-read from one official table; the ranking's meaning is limited by "
+       "High for the figures, which are machine-read from one official table; the list's meaning is limited by "
        "the boundary change the row's basis documents",
-       entrants=["Cairo returns to the ten for the first time since the Ottoman century",
+       entrants=["Cairo returns to the table for the first time since the Ottoman century",
                  "Shanghai returns after one column outside the built-up boundary"],
-       exits=["Mexico City falls outside the ten in the 2025 table as the capital's own deconcentration policy of "
+       exits=["Mexico City falls outside the table in the 2025 table as the capital's own deconcentration policy of "
               "1982 CE onward, the 1985 and 1992 CE earthquake alarms and the sinking, water-starved lake bed "
               "ended building on the basin's floor",
-              "São Paulo falls below the tenth at 18,950 thousand as Brazil's growth moved to the northeast and "
+              "São Paulo falls below the cut-off at 18,950 thousand as Brazil's growth moved to the northeast and "
               "to the interior cities of Minas and Goias, and the built-up grid stopped absorbing them",
               "Osaka, Kyoto and Kobe are separate rows again in the 2025 table, and the four-city Kinki area of "
               "1950 does not re-form: Japan's second city has barely grown since 2000 CE",
               "Chicago, New York, London, Paris, Berlin, Moscow, Buenos Aires and Philadelphia remain outside the "
-              "ten on the built-up boundary that put them in it at 1900"],
+              "table on the built-up boundary that put them in it at 1900"],
        declines=["Tokyo 33,413 thousand: Japan's national population has fallen every year since 2008 CE and the "
                  "prefecture's own count turned down in 2015 CE",
                  "Seoul's agglomeration grows while South Korea's fertility rate falls below one child, which is "
-                 "the first time in this series that a top-ten city's future is stated as a decline"],
+                 "the first time in this series that a leading city's future is stated as a decline"],
        holds=["Jakarta 41,914 thousand and Dhaka 36,585 thousand, the two cases where the built-up footprint "
               "grows faster than the city governments' own projections",
               "Delhi 30,222 thousand, which the same table projects past Tokyo by the 2030s"],
-       unranked=["Karachi 21,423 thousand, eleventh in the same table, and Mumbai 20,203 thousand twelfth",
+       unranked=["Karachi 21,423 thousand and Mumbai 20,203 thousand, both below the cut-off in the same table",
                  "Beijing, Tianjin and Chongqing, whose municipal boundaries are provinces and whose built-up "
                  "footprints are smaller than their registered populations",
-                 "Lagos and Kinshasa, the two fastest-growing African cities, not yet inside the ten at this "
+                 "Lagos and Kinshasa, the two fastest-growing African cities, not yet in the table at this "
                  "anchor",
                  "Istanbul, which this series carries under Constantinople from the fourth to the nineteenth "
-                 "century and which sits outside the ten in this table on the same built-up boundary"],
+                 "century and which sits outside the table on the same built-up boundary"],
        search="WUP2025 File 19 largest cities 2025; Jakarta Depok Bekasi Tangerang megapolitan; Dhaka garment "
               "export factory; Tokyo population decline 2008; New Delhi Gurugram metro; Cairo new towns 1979"),
 ]
+
+# --------------------------------------------------------------------------------------
+# Carried-over ranked anchors.
+#
+# At these anchors the ranked figure repeats an estimate carried over from the previous
+# anchor instead of showing a new dated figure. Replace the flat step with a linear
+# interpolation between the nearest non-carried dated anchors on either side, keeping the
+# authored values in published_pop/published_low/published_high and marking the item.
+# Deliberate plateaus, independent estimates and one-sided carries are left untouched.
+# --------------------------------------------------------------------------------------
+CARRIED_ANCHORS = {
+    "Uruk": (3, 4),
+    "Kish": (4, 5, 6),
+    "Shuruppak": (2,),
+    "Mohenjo-daro": (4, 5),
+    "Mari": (4,),
+    "Memphis": (4, 5, 7, 9),
+    "Thebes": (9,),
+    "Babylon": (8, 10),
+    "Luoyang": (11,),
+    "Pataliputra (Patna)": (15, 16, 18),
+    "Alexandria": (15,),
+    "Antioch": (16, 18, 20),
+    "Linzi": (16,),
+    "Seleucia": (16,),
+    "Chang'an": (19, 20),
+    "Kyoto": (29,),
+    "Guangzhou": (25, 30),
+}
+
+
+def _signed_anchor(spec):
+    return int(spec["start"]) if spec["era"] == "CE" else -int(spec["start"])
+
+
+def _round_carried(value):
+    """Round an interpolated figure to a whole thousand: a hundreds digit would claim precision the fit does not have."""
+    return int(round(value, -3))
+
+
+def _apply_carried_anchors():
+    carried = {(city, dp) for city, dps in CARRIED_ANCHORS.items() for dp in dps}
+    by_dp = {spec["dp"]: spec for spec in DP}
+    for city, dps in CARRIED_ANCHORS.items():
+        for dp in dps:
+            spec = by_dp[dp]
+            it = next(i for i in spec["items"] if i["city"] == city)
+            prev_spec = next_spec = None
+            d = dp - 1
+            while d >= 1:
+                s = by_dp[d]
+                if city in {i["city"] for i in s["items"]}:
+                    if (city, d) not in carried:
+                        prev_spec = s
+                        break
+                    d -= 1
+                else:
+                    raise ValueError(f"carried anchor {city} DP{dp} has a gap before DP{d}")
+            if prev_spec is None:
+                raise ValueError(f"carried anchor {city} DP{dp} has no dated anchor before it")
+            d = dp + 1
+            while d <= len(DP):
+                s = by_dp[d]
+                if city in {i["city"] for i in s["items"]}:
+                    if (city, d) not in carried:
+                        next_spec = s
+                        break
+                    d += 1
+                else:
+                    raise ValueError(f"carried anchor {city} DP{dp} has a gap after DP{d}")
+            if next_spec is None:
+                raise ValueError(f"carried anchor {city} DP{dp} has no dated anchor after it")
+            prev_it = next(i for i in prev_spec["items"] if i["city"] == city)
+            next_it = next(i for i in next_spec["items"] if i["city"] == city)
+            ya, yb, yc = _signed_anchor(prev_spec), _signed_anchor(next_spec), _signed_anchor(spec)
+            t = (yc - ya) / (yb - ya)
+            it["is_carried"] = True
+            it["carried_from"] = (prev_spec["dp"], next_spec["dp"])
+            it["published_pop"] = it["pop"]
+            it["published_low"] = it["low"]
+            it["published_high"] = it["high"]
+            for key in ("pop", "low", "high"):
+                it[key] = _round_carried(prev_it[key] + (next_it[key] - prev_it[key]) * t)
+            if not it["low"] <= it["pop"] <= it["high"]:
+                raise ValueError(f"carried anchor {city} DP{dp}: interpolated point outside range")
+    for spec in DP:
+        spec["items"] = sorted(spec["items"], key=lambda it: -it["pop"])
+
+
+_apply_carried_anchors()
+
 
 # --------------------------------------------------------------------------------------
 # What happened, in history, at each change.
@@ -2599,7 +2715,7 @@ cause("Carthage", -200,
       "Zama in 202 BCE imposed a 10,000-talent penalty and a tributary peace (Hoyos 2011)")
 cause("Carthage", 1,
       "The refounded Colonia Iulia Concordia Carthago began as a veteran colony on the burned site and Africa's "
-      "boom towns were still small, so the city only re-enters the ten in the 2nd century CE (Lancel 1995)")
+      "boom towns were still small, so the city only re-enters the table in the 2nd century CE (Lancel 1995)")
 cause("Carthage", 200,
       "Septimius Severus, African himself, enlarged Carthage and confirmed it as the hub of the African grain "
       "fleets; by c. 200 CE it was the second city of the Latin West (Liebeschuetz 2001)")
@@ -2611,7 +2727,7 @@ cause("Carthage", 400,
       "both Romes, reached its ceiling just before the Vandal blow (Wickham 2005)")
 cause("Carthage", 500,
       "Geiseric took Carthage almost intact in October 439 CE; cut off from the imperial dole administration and "
-      "ruled by an Arian military elite, it fell out of the world's ten largest (Liebeschuetz 2001)")
+      "ruled by an Arian military elite, it fell out of the world's largest (Liebeschuetz 2001)")
 cause("Rome", -400,
       "Rebuilt and expanded after the Gallic sack of c. 390 BCE behind the great new circuit wall and fresh public "
       "works, which kept Rome among Italy's largest settlements (Cornell 1995)")
@@ -2635,10 +2751,10 @@ cause("Rome", 500,
       "cutting of the aqueducts from 537 emptied the suburbs (Wickham 2005)")
 cause("Rome", 800,
       "No new disaster: the papal-Lombard town stands at 30,000-50,000 while Baghdad (founded 762 CE) and Tang "
-      "Chang'an grow past it, so it falls below the rank-10 cut (Wickham 2005)")
+      "Chang'an grow past it, so it falls below the table's cut-off (Wickham 2005)")
 cause("Veii", -400,
       "Rome took Veii in 396 BCE after a decade-long siege, annexed its territory and divided it among Roman "
-      "citizens, and the rival shrank to a small unranked settlement (Cornell 1995)")
+      "citizens, and the rival shrank to a small town (Cornell 1995)")
 cause("Alexandria", -300,
       "Alexander founded the city in 331 BCE and from 305/304 BCE Ptolemy I made it his capital; the royal "
       "quarters, court, Mouseion and twin harbours filled the grid within a generation (Fraser 1972)")
@@ -2656,7 +2772,7 @@ cause("Alexandria", 700,
       "customs from 641 onward, Egypt's old metropolis lost the machinery of its size (Haas 1997)")
 cause("Alexandria", 800,
       "The draw-off to Fustat and its Abbasid garrison suburbs deepened through the eighth century, and no "
-      "specialist estimate keeps early-Islamic Alexandria in the world's ten (Haas 1997)")
+      "specialist estimate keeps early-Islamic Alexandria in the world's largest (Haas 1997)")
 cause("Taranto", -300,
       "Rome reduced Tarentum in 272 BCE at the end of the Pyrrhic War, garrisoned the citadel and demoted it to an "
       "allied city as sea trade shifted to Roman Brundisium (Cornell 1995)")
@@ -2684,9 +2800,6 @@ cause("Constantinople", 700,
 cause("Constantinople", 800,
       "After the failed Arab siege of 717-718 and the last plague wave (747-748), Constantine V repaired the walls, "
       "aqueduct and churches and repopulated the capital with transplanted Greeks and Armenians (Treadgold 1997)")
-cause("Cordoba", 900,
-      "Emiral capital from 756 CE: Hisham I's Great Mosque (from 785), al-Hakam I's Rusafa palace (from 796) and "
-      "the families resettled after the Toledo revolt of 818 drew court, administration and trade (Kennedy 1996)")
 
 # ---- Mesopotamia (batch A) -------------------------------------------------------------
 for _k, _v in [
@@ -2711,18 +2824,18 @@ for _k, _v in [
      "(Van De Mieroop 1997; Knott 2016)"),
     (("Kish", -1400),
      "Kurigalzu I founded the Kassite royal city Dur-Kurigalzu a short march from Kish (c. 1360s BCE); the new "
-     "capital took Kish's role in the Babylon region and Kish fell to a temple town below the ranked ten (Knott 2016)"),
+     "capital took Kish's role in the Babylon region and Kish fell to a temple town below the cut-off (Knott 2016)"),
     (("Umma", -2800),
      "No dated event: Umma's mound was never systematically surveyed, so this rise tracks the series' generic "
      "Sumerian growth curve. Its documented history, the Guedena border war with Lagash, begins only c. 2550-2400 BCE "
      "(Marchetti et al. 2024; Hritz 2021)"),
     (("Umma", -2000),
      "Nothing catastrophic: as a Ur III provincial centre Umma left one of Mesopotamia's largest archives. It leaves "
-     "the ten because no settlement-area estimate exists for the mound, so a bare compilation figure was not ranked "
+     "the table because no settlement-area estimate exists for the mound, so a bare compilation figure was not carried "
      "(Van De Mieroop 1997)"),
     (("Tell Brak", -2500),
      "Brak, ancient Nagar, was not declining: its Khabur urban peak runs c. 2600-2200 BCE. It drops at this anchor "
-     "only because its figure tied the ranked tenth and the table avoids forced ties, and it stays urban for "
+     "only because its figure tied the table's lowest figure and the table avoids forced ties, and it stays urban for "
      "centuries (Oates 1994; Soltysiak 2015)"),
     (("Lagash-Girsu", -2800),
      "No dated event supports the rise: Telloh has no site-specific population study, so the bump follows the "
@@ -2758,7 +2871,7 @@ for _k, _v in [
      "(Van De Mieroop 1997; Marchetti et al. 2024)"),
     (("Nippur", -2300),
      "Nippur did not decline c. 2300 BCE, the opposite: Akkad's kings kept the Ekur's charter and Ur-Namma and Shulgi "
-     "rebuilt it. It is unranked here only because no residential survey supports a town figure at this anchor "
+     "rebuilt it. It is uncarried here only because no residential survey supports a town figure at this anchor "
      "(Van De Mieroop 1997)"),
     (("Nippur", -1000),
      "After Kassite rule collapsed c. 1155 BCE Aramaean tribal settlement and the decay of the central Babylonian "
@@ -2781,7 +2894,7 @@ for _k, _v in [
      "still unfound (Weiss 1975; Van De Mieroop 1997)"),
     (("Larsa", -1600),
      "Babylon took Larsa c. 1740 BCE after crushing the southern revolts; stripped of the dynasty of Gungunum and "
-     "Rim-Sin I, occupation contracted onto the Ebabbar sun-god temple at Senkereh and the town fell below the ten "
+     "Rim-Sin I, occupation contracted onto the Ebabbar sun-god temple at Senkereh and the town fell below the cut-off "
      "(Van De Mieroop 1997)"),
     (("Ur", -1800),
      "After the Elamite sack ended Ur III c. 2004 BCE, Ur lost its capital functions to Isin and Larsa while the "
@@ -2792,7 +2905,7 @@ for _k, _v in [
      "city was a temple and ziggurat mound on a dead waterway with only minor settlement around it (Adams 1981)"),
     (("Isin", -1800),
      "Isin lost Ur c. 1923 BCE and then, c. 1900-1800, its canals cut by rivals; when Rim-Sin I of Larsa captured the "
-     "town c. 1793 BCE the first dynasty's city fell below the ten for good, its later footprint limited to the "
+     "town c. 1793 BCE the first dynasty's city fell below the cut-off for good, its later footprint limited to the "
      "Ninurta temple area (Hrouda 1981; Van De Mieroop 1997)"),
     (("Babylon", -1600),
      "In 1595 BCE Mursili I's Hittite raid sacked Babylon and ended the First Dynasty, and the Kassite kings at "
@@ -2862,10 +2975,10 @@ for _k, _v in [
      "for that town (Hassan 1993)"),
     (("Memphis", -400),
      "Not a catastrophe: Memphis stayed Egypt's great temple city through the 26th-27th Dynasties, but the anchors "
-     "covering 400-300 BCE carry no ranked estimate in the sources used, so the bar disappears and returns at 200 BCE "
+     "covering 400-300 BCE carry no published estimate in the sources used, so the bar disappears and returns at 200 BCE "
      "(Love 2003; Kemp 2006)"),
     (("Memphis", 100),
-     "No catastrophe: Memphis still stood near 60,000 here but fell below the tenth-ranked entry, so the table drops it. Under Roman rule Egypt's administration, tax and grain export ran through Alexandria, and Memphis was a nome town (Bagnall & Frier 1994)"),
+     "No catastrophe: Memphis still stood near 60,000 here but fell below the cut-off, so the table drops it. Under Roman rule Egypt's administration, tax and grain export ran through Alexandria, and Memphis was a nome town (Bagnall & Frier 1994)"),
     (("Mohenjo-daro", -1600),
      "Weakening monsoon rains after c. 2000 BCE and shifting rivers ended it: the Ghaggar-Hakra stopped running perennial and Indus floods with a rising water table wrecked its platforms, drains and granaries, shrinking the city to village scale - no invasion (Giosan et al. 2012)"),
     (("Shahr-i Sokhta", -2000),
@@ -2880,7 +2993,7 @@ for _k, _v in [
      "Ashurbanipal's armies sacked Thebes in 663 BCE, carrying off its wealth and temples; the Saite kings then "
      "ruled from Sais in the Delta and Thebes became a provincial cult city with its priesthood intact (Hassan 1993)"),
     (("Thebes", -400),
-     "No ranked figure survives: Thebes kept its Amun temples through the 26th-27th Dynasties, but with the court at "
+     "No published figure survives: Thebes kept its Amun temples through the 26th-27th Dynasties, but with the court at "
      "Sais and then under Persian rule its administrative population went elsewhere, and the sources used give no "
      "town estimate here (Hassan 1993)"),
     (("Avaris", -1400),
@@ -2895,7 +3008,7 @@ for _k, _v in [
      "Vatsa's capital on the main Ganges route kept expanding: brick-built quarters, ring-wells, storage and punch-marked coinage appear, and the occupied town grows from roughly 50 to 200 hectares in this window (Allchin & Erdosy 1995)"),
     (("Kaushambi", -300),
      "The Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods repeatedly cut into the old town; "
-     "Kosam survived as a modest cult site marked by Ashoka's pillar, below the ranked ten (Smith 2006; Erdosy 1985)"),
+     "Kosam survived as a modest cult site marked by Ashoka's pillar, below the cut-off (Smith 2006; Erdosy 1985)"),
     (("Pataliputra (Patna)", -300),
      "Bindusara and Ashoka made Pataliputra the Mauryan imperial capital: Megasthenes' Kalinganagri, a "
      "timber-palisaded city with 570 towers, royal quarters and treasury, administering the subcontinent "
@@ -2920,7 +3033,7 @@ for _k, _v in [
      "the royal city; the site stayed occupied but as a subordinate town with no elite foundries or tombs "
      "(Allan 2007; Liu & Chen 2012)"),
     (("Zhengzhou", -1200),
-     "The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the ten (Keightley 1999)"),
+     "The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the table (Keightley 1999)"),
     (("Anyang", -1000),
      "Zhou's armies took Yin c. 1046 BCE and the last Shang king burned himself in his palace; the Zhou centre lay "
      "farther west, Shang craftsmen were resettled, and Anyang's tomb-and-oracle-bone phase ends here "
@@ -2978,7 +3091,7 @@ for _k, _v in [
      "(Shelach 2015)"),
     (("Xiadu", -200),
      "The Han put the region's administration at Ji (Beijing) in Youzhou; after Zang Tu's rebellion was crushed in "
-     "202 BCE Xiadu lost what remained of its capital functions and falls below the ten (Bielenstein 1947)"),
+     "202 BCE Xiadu lost what remained of its capital functions and falls below the cut-off (Bielenstein 1947)"),
     (("Chang'an", 1),
      "Liu Bang made Chang'an the Han capital in 202-200 BCE and Emperor Wu built it out: the Kunming pool, the palace parks and repeated forced transfers of wealthy households into the city and its mausoleum colonies, which the 2 CE register shows at ~247,000 (Loewe 1986; Bielenstein 1947)"),
     (("Chang'an", 100),
@@ -3002,8 +3115,8 @@ for _k, _v in [
     (("El Mirador", 100),
      "LiDAR shows the Mirador basin's causeway-linked Preclassic city web at full extent around 100 CE and breaking up just after: the great ceremonial complexes go out of use, the causeways are abandoned and the basin drains away by c. 150 CE (Hansen et al. 2022)"),
     (("Teotihuacan", 300),
-     "Not an exit: Teotihuacan was near 95,000 and still growing, but the ten-rank table could not hold it at this "
-     "anchor, so the cell is blank and the city is ranked again at 400 CE (Millon 1970; Cowgill 1997)"),
+     "Not an exit: Teotihuacan was near 95,000 and still growing, but the table could not hold it at this "
+     "anchor, so the cell is blank and the city appears again at 400 CE (Millon 1970; Cowgill 1997)"),
     (("Teotihuacan", 600),
      "The elite compounds along the Avenue of the Dead were set on fire and razed c. 550 CE in an internal uprising, "
      "and Maya texts record the killing of Teotihuacan's ruler in 562; the state collapsed and its people dispersed "
@@ -3045,9 +3158,6 @@ for (_k, _v) in [
     (("Luoyang", 1000),
      "The Song made Kaifeng the capital in 960 CE and Luoyang only the secondary Western Capital, so its garrison, "
      "granary administration and court trades moved east (Bielenstein 1947)"),
-    (("Rome", 1000),
-     "Rome stayed a city of the papal aristocracy at 20,000-30,000 through the tenth century, the Aurelian region "
-     "half empty and the annona long gone, so nothing here competes with the Song or Khmer ranks (Wickham 2005)"),
     (("Cordoba", 1000),
      "Abd al-Rahman III took the caliphal title in 929 CE and built Madinat al-Zahra from 936 CE, drawing the "
      "court, the factory towns and the guard corps into the city (Torres Balbas 1971; the Brill companion)"),
@@ -3059,10 +3169,13 @@ for (_k, _v) in [
      "Sawad grain lands cut Baghdad back from its early Abbasid scale (Kennedy 2004; Lassner 1980)"),
     (("Cordoba", 1100),
      "The fitna of 1009-1031 CE destroyed the caliphate and Alfonso VI took Toledo in 1085 CE, so Cordoba shrank "
-     "to a taifa and then an Almoravid provincial town below the tenth (the Brill companion)"),
+     "to a taifa and then an Almoravid provincial town below the cut-off (the Brill companion)"),
     (("Angkor", 1100),
-     "The Khmer hydraulic expansion of the early eleventh century filled the mound grid around the royal "
-     "reservoirs, which is why the model gives 761,663 for 1002-1112 after 525,313 before it (Klassen et al. 2021)"),
+     "Suryavarman II built Angkor Wat and the eleventh-century temple foundations expanded the civic core, "
+     "raising the model's 1002-1112 count to 117,288 from 76,796 (Klassen et al. 2021)"),
+    (("Angkor", 1200),
+     "Jayavarman VII rebuilt the capital after the 1177 Cham sack and enclosed Angkor Thom, raising the core "
+     "estimate to 159,852 in the 1181-1300 run (Klassen et al. 2021)"),
     (("Hangzhou", 1100),
      "Hangzhou grew through the eleventh century as the Song southern grain, textile and shipbuilding centre, "
      "before the court reached it in 1138 CE (Shiba 1969; Gernet 1962)"),
@@ -3077,10 +3190,10 @@ for (_k, _v) in [
      "survey shows the irrigation never recovered, and the site is a ruin field thereafter (Barthold 1977)"),
     (("Nishapur", 1300),
      "Nishapur was sacked in 1221 CE in the same Khurasan campaign and its qanat network collapsed; the town "
-     "shrank beside the ruin and no later medieval figure reaches the ten (Morgan 1986; Barthold 1977)"),
+     "shrank beside the ruin and no later medieval figure reaches the table (Morgan 1986; Barthold 1977)"),
     (("Baghdad", 1300),
      "Hulagu took Baghdad on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation fell into "
-     "disrepair, leaving a Ilkhanid provincial town below the ten (Morgan 1986)"),
+     "disrepair, leaving a Ilkhanid provincial town below the cut-off (Morgan 1986)"),
     (("Constantinople", 1300),
      "The Fourth Crusade looted Constantinople in 1204 CE; Michael VIII recovered it in 1261 CE, but Pachymeres "
      "describes quarters returned to cultivation and the customs gone to the Italian colonies on the Horn (Mango 1990)"),
@@ -3092,7 +3205,8 @@ for (_k, _v) in [
      "1344-1360 CE, and the Ming transfer of the capital to Nanjing in 1368 CE left a regional market town"),
     (("Angkor", 1400),
      "The water network of the civic-ceremonial centre was reorganised and the court moved south; radiocarbon dates "
-     "the temple discontinuities from c. 1350 CE, so this is gradual abandonment, not conquest (Carter et al. 2019)"),
+     "the temple discontinuities from c. 1350 CE, so this is gradual abandonment, not conquest, and ~50,000 is an "
+     "author estimate for what remained (Carter et al. 2019)"),
     (("Paris", 1400),
      "The Black Death reached Paris in 1348-1349 CE and the second waves of 1360-1362 CE, with English occupation "
      "of the left bank, held the rolls at half their thirteenth-century level (Cesaretti et al. 2016)"),
@@ -3107,10 +3221,7 @@ for (_k, _v) in [
      "and the terraferma conquests after 1339 CE pulled people into the lagoons (Cesaretti et al. 2016)"),
     (("Nanjing", 1500),
      "The Yongle transfer of 1421 CE moved the court, the guard corps and the palace economy to Beijing; Nanjing "
-     "kept a secondary capital and its textile workshops but no Ming figure returns it to the ten"),
-    (("Angkor", 1500),
-     "Greater Angkor's mounds were largely empty by the fifteenth century and the Khmer court sat at Longvek and "
-     "then Oudong, whose remains have never been sized, so the city leaves the series (Carter et al. 2019)"),
+     "kept a secondary capital and its textile workshops but no Ming figure returns it to the table"),
     (("Beijing", 1500),
      "The Yongle transfer of the capital in 1421 CE refilled the city with forced resettlement of officials and "
      "artisans, the guard wards, and the rebuilt Grand Canal of 1411-1415 CE (Naquin 2000)"),
@@ -3118,8 +3229,8 @@ for (_k, _v) in [
      "After the war ended in 1453 CE the French monarchy returned its court and its tax apparatus to Paris, and "
      "the rolls and guild listings recover through the 1490s (Cesaretti et al. 2016; Dupquier 1988)"),
     # --- the counted centuries: 1600 to 2025 ---------------------------------------------
-    # Every one of these answers a cell that moves more than a quarter, or a city that leaves the
-    # ten. Entries need none, because the columns before them already say why the city was outside.
+    # Every one of these answers a cell that moves more than a quarter, or a city that drops out of the
+    # table. Entries need none, because the columns before them already say why the city was outside.
     # A cause registered here that no cell needs is itself a validation error, so this is exactly
     # the set of material changes the two grids show.
     (("Beijing", 1600),
@@ -3137,16 +3248,16 @@ for (_k, _v) in [
      "turned the repopulated peninsula into a working provisioning capital again (Yi 2019; Zurcher 2015)"),
     (("Guangzhou", 1600),
      "European traffic ran through Macao and the Whampoa anchorage rather than the city, and the frontier wars of "
-     "the 1620s-40s CE broke the ward counts; Chandler's 180,000 for 1600 CE sits below this row's tenth"),
+     "the 1620s-40s CE broke the ward counts; Chandler's 180,000 for 1600 CE sits below this row's cut-off"),
     (("Venice", 1600),
      "The Atlantic trades moved finance and cloth away from the Rialto, and the 1629-31 plague took perhaps a "
-     "quarter of the city; the hearth series never returns Venice to the ten (Cesaretti et al. 2016)"),
+     "quarter of the city; the hearth series never returns Venice to the table (Cesaretti et al. 2016)"),
     (("Vijayanagara", 1600),
      "The Deccan sultanates won the field of Talikota on 23 January 1565 CE; the capital was sacked for days and "
      "abandoned, and the Nayak successors ruled from smaller towns (Sinopoli & Morrison 2007)"),
     (("Mexico City", 1600),
      "The cocoliztli epidemics of 1545-48 and 1576-81 CE emptied the native quarters of New Spain, and the silver "
-     "boom moved population to Zacatecas and Guanajuato; the 1600 count falls below the tenth"),
+     "boom moved population to Zacatecas and Guanajuato; the 1600 count falls below the cut-off"),
     (("London", 1700),
      "The rebuild after the 1666 CE Fire, the brick estates of Covent Garden and Bloomsbury and the East India "
      "warehouses at Wapping doubled the parish belt inside one generation (Harding 1990; Finlay 2006)"),
@@ -3199,11 +3310,11 @@ for (_k, _v) in [
      "The Taiping armies took the city in 1860 CE; their rule and the Qing reconquest of 1863-64 CE broke the "
      "delta's loom districts, and the canal trade had already gone to Shanghai by sea (Cao 2022)"),
     (("Naples", 1850),
-     "Chandler keeps Naples near 413,000, below this row's tenth: the kingdom that becomes Italy's in 1861 CE "
+     "Chandler keeps Naples near 413,000, below this row's cut-off: the kingdom that becomes Italy's in 1861 CE "
      "exported its labour to the Americas rather than to its own capital (Muto 2013)"),
     (("Osaka", 1850),
      "The shogunate's rice markets and the maritime regulations closed with the treaty ports of 1858-59 CE; "
-     "Chandler's line runs down before the Meiji mills return the city to the ten (Leupp 1992)"),
+     "Chandler's line runs down before the Meiji mills return the city to the table (Leupp 1992)"),
     (("London", 1900),
      "The electric tube railways of the 1890s, the County of London created in 1889 CE and the tram belt moved the "
      "working population out of the enumerators' old parishes; the 1901 print gives 4,536,541"),
@@ -3231,7 +3342,7 @@ for (_k, _v) in [
     (("Constantinople", 1900),
      "The Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow that "
      "had lifted the register-based series; Istanbul grew in absolute terms but the industrial capitals passed "
-     "its 900,000, and it fell out of the ten (Zurcher 2015; Yi 2019)"),
+     "its 900,000, and it fell out of the table (Zurcher 2015; Yi 2019)"),
     (("Guangzhou", 1900),
      "Shanghai and Hong Kong took the Canton trade after the 1842-44 CE treaties and the Taiping war cut the Pearl "
      "delta's river traffic, ending the guild order that had run the city; Chandler's line falls from 875,000 "
@@ -3247,10 +3358,10 @@ for (_k, _v) in [
      "conurbation File 11a counts here, so this is a boundary line as much as a demographic one"),
     (("Osaka", 1950),
      "File 11a's Kinki entry contains Osaka, Kobe, Kyoto and Nara, so 7,005,000 is a four-city region; the later "
-     "DEGURBA footprint separates them, which is why the city leaves the ten in 2000"),
+     "DEGURBA footprint separates them, which is why the city leaves the table in 2000"),
     (("Paris", 1950),
      "The Seine department and beyond: the commune's own count was far smaller, and the 1959 PADOG and 1965 SDRIF "
-     "plans put the Grands Ensembles inside the agglomeration this row ranks (Blanchet & Biraben 1999)"),
+     "plans put the Grands Ensembles inside the agglomeration this row measures (Blanchet & Biraben 1999)"),
     (("Chicago", 1950),
      "Steel, packing and aircraft-engine production of the war years, the expressway programme of 1948 CE and the "
      "first South Side towers; the agglomeration is several times the city proper"),
@@ -3293,7 +3404,7 @@ for (_k, _v) in [
      "Sun Belt metros, so the built-up footprint stops growing while Atlanta and Dallas fill"),
     (("Shanghai", 2000),
      "File 19's 2000 footprint predates the 1990-2010 CE Pudong build-out and the suburban metro, so the city sits "
-     "below the tenth here and returns to the ten at the next anchor (Cao 2024)"),
+     "below the cut-off here and returns to the table at the next anchor (Cao 2024)"),
     (("Osaka", 2000),
      "The single Osaka DEGURBA footprint replaced the four-city Kinki area that File 11a carried in 1950, and "
      "Japan's growth had gone to Tokyo since the 1960s rather than to the Kansai"),
@@ -3320,5 +3431,22 @@ for (_k, _v) in [
      "no longer absorbed them; the Paulista footprint is flat in File 19 after 2010 CE"),
 ]:
     cause(_k[0], _k[1], _v)
+
+# Material steps created by the carried-anchor interpolation, labelled as interpolation
+# rather than as dated events.
+cause("Kish", -2000,
+      "No dated event at 2000 BCE: this cell is a linear interpolation between Kish's 2500 BCE and 1600 BCE "
+      "anchors, not a source estimate; the later loss of primacy belongs to the 1600 BCE anchor "
+      "(Van De Mieroop 1997; Gibson 1972)")
+cause("Kish", -1800,
+      "No dated event at 1800 BCE: this cell is a linear interpolation between Kish's 2500 BCE and 1600 BCE "
+      "anchors, not a source estimate; no excavation headcount marks the step (Gibson 1972; Van De Mieroop 1997)")
+cause("Shuruppak", -2800,
+      "No dated event at 2800 BCE: this cell is a linear interpolation between the 3000 BCE and 2500 BCE anchors, "
+      "not a source estimate; the excavated Fara archive town belongs to the 2500 BCE horizon "
+      "(Heinrich & Andrae 1931)")
+cause("Antioch", 1,
+      "No dated event at 1 CE: this cell is a linear interpolation between the 200 BCE and 100 CE anchors, not a "
+      "source estimate; Roman rule from 31 BCE accelerated a rise already under way (Liebeschuetz 1972)")
 
 PERIODS = [(str(d["start"]), str(d["end"]), d["era"]) for d in DP]

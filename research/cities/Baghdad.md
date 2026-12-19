@@ -1,9 +1,8 @@
 # Baghdad (Iraq)
 
-**Ranked at** 5 of 39 anchors, 800 CE to 1200 CE
-**Peak band in this series** 280,000-900,000 at 800 CE
-**Rank 1 at** 900 CE
-**Leaves the ten at** 1300 CE
+**Anchors** 5 of 39, 800 CE to 1200 CE
+**Peak band** 280,000-900,000 at 800 CE
+**Largest at** 900 CE
 **How the estimate is made** Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000
 
 ## The arc
@@ -12,21 +11,21 @@ The Abbasid caliph al-Mansur laid out a circular city of 453 hectares on the Tig
 
 ## Anchor by anchor
 
-- **800 CE** - rank 2, 280,000-900,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000.
-- **900 CE** - rank 1, 150,000-400,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000. What happened: The caliph moved his court and the Turkic regiments to Samarra in 836 and did not return until 892, stripping Baghdad of bureaucracy, garrison and market; the Tigris canals silted and the Zanj Revolt of 869-883 cut the southern grain (Lassner 1980; Kennedy 2004).
-- **1000 CE** - rank 6, 100,000-250,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000. What happened: The Buyid brother-wars of the 970s-980s CE, the damage to the caliphal palaces and the salinisation of the Sawad grain lands cut Baghdad back from its early Abbasid scale (Kennedy 2004; Lassner 1980).
-- **1100 CE** - rank 7, 100,000-200,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000.
-- **1200 CE** - rank 10, 80,000-150,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000. It leaves the ten at the 1300 CE anchor. Baghdad gone: Hulagu took the city on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation collapsed, leaving a provincial town (Morgan 1986).
+- **800 CE** - 280,000-900,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000.
+- **900 CE** - 150,000-400,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000. What happened: The caliph moved his court and the Turkic regiments to Samarra in 836 and did not return until 892, stripping Baghdad of bureaucracy, garrison and market; the Tigris canals silted and the Zanj Revolt of 869-883 cut the southern grain (Lassner 1980; Kennedy 2004).
+- **1000 CE** - 100,000-250,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000. What happened: The Buyid brother-wars of the 970s-980s CE, the damage to the caliphal palaces and the salinisation of the Sawad grain lands cut Baghdad back from its early Abbasid scale (Kennedy 2004; Lassner 1980).
+- **1100 CE** - 100,000-200,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000.
+- **1200 CE** - 80,000-150,000. Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000. No estimate follows at the 1300 CE anchor. Baghdad gone: Hulagu took the city on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation collapsed, leaving a provincial town (Morgan 1986).
 
-## Columns left blank
+## Columns without a figure
 
-- **1300 CE** - Out of the ten at this anchor. Baghdad is out of the ranked ten at this anchor. What happened: Hulagu took Baghdad on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation fell into disrepair, leaving a Ilkhanid provincial town below the ten (Morgan 1986).
+- **1300 CE** - No estimate in this column. Baghdad drops out here. What happened: Hulagu took Baghdad on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation fell into disrepair, leaving a Ilkhanid provincial town below the cut-off (Morgan 1986).
 
-## Turns in the series
+## Material changes
 
 - **900 CE, falls** (280,000 to 900,000 -> 150,000 to 400,000): The caliph moved his court and the Turkic regiments to Samarra in 836 and did not return until 892, stripping Baghdad of bureaucracy, garrison and market; the Tigris canals silted and the Zanj Revolt of 869-883 cut the southern grain (Lassner 1980; Kennedy 2004).
 - **1000 CE, falls** (150,000 to 400,000 -> 100,000 to 250,000): The Buyid brother-wars of the 970s-980s CE, the damage to the caliphal palaces and the salinisation of the Sawad grain lands cut Baghdad back from its early Abbasid scale (Kennedy 2004; Lassner 1980).
-- **1300 CE, leaves the ten** (80,000 to 150,000 -> outside the ten): Hulagu took Baghdad on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation fell into disrepair, leaving a Ilkhanid provincial town below the ten (Morgan 1986).
+- **1300 CE, figure ends** (80,000 to 150,000 -> no figure): Hulagu took Baghdad on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation fell into disrepair, leaving a Ilkhanid provincial town below the cut-off (Morgan 1986).
 
 ## Sources
 
@@ -35,7 +34,3 @@ The Abbasid caliph al-Mansur laid out a circular city of 453 hectares on the Tig
 - Kennedy 2004, The Prophet and the Age of the Caliphates (Pearson)
 - https://irows.ucr.edu/research/citemp/citemtoc.htm
 - https://doi.org/10.1038/sdata.2016.34
-
----
-
-Generated by `build_city_notes.py` from `audit_values.py`; the evidence and cause prose is the text in `city_population_by_period_explained.csv`. Datapoint notes: `research/datapoint_XX.md`.

@@ -1,21 +1,21 @@
 # Datapoint 01 — 3000–2801 BCE
 
-**Anchor Year:** 3000 BCE (Proxy: None) | **Confidence:** Low-to-moderate; rank 1 is cross-checked by two independent models, ranks 2-7 are compilation-derived site-scale estimates
+**Anchor Year:** 3000 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the leading figure is cross-checked by two independent models, the next six are compilation-derived site-scale estimates
 **Rank 1:** Uruk (Iraq) — 40,000 | **Area / Density:** 4.0 km² / 10,000 per km²
 **Headline:** Adams' 400 ha x 100-125 persons/ha gives 40,000-50,000 at Early Dynastic I; Sandeford's independent model lands at 59,441.
 **On-screen card:** Uruk's temple estates run on the world's first written accounts, inventing the true city.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Uruk | Iraq | 40,000 | 40,000–50,000 | 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 |
-| 2 | Kish | Iraq | 20,000 | 15,000–30,000 | urban extent from the Kish expedition's surface survey (Gibson 1972); the headcount itself still rides on the compilation, since no residential excavation report publishes one |
-| 3 | Umma | Iraq | 20,000 | 15,000–25,000 | compilation-derived; area never systematically surveyed (its border war with Lagash is documented) |
-| 4 | Tell Brak | Syria | 20,000 | 13,000–20,000 | upper plus lower town; 13,000-20,000 (Soltysiak 2015); the ancient Nagar |
-| 5 | Lagash-Girsu | Iraq | 15,000 | 10,000–20,000 | Telloh mound plus lower town; no site-specific population study, so capped below the compilation |
-| 6 | Memphis | Egypt | 15,000 | 10,000–30,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
-| 7 | Shuruppak | Iraq | 15,000 | 10,000–20,000 | Fara-period archive town, excavated for the OGD in 1902-03 (Heinrich & Andrae 1931); the headcount is still compilation-derived |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Uruk | Iraq | 40,000 | ±10,000 | 40,000–50,000 | 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 |
+| 2 | Kish | Iraq | 20,000 | ±10,000 | 15,000–30,000 | urban extent from the Kish expedition's surface survey (Gibson 1972); the headcount itself still rides on the compilation, since no residential excavation report publishes one |
+| 3 | Umma | Iraq | 20,000 | ±10,000 | 15,000–25,000 | compilation-derived; area never systematically surveyed (its border war with Lagash is documented) |
+| 4 | Tell Brak | Syria | 20,000 | ±10,000 | 13,000–20,000 | upper plus lower town; 13,000-20,000 (Soltysiak 2015); the ancient Nagar |
+| 5 | Lagash-Girsu | Iraq | 15,000 | ±8,000 | 10,000–20,000 | Telloh mound plus lower town; no site-specific population study, so capped below the compilation |
+| 6 | Memphis | Egypt | 15,000 | ±8,000 | 10,000–30,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
+| 7 | Shuruppak | Iraq | 15,000 | ±8,000 | 10,000–20,000 | Fara-period archive town, excavated for the OGD in 1902-03 (Heinrich & Andrae 1931); the headcount is still compilation-derived |
 
 ## Rank-by-Rank Evidence
 
@@ -36,7 +36,7 @@
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns.
 
 ## Sources
 

@@ -1,24 +1,24 @@
 # Datapoint 17 — 100–199 CE
 
-**Anchor Year:** 100 CE (Proxy: None) | **Confidence:** Moderate for ranks 1-4; low for Teotihuacan and the Indian ranks, where no register survives
+**Anchor Year:** 100 CE (Proxy: None) | **Confidence:** Moderate for the first four entries; low for Teotihuacan and the Indian entries, where no register survives
 **Rank 1:** Rome (Italy) — 1,000,000 | **Area / Density:** 13.86 km² / 72,150 per km²
 **Headline:** The 1,000,000 figure is the annona-based consensus; Storey's household-density method is retained as the range floor.
 **On-screen card:** Trajan's Rome is the first city anywhere to reach a million, fed by Egypt's state grain fleet.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Rome | Italy | 1,000,000 | 450,000–1,200,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
-| 2 | Alexandria | Egypt | 500,000 | 300,000–500,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
-| 3 | Pataliputra (Patna) | India | 350,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
-| 4 | Luoyang | China | 300,000 | 200,000–500,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 5 | Antioch | Turkey | 250,000 | 150,000–250,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
-| 6 | Chang'an | China | 150,000 | 100,000–250,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
-| 7 | Linzi | China | 150,000 | 100,000–200,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
-| 8 | Seleucia | Iraq | 150,000 | 50,000–200,000 | ~550 ha planned Greek capital (Adams 1965); sacked by Avidius Cassius 165 CE |
-| 9 | Carthage | Tunisia | 100,000 | 60,000–200,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
-| 10 | Teotihuacan | Mexico | 70,000 | 60,000–80,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Rome | Italy | 1,000,000 | ±500,000 | 450,000–1,200,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
+| 2 | Alexandria | Egypt | 500,000 | ±100,000 | 300,000–500,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
+| 3 | Pataliputra (Patna) | India | 350,000 | ±100,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
+| 4 | Luoyang | China | 300,000 | ±100,000 | 200,000–500,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 5 | Antioch | Turkey | 250,000 | ±100,000 | 150,000–250,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
+| 6 | Chang'an | China | 150,000 | ±80,000 | 100,000–250,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
+| 7 | Linzi | China | 150,000 | ±80,000 | 100,000–200,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
+| 8 | Seleucia | Iraq | 150,000 | ±80,000 | 50,000–200,000 | ~550 ha planned Greek capital (Adams 1965); sacked by Avidius Cassius 165 CE |
+| 9 | Carthage | Tunisia | 100,000 | ±50,000 | 60,000–200,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
+| 10 | Teotihuacan | Mexico | 70,000 | ±10,000 | 60,000–80,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
 
 ## Rank-by-Rank Evidence
 
@@ -38,11 +38,11 @@
 - **Rises / New Entrants**: Teotihuacan enters - the previous dataset omitted the largest pre-industrial city in the Americas entirely; Carthage re-enters at 100,000: the colony filled out through the Julio-Claudian and Flavian grain trade
 - **Justified Declines / Exits**: Chang'an 250,000 -> 150,000 after the 23 CE sack and the loss of capital status; Linzi 200,000 -> 150,000 through the Han population transfers; Seleucia 200,000 -> 150,000 on the way to its destruction by Avidius Cassius in 165 CE.
 - **Retroactive Re-estimates / Holds**: Alexandria held at its Delia/Scheidel ceiling of 500,000; El Mirador absent: abandoned c. 150 CE inside this window
-- **Displaced by Top-10 Cap**: El Mirador (abandoned c. 150 CE); Babylon 40,000 continues below the tenth: the drain of people and administration to Seleucia and then Sasanian Ctesiphon left it a temple town (Adams 1965; Van De Mieroop 1997); Memphis 60,000 stays below the tenth: under Roman rule Egypt's administration, tax and grain export ran through Alexandria, leaving Memphis a nome town with its Ptah and Apis cults (Bagnall & Frier 1994)
+- **Displaced by Top-10 Cap**: El Mirador (abandoned c. 150 CE); Babylon 40,000 continues below the cut-off: the drain of people and administration to Seleucia and then Sasanian Ctesiphon left it a temple town (Adams 1965; Van De Mieroop 1997); Memphis 60,000 stays below the cut-off: under Roman rule Egypt's administration, tax and grain export ran through Alexandria, leaving Memphis a nome town with its Ptah and Apis cults (Bagnall & Frier 1994)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Rome: Storey 1997 versus Lo Cascio 1994 and Morley 1996 (both schools kept in the range).
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Rome: Storey 1997 versus Lo Cascio 1994 and Morley 1996 (both schools kept in the range).
 
 ## Sources
 

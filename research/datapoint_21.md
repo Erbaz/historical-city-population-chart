@@ -1,24 +1,24 @@
 # Datapoint 21 — 500–599 CE
 
-**Anchor Year:** 500 CE (Proxy: None) | **Confidence:** Low-to-moderate; ranks 1-2 are well argued, the Indian and Mesoamerican ranks are inferences
+**Anchor Year:** 500 CE (Proxy: None) | **Confidence:** Low-to-moderate; the first two entries are well argued, the Indian and Mesoamerican entries are inferences
 **Rank 1:** Constantinople (Turkey) — 480,000 | **Area / Density:** 6.0 km² / 80,000 per km²
 **Headline:** The old file's five-way 500,000 tie is replaced by ordered, individually sourced estimates.
 **On-screen card:** Justinian's Constantinople is the world's largest city when the plague of 541 arrives.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Constantinople | Turkey | 480,000 | 400,000–600,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
-| 2 | Jiankang | China | 450,000 | 300,000–500,000 | Southern Dynasties capital; registered households only, no walled-area census (Chittick 2020) |
-| 3 | Luoyang | China | 400,000 | 300,000–500,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
-| 4 | Ctesiphon | Iraq | 250,000 | 100,000–400,000 | royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) |
-| 5 | Alexandria | Egypt | 200,000 | 150,000–300,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
-| 6 | Antioch | Turkey | 150,000 | 100,000–250,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
-| 7 | Chang'an | China | 150,000 | 50,000–200,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
-| 8 | Rome | Italy | 100,000 | 30,000–150,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
-| 9 | Teotihuacan | Mexico | 100,000 | 60,000–140,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
-| 10 | Pataliputra (Patna) | India | 100,000 | 50,000–250,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Constantinople | Turkey | 480,000 | ±100,000 | 400,000–600,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
+| 2 | Jiankang | China | 450,000 | ±100,000 | 300,000–500,000 | Southern Dynasties capital; registered households only, no walled-area census (Chittick 2020) |
+| 3 | Luoyang | China | 400,000 | ±100,000 | 300,000–500,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
+| 4 | Ctesiphon | Iraq | 250,000 | ±100,000 | 100,000–400,000 | royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) |
+| 5 | Alexandria | Egypt | 200,000 | ±100,000 | 150,000–300,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
+| 6 | Antioch | Turkey | 150,000 | ±80,000 | 100,000–250,000 | walls 17.5-21 km2 including open slopes and gardens; ~200,000 in the 4th century CE (Liebeschuetz) |
+| 7 | Chang'an | China | 150,000 | ±80,000 | 50,000–200,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
+| 8 | Rome | Italy | 100,000 | ±50,000 | 30,000–150,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
+| 9 | Teotihuacan | Mexico | 100,000 | ±50,000 | 60,000–140,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
+| 10 | Pataliputra (Patna) | India | 100,000 | ±50,000 | 50,000–250,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
 
 ## Rank-by-Rank Evidence
 
@@ -42,7 +42,7 @@
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ranking index, with specialist archaeology and historical demography per city in the citation columns. Constantinople: Ward-Perkins 2007 and Mango; Jiankang: Chittick 2020; Rome: Wickham 2005.
+Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, with specialist archaeology and historical demography per city in the citation columns. Constantinople: Ward-Perkins 2007 and Mango; Jiankang: Chittick 2020; Rome: Wickham 2005.
 
 ## Sources
 

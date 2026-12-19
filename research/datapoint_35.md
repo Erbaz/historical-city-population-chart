@@ -7,18 +7,18 @@
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | London | UK | 2,362,000 | 2,320,000–2,450,000 | the Metropolitan Commission of Sewers district enumerated in 1851 and printed by Farr: 2,362,236 against Chandler's class-C 2,320,000 for 1850. This is the first rank-1 figure in the series that a published census print carries |
-| 2 | Beijing | China | 1,648,000 | 1,500,000–1,800,000 | Chandler's 1,648,000 for 1850, at the end of the Qing century that tripled China's cities without a census; the band refuses the higher tradition and the lower wall-only reading |
-| 3 | Paris | France | 1,400,000 | 1,314,000–1,600,000 | Chandler's 1,314,000 for 1850, which counts the faubourgs beyond the octroi wall: the administrative Seine department reached further still, and Haussmann's annexation of 1860 CE moved the boundary over all of them |
-| 4 | Guangzhou | China | 900,000 | 875,000–1,100,000 | Chandler's 875,000 for 1850 for the city and its river suburbs; the treaty port of 1844 CE moved the foreign trade to Shanghai within a decade, which is why the upper end is a late-century rather than an 1850 reading |
-| 5 | Constantinople | Turkey | 800,000 | 785,000–950,000 | Chandler's 785,000 for 1850, drawn from the Ottoman household and tax registers whose coverage of women and the military was incomplete; the 1870s salname volumes are the next improvement, and the 1895-1912 migration of Muslims from the Balkans is what lifts the series |
-| 6 | Tokyo | Japan | 780,000 | 700,000–1,100,000 | Edo at the 1868 CE transfer of the emperor: Chandler's class-C figure falls from 780,000 to the 1870s, and the band holds the last survey-based reading of the warrior wards above it |
-| 7 | New York | USA | 646,000 | 645,845–696,115 | Chandler's class-C 645,845 for 1850 against the federal census of the same year, which prints 696,115 for the five-borough area retro-applied in Bulletin 38; the two agree because the built-up edge of 1850 had barely left Manhattan |
-| 8 | Saint Petersburg | Russia | 502,000 | 480,000–600,000 | Chandler's class-C 502,000 for 1850; no Russian print is held here, so the band runs from that figure to the customary higher reading of the imperial capital |
-| 9 | Berlin | Germany | 450,000 | 446,000–550,000 | Chandler's class-C 446,000 for 1850, above the commune count because the suburbs of the customs line had grown into one built-up area before Greater Berlin in 1920 CE |
-| 10 | Hangzhou | China | 434,000 | 400,000–600,000 | Chandler's 434,000 for 1850, the last reading before the Taiping occupation of 1860-64 CE; the city's own record of the reconquest reports a population reduced to a fraction |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | London | UK | 2,362,000 | ±100,000 | 2,320,000–2,450,000 | the Metropolitan Commission of Sewers district enumerated in 1851 and printed by Farr: 2,362,236 against Chandler's class-C 2,320,000 for 1850. This is the first figure for a leading city in the series that a published census print carries |
+| 2 | Beijing | China | 1,648,000 | ±100,000 | 1,500,000–1,800,000 | Chandler's 1,648,000 for 1850, at the end of the Qing century that tripled China's cities without a census; the band refuses the higher tradition and the lower wall-only reading |
+| 3 | Paris | France | 1,400,000 | ±100,000 | 1,314,000–1,600,000 | Chandler's 1,314,000 for 1850, which counts the faubourgs beyond the octroi wall: the administrative Seine department reached further still, and Haussmann's annexation of 1860 CE moved the boundary over all of them |
+| 4 | Guangzhou | China | 900,000 | ±100,000 | 875,000–1,100,000 | Chandler's 875,000 for 1850 for the city and its river suburbs; the treaty port of 1844 CE moved the foreign trade to Shanghai within a decade, which is why the upper end is a late-century rather than an 1850 reading |
+| 5 | Constantinople | Turkey | 800,000 | ±100,000 | 785,000–950,000 | Chandler's 785,000 for 1850, drawn from the Ottoman household and tax registers whose coverage of women and the military was incomplete; the 1870s salname volumes are the next improvement, and the 1895-1912 migration of Muslims from the Balkans is what lifts the series |
+| 6 | Tokyo | Japan | 780,000 | ±400,000 | 700,000–1,100,000 | Edo at the 1868 CE transfer of the emperor: Chandler's class-C figure falls from 780,000 to the 1870s, and the band holds the last survey-based reading of the warrior wards above it |
+| 7 | New York | USA | 646,000 | ±100,000 | 645,845–696,115 | Chandler's class-C 645,845 for 1850 against the federal census of the same year, which prints 696,115 for the five-borough area retro-applied in Bulletin 38; the two agree because the built-up edge of 1850 had barely left Manhattan |
+| 8 | Saint Petersburg | Russia | 502,000 | ±100,000 | 480,000–600,000 | Chandler's class-C 502,000 for 1850; no Russian print is held here, so the band runs from that figure to the customary higher reading of the imperial capital |
+| 9 | Berlin | Germany | 450,000 | ±100,000 | 446,000–550,000 | Chandler's class-C 446,000 for 1850, above the commune count because the suburbs of the customs line had grown into one built-up area before Greater Berlin in 1920 CE |
+| 10 | Hangzhou | China | 434,000 | ±100,000 | 400,000–600,000 | Chandler's 434,000 for 1850, the last reading before the Taiping occupation of 1860-64 CE; the city's own record of the reconquest reports a population reduced to a fraction |
 
 ## Rank-by-Rank Evidence
 
@@ -38,11 +38,11 @@
 - **Rises / New Entrants**: New York and Saint Petersburg enter on their first industrial-decade counts; Berlin enters as the customs-union city, ahead of every German residence town
 - **Justified Declines / Exits**: Tokyo 1,100,000 -> 780,000 on the Meiji-era dissolution of the samurai households of 1862-71 CE, the largest fall in the series before the air war of the 1940s; Guangzhou 700,000 -> 900,000 in absolute terms while Shanghai, opened in 1843 CE, takes the foreign trade out of the Canton system.
 - **Retroactive Re-estimates / Holds**: Beijing 1,050,000 -> 1,648,000 on the Qing century's urban growth, with the 1860 CE Anglo-French occupation of the parks recorded but not counted; Paris 600,000 -> 1,400,000 on the faubourg population that Haussmann's Boulevard line later annexed, with cholera epidemics of 1832 and 1849 CE inside the band; Constantinople 450,000 -> 800,000 on the Tanzimat public works and the Balkan refugee influxes
-- **Displaced by Top-10 Cap**: Cairo at 260,000 below the tenth, with the cotton and Suez works of the 1860s still ahead; Venice at 141,000 under Austrian administration; Mexico City at 170,000 and Potosi at 23,000 after the silver depletion; Kyoto, whose 323,000 in 1850 makes it Japan's second city until the court moves to Tokyo; Vienna at 426,415 and Manchester at 404,000 just below the tenth
+- **Displaced by Top-10 Cap**: Cairo at 260,000 below the cut-off, with the cotton and Suez works of the 1860s still ahead; Venice at 141,000 under Austrian administration; Mexico City at 170,000 and Potosi at 23,000 after the silver depletion; Kyoto, whose 323,000 in 1850 makes it Japan's second city until the court moves to Tokyo; Vienna at 426,415 and Manchester at 404,000 just below the cut-off
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-The first anchor with real enumerations at rank 1: Farr's printed 1851 total for London's district and the federal census for New York, against Chandler's class-C built-up series everywhere else. No national count yet exists for China or the Ottoman Empire, and Japan's figure is the fall of Edo's warrior households. These boundaries are not the UN's DEGURBA agglomerations of the last two anchors.
+The first anchor with real enumerations at the leading entry: Farr's printed 1851 total for London's district and the federal census for New York, against Chandler's class-C built-up series everywhere else. No national count yet exists for China or the Ottoman Empire, and Japan's figure is the fall of Edo's warrior households. These boundaries are not the UN's DEGURBA agglomerations of the last two anchors.
 
 ## Sources
 

@@ -1,8 +1,28 @@
 # Historical city population — interactive chart
 
 A standalone viewer of estimated populations for the world's largest cities from
-**3000 BCE to 2025 CE**. The UI is plain HTML, CSS and JavaScript — no React, Remotion,
+**3000 BCE to 2025 CE**. The UI is plain HTML, CSS and JavaScript - no React, Remotion,
 npm or web server is required.
+
+## Synopsis
+
+- **What it is**: a sourced research dataset of the world's largest cities across 39 anchor
+  years from 3000 BCE to 2025 CE - a top-10 ranking at each anchor (379 ranked estimates
+  across 87 cities), 105 city dossiers, 570 long-form trajectory rows and an 87 x 82
+  explained period grid.
+- **How estimates are built**: every ranked figure carries a point estimate, a published
+  range and its primary basis (area x density, text/register, or model), with citations.
+  The 31 anchors across 17 cities that carry an earlier published estimate forward are
+  interpolated by a year-weighted linear fit between the nearest non-carried anchors,
+  rounded to whole thousands and flagged with `~`; rows are re-ranked on the fitted value.
+- **Give-or-take**: each ranked estimate has one coarse `±` margin taken from the larger
+  side of its published range, rounded to the nearest power of ten and capped at half the
+  estimate (a capped value uses one significant figure). The exact published range stays
+  beside it in the datapoint notes and the period grid.
+- **Provenance and sync**: `audit_values.py` is the single source of truth; the builders
+  regenerate the CSVs, notes, grids and dossiers, and `validate_csv.py` gates them. The
+  shared research data matches the video project's research outputs; the standalone viewer
+  omits the video-only `depiction_images`, `spotlight_image` and `spotlight_fact` columns.
 
 ## View it
 
@@ -58,7 +78,7 @@ the markup, styles and logic are edited directly.
 | `research/cities/*.md` | 105 city dossiers; `INDEX.md` maps display names to filenames |
 | `research/datapoint_XX.md` | 39 anchor-year research notes |
 | `research/city_population_trajectories.csv` | Long-form numeric estimates (`range_low`, `range_high`) |
-| `research/historical_city_population_timeline.csv` | 39 x 52 ranked snapshot table |
+| `research/historical_city_population_timeline.csv` | 39 x 62 ranked snapshot table |
 | `audit_values.py`, `audit_refs.py`, `city_arcs.py` | The single source-of-truth spec (values, citations, historical arcs) |
 | `build_audited_csv.py` | Regenerates the timeline, trajectories, notes, grids and dossiers from the spec |
 | `build_by_period.py`, `build_city_notes.py` | Grid and dossier generators called by `build_audited_csv.py` |

@@ -1,24 +1,24 @@
 # Datapoint 39 — 2025–2025 CE
 
-**Anchor Year:** 2025 CE (Proxy: None) | **Confidence:** High for the figures, which are machine-read from one official table; the ranking's meaning is limited by the boundary change the row's basis documents
+**Anchor Year:** 2025 CE (Proxy: None) | **Confidence:** High for the figures, which are machine-read from one official table; the list's meaning is limited by the boundary change the row's basis documents
 **Rank 1:** Jakarta (Indonesia) — 41,914,000 | **Area / Density:** 1162.15 km² / 36,066 per km²
-**Headline:** The built-up footprint of satellite data makes Jakarta the first city in this series to pass forty million, while Tokyo - the largest city of 1950 in Asia - is now third and shrinking, and Cairo returns to the ten for the first time since 1600 CE.
-**On-screen card:** Jakarta is the largest city on earth: nine of the ten largest are in Asia, and the tenth is Cairo.
+**Headline:** The built-up footprint of satellite data makes Jakarta the first city in this series to pass forty million, while Tokyo - the largest city of 1950 in Asia - is now third and shrinking, and Cairo returns to the table for the first time since 1600 CE.
+**On-screen card:** Jakarta is the largest city on earth: nine of the largest are in Asia, and Cairo is the last of them.
 
 ## Top 10 Ranking
 
-| Rank | City | Country | Estimate | Scholarly Range | Primary Basis (Area/Text/Model) |
-| :--- | :--- | :--- | ---: | :--- | :--- |
-| 1 | Jakarta | Indonesia | 41,914,000 | 41,000,000–43,000,000 | File 19 of the UN's 2025 revision, which ranks this agglomeration first in 2025 at 41,914 thousand on 4,883 km2 of land and 1,162.15 km2 built-up: the contiguous grid of Jakarta, Bogor, Depok, Tangerang, South Tangerang and Bekasi |
-| 2 | Dhaka | Bangladesh | 36,585,000 | 36,000,000–37,500,000 | File 19's 2025 figure of 36,585 thousand on 6,812 km2 of land and 455.77 km2 built-up, the smallest built-up area of any city in the ten and therefore its densest |
-| 3 | Tokyo | Japan | 33,413,000 | 33,000,000–34,000,000 | File 19's 2025 figure of 33,413 thousand on 5,148 km2 of land and 1,521.19 km2 built-up, the Keihin-Yaizu footprint that this series has carried under Tokyo since the Edo columns |
-| 4 | Delhi | India | 30,222,000 | 29,500,000–31,000,000 | File 19's 2025 figure of 30,222 thousand on 2,101 km2 of land and 563.03 km2 built-up. The file prints the name New Delhi for the agglomeration; this series carries it under Delhi, the name of the trajectory that runs from the Sultanate circuits to the present |
-| 5 | Shanghai | China | 29,559,000 | 29,000,000–30,500,000 | File 19's 2025 figure of 29,559 thousand on 3,130 km2 of land and 803.24 km2 built-up, returning the city to the ten it left at the previous anchor |
-| 6 | Guangzhou | China | 27,563,000 | 27,000,000–28,500,000 | File 19's 2025 figure of 27,563 thousand on 4,542 km2 of land and 1,120.07 km2 built-up, printed for the Guangzhou-Foshan conurbation that shares one metro network |
-| 7 | Cairo | Egypt | 25,566,000 | 25,000,000–26,500,000 | File 19's 2025 figure of 25,566 thousand on 1,645 km2 of land and 384.84 km2 built-up, the return of the city this series carried through Fustat and al-Mansur's walls for a thousand years |
-| 8 | Manila | Philippines | 24,735,000 | 24,000,000–25,500,000 | File 19's 2025 figure of 24,735 thousand on 2,438 km2 of land and 483.02 km2 built-up, including the Cavite and Laguna towns reached by the expressway and railway belt |
-| 9 | Kolkata | India | 22,550,000 | 22,000,000–23,500,000 | File 19's 2025 figure of 22,550 thousand on 2,329 km2 of land and 347.22 km2 built-up, the same Howrah-and-suburb footprint as the 2000 column |
-| 10 | Seoul | South Korea | 22,490,000 | 22,000,000–23,500,000 | File 19's 2025 figure of 22,490 thousand on 2,255 km2 of land and 521.19 km2 built-up, the capital plus the Incheon and Gyeonggi ring |
+| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| :--- | :--- | :--- | ---: | ---: | :--- | :--- |
+| 1 | Jakarta | Indonesia | 41,914,000 | ±1,000,000 | 41,000,000–43,000,000 | File 19 of the UN's 2025 revision, which places this agglomeration first in 2025 at 41,914 thousand on 4,883 km2 of land and 1,162.15 km2 built-up: the contiguous grid of Jakarta, Bogor, Depok, Tangerang, South Tangerang and Bekasi |
+| 2 | Dhaka | Bangladesh | 36,585,000 | ±1,000,000 | 36,000,000–37,500,000 | File 19's 2025 figure of 36,585 thousand on 6,812 km2 of land and 455.77 km2 built-up, the smallest built-up area of any city in the table and therefore its densest |
+| 3 | Tokyo | Japan | 33,413,000 | ±1,000,000 | 33,000,000–34,000,000 | File 19's 2025 figure of 33,413 thousand on 5,148 km2 of land and 1,521.19 km2 built-up, the Keihin-Yaizu footprint that this series has carried under Tokyo since the Edo columns |
+| 4 | Delhi | India | 30,222,000 | ±1,000,000 | 29,500,000–31,000,000 | File 19's 2025 figure of 30,222 thousand on 2,101 km2 of land and 563.03 km2 built-up. The file prints the name New Delhi for the agglomeration; this series carries it under Delhi, the name of the trajectory that runs from the Sultanate circuits to the present |
+| 5 | Shanghai | China | 29,559,000 | ±1,000,000 | 29,000,000–30,500,000 | File 19's 2025 figure of 29,559 thousand on 3,130 km2 of land and 803.24 km2 built-up, returning the city to the table it left at the previous anchor |
+| 6 | Guangzhou | China | 27,563,000 | ±1,000,000 | 27,000,000–28,500,000 | File 19's 2025 figure of 27,563 thousand on 4,542 km2 of land and 1,120.07 km2 built-up, printed for the Guangzhou-Foshan conurbation that shares one metro network |
+| 7 | Cairo | Egypt | 25,566,000 | ±1,000,000 | 25,000,000–26,500,000 | File 19's 2025 figure of 25,566 thousand on 1,645 km2 of land and 384.84 km2 built-up, the return of the city this series carried through Fustat and al-Mansur's walls for a thousand years |
+| 8 | Manila | Philippines | 24,735,000 | ±1,000,000 | 24,000,000–25,500,000 | File 19's 2025 figure of 24,735 thousand on 2,438 km2 of land and 483.02 km2 built-up, including the Cavite and Laguna towns reached by the expressway and railway belt |
+| 9 | Kolkata | India | 22,550,000 | ±1,000,000 | 22,000,000–23,500,000 | File 19's 2025 figure of 22,550 thousand on 2,329 km2 of land and 347.22 km2 built-up, the same Howrah-and-suburb footprint as the 2000 column |
+| 10 | Seoul | South Korea | 22,490,000 | ±1,000,000 | 22,000,000–23,500,000 | File 19's 2025 figure of 22,490 thousand on 2,255 km2 of land and 521.19 km2 built-up, the capital plus the Incheon and Gyeonggi ring |
 
 ## Rank-by-Rank Evidence
 
@@ -35,10 +35,10 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Cairo returns to the ten for the first time since the Ottoman century; Shanghai returns after one column outside the built-up boundary
-- **Justified Declines / Exits**: Tokyo 33,413 thousand: Japan's national population has fallen every year since 2008 CE and the prefecture's own count turned down in 2015 CE; Seoul's agglomeration grows while South Korea's fertility rate falls below one child, which is the first time in this series that a top-ten city's future is stated as a decline.
+- **Rises / New Entrants**: Cairo returns to the table for the first time since the Ottoman century; Shanghai returns after one column outside the built-up boundary
+- **Justified Declines / Exits**: Tokyo 33,413 thousand: Japan's national population has fallen every year since 2008 CE and the prefecture's own count turned down in 2015 CE; Seoul's agglomeration grows while South Korea's fertility rate falls below one child, which is the first time in this series that a leading city's future is stated as a decline.
 - **Retroactive Re-estimates / Holds**: Jakarta 41,914 thousand and Dhaka 36,585 thousand, the two cases where the built-up footprint grows faster than the city governments' own projections; Delhi 30,222 thousand, which the same table projects past Tokyo by the 2030s
-- **Displaced by Top-10 Cap**: Karachi 21,423 thousand, eleventh in the same table, and Mumbai 20,203 thousand twelfth; Beijing, Tianjin and Chongqing, whose municipal boundaries are provinces and whose built-up footprints are smaller than their registered populations; Lagos and Kinshasa, the two fastest-growing African cities, not yet inside the ten at this anchor; Istanbul, which this series carries under Constantinople from the fourth to the nineteenth century and which sits outside the ten in this table on the same built-up boundary
+- **Displaced by Top-10 Cap**: Karachi 21,423 thousand and Mumbai 20,203 thousand, both below the cut-off in the same table; Beijing, Tianjin and Chongqing, whose municipal boundaries are provinces and whose built-up footprints are smaller than their registered populations; Lagos and Kinshasa, the two fastest-growing African cities, not yet in the table at this anchor; Istanbul, which this series carries under Constantinople from the fourth to the nineteenth century and which sits outside the table on the same built-up boundary
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
