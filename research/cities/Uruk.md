@@ -2,12 +2,12 @@
 
 **Anchors** 9 of 39, 3000 BCE to 1200 BCE
 **Peak band** 50,000-100,000 at 2800 BCE
-**Largest at** 3000 BCE, 2800 BCE, 2500 BCE, 2300 BCE, 2000 BCE
+**Highest inferred estimate in selection at** 3000 BCE, 2800 BCE, 2500 BCE, 2300 BCE, 2000 BCE
 **How the estimate is made** 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441
 
 ## The arc
 
-Uruk is the city that invented the idea of a city. Between 4000 and 3100 BCE the villages of southern Mesopotamia gathered around its temples and its canals until nothing comparable existed anywhere in the world; the mudbrick Eanna and Kullaba quarters, the first written accounts, and a walled footprint near 250 to 600 hectares make it the largest settlement on earth at the 3000 and 2800 BCE anchors. It never recovered its primacy. The Elamite sack that ended the Ur III dynasty c. 2004 BCE cost it capital status, the Isin-Larsa and Sealand canal fighting left its irrigation uncared for, and by the Kassite and post-Kassite centuries it was a great temple town surrounded by emptied lower town quarters. The record keeps it in the table to 1200 BCE at a tenth of its Early Dynastic high, still famous, no longer the largest.
+Uruk is the city that invented the idea of a city. Between 4000 and 3100 BCE the villages of southern Mesopotamia gathered around its temples and its canals until nothing comparable existed anywhere in the world; the mudbrick Eanna and Kullaba quarters, the first written accounts, and a walled footprint near 250 to 600 hectares make it the largest settlement on earth at the 3000 and 2800 BCE anchors. It never recovered its primacy. The Elamite sack that ended the Ur III dynasty c. 2004 BCE cost it capital status, the Isin-Larsa and Sealand canal fighting left its irrigation uncared for, and by the Kassite and post-Kassite centuries it was a great temple town surrounded by emptied lower town quarters. The record keeps it in the ten-city selection to 1200 BCE at a tenth of its Early Dynastic high, still famous, no longer the largest.
 
 ## Anchor by anchor
 

@@ -1,13 +1,13 @@
 # Datapoint 02 — 2800–2501 BCE
 
-**Anchor Year:** 2800 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the leading figure has two independent estimates, the next seven are compilation-derived
-**Rank 1:** Uruk (Iraq) — 60,000 | **Area / Density:** 6.0 km² / 10,000 per km²
+**Anchor Year:** 2800 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the first-listed estimate has two independent estimates, the next seven are compilation-derived
+**First-listed estimate:** Uruk (Iraq) — 60,000 | **Area / Density:** 6.0 km² / 10,000 per km²
 **Headline:** Sandeford's archaeological range for Uruk is 54,070-108,140; the point estimate sits on the model value.
 **On-screen card:** Uruk raises its great mudbrick wall circuit, the one later epic will credit to Gilgamesh.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Uruk | Iraq | 60,000 | ±30,000 | 50,000–100,000 | 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 |
 | 2 | Kish | Iraq | 30,000 | ±10,000 | 20,000–40,000 | urban extent from the Kish expedition's surface survey (Gibson 1972); the headcount itself still rides on the compilation, since no residential excavation report publishes one |
@@ -18,7 +18,7 @@
 | 7 | Memphis | Egypt | 20,000 | ±10,000 | 15,000–30,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
 | 8 | Nippur | Iraq | 15,000 | ±8,000 | 10,000–20,000 | compilation-derived; religious charter city with no residential survey |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Uruk (Iraq) — 60,000**: ~600 ha at the Jemdet Nasr/ED I maximum (Matthews & Richardson 2019); Sandeford's model estimate is 59,441 Sources: Adams 1981, Heartland of Cities (U. Chicago Press) ; https://doi.org/10.1098/rsos.171137 ; https://doi.org/10.1080/00438243.2019.1592018 ; Knott 2016, 'The Middle Babylonian / Kassite Period (ca. 1595-1155 B.C.) in Mesopotamia', Heilbrunn Timeline of Art History, The Metropolitan Museum of Art ; https://doi.org/10.1038/sdata.2016.34
 - **2. Kish (Iraq) — 30,000**: urban extent from the Kish expedition's surface survey (Gibson 1972); the headcount itself still rides on the compilation, since no residential excavation report publishes one Sources: Gibson 1972, The City and Area of Kish (Coconut Grove: Field Research Projects) — the Kish expedition's areal and density argument ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
@@ -34,7 +34,7 @@
 - **Rises / New Entrants**: none
 - **Justified Declines / Exits**: none — no city falls without a dated event in this row
 - **Retroactive Re-estimates / Holds**: Uruk 40,000 -> 60,000 on the ~600 ha Jemdet Nasr expansion (Matthews & Richardson 2019)
-- **Displaced by Top-10 Cap**: Mohenjo-daro (the planned Indus city is laid out from c. 2600 BCE; before that the Ravi-phase settlement is sub-urban); Ur (the Royal Cemetery mounds are a funerary complex, not a town figure, before the Ur III dynasty from c. 2112 BCE); Ebla (Mardikh II is a village and temple settlement; the archive city expands c. 2500-2400 BCE); Mari (still a settlement, not yet a royal city)
+- **Outside the Ten-City Selection**: Mohenjo-daro (the planned Indus city is laid out from c. 2600 BCE; before that the Ravi-phase settlement is sub-urban); Ur (the Royal Cemetery mounds are a funerary complex, not a town figure, before the Ur III dynasty from c. 2112 BCE); Ebla (Mardikh II is a village and temple settlement; the archive city expands c. 2500-2400 BCE); Mari (still a settlement, not yet a royal city)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -61,8 +61,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Brinkman 1968, A Political History of Post-Kassite Babylonia 1158-722 B.C. (Analecta Orientalia 43, Pontificium Institutum Biblicum)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

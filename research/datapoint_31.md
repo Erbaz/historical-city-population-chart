@@ -1,13 +1,13 @@
 # Datapoint 31 — 1500–1599 CE
 
 **Anchor Year:** 1500 CE (Proxy: None) | **Confidence:** Low for Tenochtitlan and Vijayanagara; moderate for Ming China after the register criticism is applied
-**Rank 1:** Beijing (China) — 500,000 | **Area / Density:** Not established: the Ming wall circuits of Dadu and the 1421-1440 city are measured, but no published survey gives a built-up area for Beijing at this anchor, so no density is derived km² / not established per km²
+**First-listed estimate:** Beijing (China) — 500,000 | **Area / Density:** Not established: the Ming wall circuits of Dadu and the 1421-1440 city are measured, but no published survey gives a built-up area for Beijing at this anchor, so no density is derived km² / not established per km²
 **Headline:** Tenochtitlan is deliberately given a 60,000-300,000 band, because the conquest accounts and the modern archaeology differ by a factor of five and no method closes the gap.
 **On-screen card:** Yongle's Beijing, the Aztec island capital and Vijayanagara's granite markets stand at their height.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Beijing | China | 500,000 | ±100,000 | 300,000–700,000 | Yuan Dadu, abandoned after 1368 and rebuilt as the Ming capital from 1421: the size rests on the Fudan Qing and Ming volumes and on Naquin's quarter-by-quarter reading of temple, garrison and market space, with Elliott-Campbell-Lee supplying the banner half of the Qing city. Chandler's million-class figures are multiplier-dependent and are labelled CONTESTED |
 | 2 | Hangzhou | China | 400,000 | ±100,000 | 250,000–500,000 | Southern Song Lin'an fu: register households multiplied by an assumed family size, with Gernet reading the literati descriptions up to 1.5 million and the modern consensus treating those as topoi. The bands here keep the register-based reading and the suburban doubt visible |
@@ -20,7 +20,7 @@
 | 9 | Constantinople | Turkey | 110,000 | ±60,000 | 60,000–150,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
 | 10 | Venice | Italy | 110,000 | ±10,000 | 80,000–130,000 | church-hearth enumerations and the Russell series digitised by Cesaretti et al. 2016, anchored to the Rialto-and-San-Marco built-up islands |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Beijing (China) — 500,000**: the Yongle transfer of 1421 CE, the refill of the wards with forced resettlement, and the tribute-grain and salt supplies that followed Sources: Naquin 2000, Peking: Temples and City Life, 1400-2000 (UC Press), ISBN 0520219910 - the inner/outer city, bannerrights and temple-fair catchments for Qing Beijing ; https://doi.org/10.3406/etchi.2016.1559  (Elliott, Campbell & Lee 2016, 'A Demographic Estimate of the Population of the Qing Eight Banners', Etudes chinoises XXXV-1 - the garrison half of Beijing) ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Hangzhou (China) — 400,000**: the Southern Song capital after 1138, whose canal-and-lake footprint the Arabic and Chinese geographers describe as the greatest market city of the age Sources: https://doi.org/10.3998/mpub.19178  (Shiba 1969, Commerce and Society in Sung China, Michigan - Kaifeng and Hangzhou as true 1-million-class cities once suburbs and garrison wards are counted) ; Gernet 1962, Daily Life in China on the Eve of the Mongol Invasion 1250-1276 (Stanford UP), ISBN 0804707200 - Lin'an/Hangzhou from literati topoi; now read as an upper bound ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1017/chol9780521812481.002  (P.J. Smith, 'Introduction: the Sung Dynasty and Its Precursors, 907-1279', Cambridge History of China 5.1, 2009 - Song hu are fiscal registrations, not households, so register totals cannot be multiplied blindly) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Vijayanagara (the tallest surviving count for the city of the Rayas before Talikota); Mexico City as Tenochtitlan (the lake capital taken by the Spaniards in 1521 CE); Constantinople re-enters after the 1453 CE conquest and Mehmed's resettlement
-- **Justified Declines / Exits**: Nanjing gone: the Yongle transfer of the court to Beijing in 1421 CE took the bureaucracy, the guard corps and the palace economy with it, leaving Nanjing a secondary capital and a textile market below the cut-off; Angkor gone: the civic-ceremonial centre was abandoned through the 15th century and the Khmer court sat at Longvek and Oudong, outside every countable series (Carter et al. 2019); Kyoto 175,000 -> 160,000 across the Onin War of 1467-1477 CE, which burned the eastern half of the grid and drove the court's craft population into the surrounding towns; Constantinople 90,000 -> 110,000 is a rise: Mehmed II's sürgün resettlements from Thrace, Anatolia, Morea and Caffa after 1453 CE are what refilled the city.
+- **Justified Declines / Exits**: Nanjing gone: the Yongle transfer of the court to Beijing in 1421 CE took the bureaucracy, the guard corps and the palace economy with it, leaving Nanjing a secondary capital and a textile market outside the ten-city selection; Angkor gone: the civic-ceremonial centre was abandoned through the 15th century and the Khmer court sat at Longvek and Oudong, outside every countable series (Carter et al. 2019); Kyoto 175,000 -> 160,000 across the Onin War of 1467-1477 CE, which burned the eastern half of the grid and drove the court's craft population into the surrounding towns; Constantinople 90,000 -> 110,000 is a rise: Mehmed II's sürgün resettlements from Thrace, Anatolia, Morea and Caffa after 1453 CE are what refilled the city.
 - **Retroactive Re-estimates / Holds**: Beijing 120,000 -> 500,000 on the 1421 CE capital transfer, the largest single jump in the series and the only one explained by an administrative decree; Paris 125,000 -> 200,000 on the post-1450 recovery of the rolls (Cesaretti et al. 2016; Dupquier 1988); Hangzhou held near 400,000 as the Yangzi delta textile and canal market; Guangzhou and Venice held at their 1400 CE levels
-- **Displaced by Top-10 Cap**: Isfahan, Tabriz and Samarkand after the Timurid reorganisation; Delhi and Agra: the Lodi sultans held Delhi until Babur took it after Panipat in April 1526 CE and made Agra his base, so the surviving accounts list garrisons and households, not a town total; Florence, Seville, Milan and Lisbon below the cut-off; Potosi, whose silver was not found until 1545 CE; Suzhou and Jiaxing on Ming registers alone
+- **Outside the Ten-City Selection**: Isfahan, Tabriz and Samarkand after the Timurid reorganisation; Delhi and Agra: the Lodi sultans held Delhi until Babur took it after Panipat in April 1526 CE and made Agra his base, so the surviving accounts list garrisons and households, not a town total; Florence, Seville, Milan and Lisbon outside the ten-city selection; Potosi, whose silver was not found until 1545 CE; Suzhou and Jiaxing on Ming registers alone
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -73,8 +73,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Kaldellis in Bassett ed. 2022, A Cambridge Companion to Constantinople (CUP), ISBN 9781108498180
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

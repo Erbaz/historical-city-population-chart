@@ -1,13 +1,13 @@
 # Datapoint 14 — 300–201 BCE
 
 **Anchor Year:** 300 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Carthage, Rome and Alexandria are well cited, the Chinese entries use upper bounds
-**Rank 1:** Alexandria (Egypt) — 300,000 | **Area / Density:** 9.5 km² / 31,579 per km²
-**Headline:** Carthage's 500,000 as the leading figure is replaced by the 100,000-250,000 archaeological consensus (Lancel; Hoyos).
+**First-listed estimate:** Alexandria (Egypt) — 300,000 | **Area / Density:** 9.5 km² / 31,579 per km²
+**Headline:** Carthage's 500,000 is replaced by the 100,000-250,000 archaeological consensus (Lancel; Hoyos).
 **On-screen card:** The First Punic War opens the contest between Rome and Carthage for the western Mediterranean.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Alexandria | Egypt | 300,000 | ±100,000 | 200,000–400,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
 | 2 | Pataliputra (Patna) | India | 300,000 | ±100,000 | 200,000–400,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
@@ -20,7 +20,7 @@
 | 9 | Xiadu | China | 80,000 | ±10,000 | 50,000–100,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
 | 10 | Babylon | Iraq | 80,000 | ±40,000 | 50,000–120,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Alexandria (Egypt) — 300,000**: 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak Sources: https://doi.org/10.2307/284172 ; https://doi.org/10.1163/9789047406389_006 ; Haas 1997, Alexandria in Late Antiquity (Johns Hopkins UP), ISBN 9780801853777 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Pataliputra (Patna) (India) — 300,000**: ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins Sources: Erdosy 1985, 'The Origin of the Second Urbanisation in the Ganges valley', JESHO 28:1 (pennds PDF copy) ; Cambridge World History ch. 19, 'Regional study: Pataliputra' (CUP 2021) ; Singh 1975, 'The Decline of Pataliputra', Proceedings of the Indian History Congress 36 ; https://doi.org/10.1038/sdata.2016.34
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Antioch and Seleucia (Seleucid foundations, c. 300 BCE)
-- **Justified Declines / Exits**: Babylon 100,000 -> 80,000 as Seleucus I moved the court's population to Seleucia (c. 305 BCE); Xiadu 100,000 -> 80,000 as Warring States fortifications were redrafted; Kaushambi falls below the leading entry0 with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985).
-- **Retroactive Re-estimates / Holds**: Rhodes excluded from this point onward: its walls enclose ~440 ha but much is non-residential, and the 200,000 flat line was never supported (Fairbank; Gabrielsen); Taranto 60,000 -> displaced after Rome's submission of the city in 272 BCE
-- **Displaced by Top-10 Cap**: Rhodes 60,000 (displaced by the table's cut-off); Kaushambi 60,000; Qufu; Shangqiu; Taranto 55,000; Memphis recovers as a Ptolemaic nome capital under the early Ptolemies, but stays under the line until it re-enters the table at the 200 BCE anchor
+- **Justified Declines / Exits**: Babylon 100,000 -> 80,000 as Seleucus I moved the court's population to Seleucia (c. 305 BCE); Xiadu 100,000 -> 80,000 as Warring States fortifications were redrafted; Kaushambi falls outside the ten-city selection with no published figure at this anchor: the compilation's 180,000 is an aggressive upper bound the excavated mounds at Kosam do not support (Smith 2006; Erdosy 1985).
+- **Retroactive Re-estimates / Holds**: Rhodes excluded from this point onward: its walls enclose ~440 ha but much is non-residential, and the 200,000 flat line was never supported (Fairbank; Gabrielsen); Taranto 60,000 -> removed after Rome's submission of the city in 272 BCE
+- **Outside the Ten-City Selection**: Rhodes 60,000 (outside the ten-city selection); Kaushambi 60,000; Qufu; Shangqiu; Taranto 55,000; Memphis recovers as a Ptolemaic nome capital under the early Ptolemies, but stays under the line until it re-enters the ten-city selection at the 200 BCE anchor
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -74,8 +74,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

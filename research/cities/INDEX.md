@@ -2,7 +2,7 @@
 
 One file per city in `audit_values.py`: the arc, the anchor-by-anchor record, the columns without a figure and why, and the sources. Written by `build_city_notes.py`, so the figures and prose are the ones in the CSV, not a paraphrase of them.
 
-## Cities with an anchor figure
+## Cities with an anchor estimate
 
 | city | country | anchors | span | peak band |
 | :-- | :-- | --: | :-- | :-- |
@@ -94,25 +94,25 @@ One file per city in `audit_values.py`: the arc, the anchor-by-anchor record, th
 | [Dhaka](Dhaka.md) | Bangladesh | 2 | 2000 CE - 2025 CE | 36,000,000-37,500,000 at 2025 CE |
 | [São Paulo](S-o-Paulo.md) | Brazil | 1 | 2000 CE - 2000 CE | 16,300,000-17,200,000 at 2000 CE |
 
-## Surveyed without an anchor figure
+## Surveyed without an anchor estimate
 
-- [Athens](Athens.md) (Greece) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
+- [Athens](Athens.md) (Greece) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
 - [Cerveteri](Cerveteri.md) (Italy) - named in the anchor notes at 1 anchor; the dossier says what the sources do and do not establish
 - [Haojing](Haojing.md) (China) - named in the anchor notes at 1 anchor; the dossier says what the sources do and do not establish
-- [Isfahan](Isfahan.md) (Iran) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Karachi](Karachi.md) (Pakistan) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Kinshasa](Kinshasa.md) (DR Congo) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Lagos](Lagos.md) (Nigeria) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Lahore](Lahore.md) (Pakistan) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Los Angeles](Los-Angeles.md) (USA) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Mumbai](Mumbai.md) (India) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Philadelphia](Philadelphia.md) (USA) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Potosí](Potos.md) (Bolivia) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
+- [Isfahan](Isfahan.md) (Iran) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Karachi](Karachi.md) (Pakistan) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Kinshasa](Kinshasa.md) (DR Congo) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Lagos](Lagos.md) (Nigeria) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Lahore](Lahore.md) (Pakistan) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Los Angeles](Los-Angeles.md) (USA) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Mumbai](Mumbai.md) (India) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Philadelphia](Philadelphia.md) (USA) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Potosí](Potos.md) (Bolivia) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
 - [Qufu](Qufu.md) (China) - named in the anchor notes at 2 anchors; the dossier says what the sources do and do not establish
 - [Rhodes](Rhodes.md) (Greece) - named in the anchor notes at 1 anchor; the dossier says what the sources do and do not establish
 - [Shangqiu](Shangqiu.md) (China) - named in the anchor notes at 2 anchors; the dossier says what the sources do and do not establish
-- [Tianjin](Tianjin.md) (China) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
-- [Tiryns](Tiryns.md) (Greece) - kept in the reference material only, with no anchor figure to place; the dossier says what the sources do and do not establish
+- [Tianjin](Tianjin.md) (China) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
+- [Tiryns](Tiryns.md) (Greece) - kept in the reference material only, with no anchor estimate to place; the dossier says what the sources do and do not establish
 - [Xinzheng](Xinzheng.md) (China) - named in the anchor notes at 1 anchor; the dossier says what the sources do and do not establish
 
 Datapoint notes: `research/datapoint_XX.md`. Grids: the CSVs beside this folder. Reference library: `../specialist_population_sources.md` and `../research_shopping_list.md`.

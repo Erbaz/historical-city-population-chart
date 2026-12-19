@@ -1,13 +1,13 @@
 # Datapoint 27 — 1100–1199 CE
 
 **Anchor Year:** 1100 CE (Proxy: None) | **Confidence:** Low; the Khmer core is modelled and the Khurasan entries rest on geographers' descriptions
-**Rank 1:** Kaifeng (China) — 600,000 | **Area / Density:** 30.0 km² / 20,000 per km²
-**Headline:** Kaifeng leads on the Song registers, with Constantinople and Hangzhou tied behind it.
+**First-listed estimate:** Kaifeng (China) — 600,000 | **Area / Density:** 30.0 km² / 20,000 per km²
+**Headline:** Kaifeng carries the highest inferred estimate on the Song registers, with Constantinople and Hangzhou tied behind it.
 **On-screen card:** Emperor Huizong's Kaifeng, the Komnenian restoration at Constantinople and Seljuk Merv flourish.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Kaifeng | China | 600,000 | ±100,000 | 500,000–800,000 | Northern Song register city: the Kaifeng fu counts of 260,000-466,000 hu for 1078-79 turn on whether guard households are inside, and Song hu are fiscal registrations rather than resident families (Smith, CHC 5.1). Shiba counts the canal suburbs and the garrison wards and reads a million-class city; the figures here sit between the two readings |
 | 2 | Constantinople | Turkey | 300,000 | ±100,000 | 250,000–400,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
@@ -20,7 +20,7 @@
 | 9 | Guangzhou | China | 125,000 | ±60,000 | 60,000–200,000 | no census; 9th-century Arab merchant accounts only |
 | 10 | Angkor | Cambodia | 115,000 | ±60,000 | 80,000–150,000 | LiDAR mound model of the civic-ceremonial core: Klassen et al. 2021 estimate 89,137 for 770-888, 76,796 for 889-1001, 117,288 for 1002-1112, 122,534 for 1113-1180 and 159,852 for 1181-1300 at 14-38 persons/ha; the ~3,000 km2 region around it is agro-urban hinterland at ~1.7/ha and is not counted as the city |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Kaifeng (China) — 600,000**: the Song capital from 960 CE, fed by four canal grain routes and registered at 260,000-466,000 households in 1078-79 Sources: https://brill.com/view/journals/tpao/102/1-3/article-p74_4.xml  (DeBlasi 2016, 'Court and Region in Medieval China: The Case of Tang Bianzhou', T'oung Pao 102 - the post-An Lushan military commission at Bianzhou/Kaifeng, a canal transshipment hub governed through its military commissioners; the article gives no urban headcount) ; Jiu Tang Shu 38 (Zhonghua shuju 1975) - the Tianbao register for Chenliu commandery (Bianzhou): 109,876 households and 577,507 mouths spread across the commandery's counties ; Yuanhe Junxian Tuzhi (Li Jifu, 813-815) - Bianzhou's registered households fall from 82,190 at Kaiyuan to 8,218 at Yuanhe, a fiscal collapse under warlord rule rather than a city that emptied ; https://doi.org/10.3998/mpub.19178  (Shiba 1969, Commerce and Society in Sung China, Michigan - Kaifeng and Hangzhou as true 1-million-class cities once suburbs and garrison wards are counted) ; https://doi.org/10.1163/ej.9781905246526.i-676.11  (Hartwell, 'Demographic, Political, and Social Transformations of China, 750-1550', reprinted in Chinese Economic History up to 1949, Brill 2008 - the 1126-42 Jin displacement and why northern Jin registers overstate surviving urban population) ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1017/chol9780521812481.002  (P.J. Smith, 'Introduction: the Sung Dynasty and Its Precursors, 907-1279', Cambridge History of China 5.1, 2009 - Song hu are fiscal registrations, not households, so register totals cannot be multiplied blindly) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Constantinople (Turkey) — 300,000**: the Komnenian peak, with the Italian merchant quarters outside the walls along the Golden Horn Sources: Mango, 'The Development of Constantinople as an Urban Centre' (medievalists.net copy) ; Mango 1990, 'Constantinople: the New Rome', in The Byzantines (Thames & Hudson) ; https://www.raco.cat/index.php/MemoriasRABL/article/download/23762/23596 ; https://doi.org/10.1017/9781108632614 ; Kaldellis in Bassett ed. 2022, A Cambridge Companion to Constantinople (CUP), ISBN 9781108498180 ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Merv (the Seljuk capital of Khurasan, at the head of the oasis canal system)
 - **Justified Declines / Exits**: Cordoba gone: the fitna of 1009-1031 and the abolition of the caliphate in 1031 broke the city into taifa factions, and Alfonso VI took Toledo in 1085 with Cordoba next (Collins; the Brill companion); Kannauj 180,000 -> 140,000 as the Pratihara order dissolved into the Rajput kingdoms before Mahmud of Ghazni's sack of 1018 CE; Baghdad 200,000 -> 170,000 under Seljuk military government, the court at Isfahan rather than on the Tigris.
 - **Retroactive Re-estimates / Holds**: Constantinople 250,000 -> 300,000 across the Komnenian restoration (Mango 1990); Angkor 76,796 -> 117,288 as the 11th-century temple foundations expanded the civic core; Hangzhou 220,000 -> 300,000 as the Song southern prefecture grew toward its capital role; Cairo held near 190,000 after the famine years of al-Mustansir; Kaifeng at 600,000 with the Wang Anshi reforms' registers and the 1102 guard musters
-- **Displaced by Top-10 Cap**: Tula, the Toltec capital on the Mesquita plain, surveyed rather than counted; Damascus and Aleppo under the Burids and Zengids; Nishapur (Sanjar held Khurasan from Merv as its governor from c. 1105 CE, so the court, the mint and the caravan traffic stayed with the sultan's residence rather than with Nishapur); Rayy; Ghazni; Tiflis
+- **Outside the Ten-City Selection**: Tula, the Toltec capital on the Mesquita plain, surveyed rather than counted; Damascus and Aleppo under the Burids and Zengids; Nishapur (Sanjar held Khurasan from Merv as its governor from c. 1105 CE, so the court, the mint and the caravan traffic stayed with the sultan's residence rather than with Nishapur); Rayy; Ghazni; Tiflis
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -79,8 +79,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1073/pnas.1306539110  (Evans et al. 2013, 'Uncovering archaeological landscapes at Angkor using lidar', PNAS)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

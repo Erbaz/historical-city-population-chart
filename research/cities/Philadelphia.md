@@ -5,12 +5,12 @@
 
 ## The arc
 
-Philadelphia is surveyed in this series but never carried in it, and the reason is arithmetic rather than decline. William Penn's grid of 1682, the river port and the craft trades made it the largest city of British America and the capital of the states for a decade; Chandler's class-C figures carry the city and its contiguous districts to about 1,418,000 by 1900, which leaves it a whisker behind Manchester's cotton conurbation, below the cut-off. It stays in the reference material for the same reason it leaves the table in reality: the shipyards, steel and textile plants began the deindustrialisation of the 1950s-70s that moved work to the Sun Belt, the city's own count peaked in 1950 and fell for thirty years, and the UN's built-up footprint for the Delaware valley falls below the table's threshold throughout.
+Philadelphia is surveyed in this series but never carried in it, and the reason is arithmetic rather than decline. William Penn's grid of 1682, the river port and the craft trades made it the leading city of British America and the capital of the states for a decade; Chandler's class-C figures carry the city and its contiguous districts to about 1,418,000 by 1900, which leaves it a whisker behind Manchester's cotton conurbation, outside the ten-city selection. It stays in the reference material for the same reason it drops out of the ten-city selection in reality: the shipyards, steel and textile plants began the deindustrialisation of the 1950s-70s that moved work to the Sun Belt, the city's own count peaked in 1950 and fell for thirty years, and the UN's built-up footprint for the Delaware valley falls below the selection threshold throughout.
 
 ## Columns without a figure
 
-- **1900 CE** - Still no estimate at this anchor. Philadelphia about 1,418,000 in the same series, a whisker below the cut-off.
-- **1950 CE** - Still no estimate at this anchor. Philadelphia falls below the cut-off as its shipyards, steel and textile plants began the deindustrialisation of the 1950s-70s CE that moved the work to the Sun Belt.
+- **1900 CE** - Still no estimate at this anchor. Philadelphia about 1,418,000 in the same series, a whisker outside the ten-city selection.
+- **1950 CE** - Still no estimate at this anchor. Philadelphia falls outside the ten-city selection as its shipyards, steel and textile plants began the deindustrialisation of the 1950s-70s CE that moved the work to the Sun Belt.
 
 ## Sources
 

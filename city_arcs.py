@@ -24,7 +24,7 @@ def _add(pairs):
 _add([
     ("Rome", """
         Rome's arc in this series is the steepest: a city of 25,000-50,000 in 600 BCE and of
-        450,000-1,200,000 in the Principate, the largest city any premodern state had fed. Each step has
+        450,000-1,200,000 in the Principate, among the largest cities any premodern state had fed. Each step has
         a mechanism. Reconstruction behind the great circuit wall after the Gallic sack of c. 390 BCE; the
         Aqua Appius and Via Appia of 312 BCE and the Samnite victory that tied central and southern Italy
         to the city; Pyrrhus and Tarentum bringing indemnities, slaves and Mediterranean tribute; then
@@ -35,20 +35,20 @@ _add([
         Constantine took the court to Constantinople in 330, Alaric sacked the city in 410, the Vandal
         seizure of Africa in 439 and the sack of 455 ended the state dole, and the Gothic war's cutting of
         the aqueducts in 537 finished it. By 900 CE a papal-Lombard town of 20,000-40,000 held the seventh
-        hill while Baghdad and Chang'an filled the table.
+        hill while Baghdad and Chang'an stood at the head of the ten-city selection.
     """),
     ("Veii", """
         Veii was the rival: an Etruscan city of 20,000-30,000 controlling the Tiber's salt road only ten
         kilometres from Rome, and Rome's single most important early adversary. Rome took it in 396 BCE
         after a decade-long siege, divided its territory among Roman citizens, and the rival settlement
-        shrank to a small town; its one appearance in the table, at 600 BCE, is the last generation of its
+        shrank to a small town; its one appearance in the ten-city selection, at 600 BCE, is the last generation of its
         independence.
     """),
     ("Taranto", """
         Tarentum was the greatest of the Greek cities of southern Italy, a Spartan colony with a superb
         harbour, and its 40,000-80,000 at 400 BCE reflects the height of Magna Graecia's trade. Rome
         reduced it in 272 BCE at the end of the Pyrrhic War, garrisoned the citadel, and demoted it to an
-        allied city as shipping and traffic moved elsewhere; it never returned to the table.
+        allied city as shipping and traffic moved elsewhere; it never returned to the ten-city selection.
     """),
     ("Carthage", """
         Carthage appears twice in this series because it was destroyed and rebuilt. The Punic city,
@@ -72,8 +72,8 @@ _add([
         walls partly dismantled.
     """),
     ("Constantinople", """
-        Constantine refounded Byzantium as the New Rome in 330 CE and within a century it was the largest
-        city of the Christian world: about 350,000 by mid-5th century on the Notitia's accounting,
+        Constantine refounded Byzantium as the New Rome in 330 CE and within a century it was among the
+        largest cities of the Christian world: about 350,000 by mid-5th century on the Notitia's accounting,
         approaching 500,000 under Justinian before the plague of 541-543 CE - a densely packed capital fed
         by Egyptian and Syrian grain. Every element of that contraction is documented: plague returning
         through the 550s and again into the 740s, the loss of Egypt and Syria in 619-641 which ended the
@@ -82,10 +82,10 @@ _add([
         900 CE, still second only to Baghdad and Chang'an among the cities of the world.
     """),
     ("Athens", """
-        Athens is deliberately kept out of this table. Its Classical peak is well known and its
+        Athens is deliberately kept out of this series. Its Classical peak is well known and its
         Attic population is among the best-studied in the ancient world, but the city's own inhabited
-        area in the Hellenistic and Roman centuries produced figures consistently below the cut-off, and the series is built on urban population rather than on citizen bodies. It stays in the
-        reference material as the standard objection to using the table as a list of the most important
+        area in the Hellenistic and Roman centuries produced figures consistently outside the ten-city selection, and the series is built on urban population rather than on citizen bodies. It stays in the
+        reference material as the standard objection to treating the ten-city selection as a summary of the most important
         cities.
     """),
     ("Cerveteri", """
@@ -97,7 +97,7 @@ _add([
     ("Rhodes", """
         Rhodes was the Hellenistic navy-and-bank town, its free port and its school of rhetoric drawing
         Romans as well as traders, and its territory on the Carian coast carried the grain trade. In this
-        dataset it is a Roman-era town of 15,000-30,000 listed as staying outside the table at 200 BCE, when
+        dataset it is a Roman-era town of 15,000-30,000 listed as staying outside the ten-city selection at 200 BCE, when
         the series already carries several Mediterranean cities above that.
     """),
     ("Pataliputra (Patna)", """
@@ -123,7 +123,7 @@ _add([
         Kanyakubja, Kannauj, rises with Harsha, who made it one of his two capitals after acceding c. 606
         CE and ruled north India from it until 647; Xuanzang, his guest, describes a city of fine
         brickwork, gardens and monasteries. It returns at the end of the series as the prize of the
-        tripartite struggle between the Pratiharas, Palas and Rashtrakutas, among the largest in the table at 900 CE with
+        tripartite struggle between the Pratiharas, Palas and Rashtrakutas, among the largest in the ten-city selection at 900 CE with
         100,000-250,000 - a city whose importance is political geography, the crossing of the Ganges-Jumna
         doab trade, rather than any single building programme.
     """),
@@ -141,7 +141,7 @@ _add([
         from 796, and the families and craftsmen resettled from the east. The moderate urban historians
         place the 9th-century city at 50,000-100,000, reserving the 100,000-250,000 figure for the
         10th-century caliphate and rejecting Chandler's 450,000 as unsupported by the excavated
-        settlement area. Its figure is the smallest in the table at 900 CE, and the city is about to become Europe's largest.
+        settlement area. Its figure is the smallest in the ten-city selection at 900 CE, and the city is about to become Europe's largest.
     """),
     ("San Lorenzo", """
         San Lorenzo is the first major centre in Mesoamerica and the oldest in this series: an Olmec
@@ -161,12 +161,12 @@ _add([
         of magnitude - the earliest of Mesoamerica's collapses, and one Maya texts still remembered.
     """),
     ("Teotihuacan", """
-        Teotihuacan is the city the table keeps losing for the wrong reason. The Teotihuacan Mapping
+        Teotihuacan is the city this selection keeps losing for the wrong reason. The Teotihuacan Mapping
         Project's ~20 square kilometres of apartments, workshops and temples, and Cowgill's and Smith et
         al.'s compound-by-compound household arithmetic, give 60,000-140,000 across the Xolalpan-Metepec
         phase of 350-550 CE - a planned grid of apartment compounds, an industrial quarter, and a
         multiethnic population drawing obsidian and cacao trade from the whole basin. Its blank column at
-        300 CE is not an exit: the city was near 95,000 and growing, and the table simply could not hold it
+        300 CE is not an exit: the city was near 95,000 and growing, and the ten-city selection simply could not hold it
         at that anchor. The real break came c. 550 CE, when the elite compounds along the Avenue of the
         Dead were set on fire and razed in an internal uprising; nobody re-founded it, and Millon's survey
         found only squatting households among the ruins.
@@ -247,7 +247,7 @@ _add([
         then went through a thousand years of violent cycling: the Chimei armies took and burned it in 25
         CE, Li Jue and Guo Si fought through it in 195, Sui Wendi founded Daxing Cheng beside the old city
         from 582 CE with a canal to the Yangtze, and High-Tang Chang'an - 84 square kilometres, the imperial
-        city, the East and West Markets, Sogdian, Turk and Persian quarters - was the largest city in the
+        city, the East and West Markets, Sogdian, Turk and Persian quarters - was among the largest cities in the
         world at 800,000-1,000,000 on the 742 census. Huang Chao held it in 881-883 and the retreating
         armies burned it; in 904 Zhu Wen had the walls and palaces taken apart and the population
         relocated, which is why the 900 CE figure is the last gasp of a city about to be erased.
@@ -277,21 +277,20 @@ _add([
         because a defensible population estimate for the western capital has never been published.
     """),
     ("Qufu", """
-        Qufu, capital of Lu, is listed as a continuing Warring States town that the table cannot hold: its
-        estimates stay below the cut-off at the 300 and 200 BCE anchors. It matters to this
+        Qufu, capital of Lu, is listed as a continuing Warring States town that the ten-city selection cannot hold: its
+        estimates stay below the selection threshold at the 300 and 200 BCE anchors. It matters to this
         dataset for a different reason - the surviving records of the state whose court it was give the
         household figures later historians use to scale the smaller cities of the plain.
     """),
     ("Shangqiu", """
         Shangqiu, capital of Song, sits in the notes beside the figures at 400 and 300 BCE. Song was the Shang
         remnant state, rich on the east-west caravans and famous for its merchants, but its walled area
-        has not been published at a resolution that supports a city-wide headcount, so it informs the
-        table without entering it.
+        has not been published at a resolution that supports a city-wide headcount, so it informs the record without entering the ten-city selection.
     """),
     ("Xinzheng", """
         Xinzheng, the capital of Zheng and later of Han, appears as a neighbouring town in the notes at 400 BCE: a
         ~900-1,500 hectare enclosure including foundries and open zones, scaled by excavators to
-        100,000-200,000, which sits under the cut-off place at the anchors where the series already carries
+        100,000-200,000, which sits outside the ten-city selection at the anchors where the series already carries
         several Chinese cities of that size.
     """),
 ])
@@ -308,17 +307,17 @@ _add([
         life: the collapse c. 2160 BCE and Amenemhat I's foundation of Itj-tawy c. 1985 BCE moved the
         court, the 18th Dynasty brought it back as the northern capital and arsenal, and under the
         Ptolemies and Romans Alexandria took the court and the customs. At 100 CE it still held perhaps
-        60,000 people; the table simply has no room for it below the cut-off.
+        60,000 people; the ten-city selection simply has no room for it.
     """),
     ("Thebes", """
         Thebes, Waset, grew up around two things: the temple of Amun at Karnak and the necropolis of the
         kings on the west bank. Theban princes drove the Hyksos out c. 1550 BCE and the 18th Dynasty
         ruled from there, rebuilding Karnak in stone, raising Amenhotep III's palaces at Malkata and
-        employing thousands in the royal tombs, which is why it is leading at the 1400 and 1200 BCE
+        employing thousands in the royal tombs, which is why it carries the highest inferred estimate at the 1400 and 1200 BCE
         anchors with 50,000-80,000. Its decline has documentary support: the tomb-robbery papyri of
         c. 1110 BCE expose the collapse of the workmen's villages and the administration that fed them,
         Ashurbanipal's armies sacked the city in 663 BCE, and with the Saite court at Sais and later the
-        Ptolemaic one at Alexandria, no published estimate keeps it in the table.
+        Ptolemaic one at Alexandria, no published estimate keeps it in the ten-city selection.
     """),
     ("Avaris", """
         Tell el-Dab'a is the Hyksos capital, and one of the few ancient cities whose population can be
@@ -341,7 +340,7 @@ _add([
         Alexander founded the city in 331 BCE on a strip between the sea and Lake Mareotis and Ptolemy I
         made it a capital from 305/304 BCE; the royal quarters, the Mouseion and Library, the Pharos and
         the twin harbours drew Greeks, Egyptians, Jews and Persians into a grid city of some 920-1,000
-        hectares. It is second at nearly every anchor from 300 BCE to 200 CE because it was the grain
+        hectares. It is listed second at nearly every anchor from 300 BCE to 200 CE because it was the grain
         port of the eastern Mediterranean - 300,000-500,000 people, with Scheidel's caution that Egyptian
         agricultural surplus set the ceiling. Its fall is a sequence of transfers rather than one
         catastrophe: Diocletian's siege of 297-298 CE after Zenobia's takeover razed quarters, Constantine
@@ -387,7 +386,7 @@ _add([
         Tiryns is kept in the reference material as the check on Mycenae: the same period, the same
         cyclopean walls with a gallery entrance and a megaron palace, and an excavation history that
         produced only rough settlement-area figures rather than a defensible headcount. It never reaches
-        the table in this series, and no specialist estimate of its population is used here, because the
+        the ten-city selection in this series, and no specialist estimate of its population is used here, because the
         surviving arguments are about the citadel rather than about the town beneath it.
     """),
 ])
@@ -402,7 +401,7 @@ _add([
         earth at the 3000 and 2800 BCE anchors. It never recovered its primacy. The Elamite sack that
         ended the Ur III dynasty c. 2004 BCE cost it capital status, the Isin-Larsa and Sealand canal
         fighting left its irrigation uncared for, and by the Kassite and post-Kassite centuries it was
-        a great temple town surrounded by emptied lower town quarters. The record keeps it in the table
+        a great temple town surrounded by emptied lower town quarters. The record keeps it in the ten-city selection
         to 1200 BCE at a tenth of its Early Dynastic high, still famous, no longer the largest.
     """),
     ("Kish", """
@@ -420,13 +419,13 @@ _add([
         never systematically excavated, has preserved for us. Its century of border war over the Guedena
         plain, memorialised on Eannatum's Stele of the Vultures c. 2450 BCE, is why its numbers move
         against Lagash-Girsu's in this series. It ends at 2300 BCE not with a sack but with silence:
-        no published estimate carries it into the table after the Ur III period.
+        no published estimate carries it into the ten-city selection after the Ur III period.
     """),
     ("Tell Brak", """
         On the Khabur plain in modern Syria, Brak, ancient Nagar, was urbanised as early as the Halaf and
         Uruk periods and reached its own Khabur peak between 2600 and 2200 BCE as a Hurrian-controlled
         trade city. Its two appearances at 3000 and 2800 BCE keep it modest because its excavators
-        published area figures rather than a confident headcount, and its absence from the table after
+        published area figures rather than a confident headcount, and its absence from the ten-city selection after
         2800 BCE is a dating problem in the sources, not evidence that the city was failing.
     """),
     ("Lagash-Girsu", """
@@ -436,20 +435,19 @@ _add([
         canals, estates and dedicated labour, and its third-millennium high of 30,000 to 60,000 rests
         on that economy rather than on a census. Lugalzagesi's conquest, Akkad's arrival, and finally
         the Elamite sack of c. 2004 BCE removed one royal patron after another; the temple estates
-        contracted during the Isin-Larsa canal wars and the double city left the table behind.
+        contracted during the Isin-Larsa canal wars and the double city dropped out of the ten-city selection.
     """),
     ("Shuruppak", """
         Shuruppak, modern Fara, is one of the best-documented Early Dynastic towns in Iraq: the German
         excavation of 1902-03 opened quarter after quarter of large brick houses and the tablet
         archives that make its administration legible. Its rise to 20,000-35,000 at 2500 BCE reflects
         that grain-and-textile economy at its height, and its disappearance reflects the mid-third-
-        millennium warfare that ended the archive houses; the mound continued, but no city of table
-        size.
+        millennium warfare that ended the archive houses; the mound continued, but no city of comparable scale.
     """),
     ("Nippur", """
         Nippur was never a dynastic capital and it is the more important for that. Its temple of Enlil,
         the Ekur, was the charter of Mesopotamian kingship: rulers from Kish to Lagash to Ur-Namma
-        rebuilt it to be legitimate, and that endowment is what keeps a city of 15,000-25,000 in the table for a millennium after its political rivals rose and fell. When Kassite Babylonia collapsed
+        rebuilt it to be legitimate, and that endowment is what keeps a city of 15,000-25,000 in the ten-city selection for a millennium after its political rivals rose and fell. When Kassite Babylonia collapsed
         c. 1155 BCE, Aramaean and Sutaean settlement and the decay of the central canals emptied the
         Ekur's supporting countryside, and the religious capital of Sumer became a village.
     """),
@@ -505,12 +503,12 @@ _add([
     ("Isin", """
         Isin inherited the Ur III ideology and its two great shrines, and for a century its kings dated
         their years to law codes and to the rebuilding of the walls. A ruin field of about 150 hectares
-        supports 20,000-30,000 at the 2000 BCE anchor. Then it lost the prize: Ur c. 1923 BCE, then the
+        supports 20,000-30,000 at the 2000 BCE anchor. Then it lost its primacy: Ur c. 1923 BCE, then the
         canals that fed it, cut by Larsa c. 1900-1800, and finally the town itself to Rim-Sin I c. 1793
         BCE. Isin is a case of a city being strangled by water politics rather than conquered into ruin.
     """),
     ("Babylon", """
-        Babylon is the only city in this series to be the world's largest twice for completely different
+        Babylon is the only city in this series to have been among the world's largest cities twice for completely different
         reasons. Under Hammurabi, at the 1800 BCE anchor, it was a royal city of the Old Babylonian
         kingdom; the far better figure of 150,000-200,000 belongs to Nebuchadnezzar II, who between 605
         and 562 BCE walled 850 to 900 hectares across both banks of the Euphrates, built the Processional
@@ -524,7 +522,7 @@ _add([
         was the northern temple city of Ishtar, briefly overshadowed when Tukulti-Ninurta I built
         Kar-Tukulti-Ninurta upstream in the 13th century BCE. Sennacherib made it the Assyrian capital
         from 705 BCE, enclosing about 750 hectares behind a twelve-kilometre circuit with aqueducts and
-        the garden at Khorsabad, and it became the largest city of its age. That is also why it ends
+        the garden at Khorsabad, and it became one of the largest cities of its age. That is also why it ends
         abruptly: in 612 BCE a Median-Babylonian army took and burned it, and the Assyrian state
         stopped existing.
     """),
@@ -532,7 +530,7 @@ _add([
         Kalhu, modern Nimrud, was the purpose-built capital of the new Assyrian army. Ashurnasirpal II
         reopened the canals of Shalmaneser I, held a ten-day inauguration feast in 879 BCE whose
         guest list is inscribed in the building record, and moved the government there from Ashur,
-        producing the largest city in the world at the 800 BCE anchor with a population near 50,000-80,000.
+        producing one of the largest cities in the world at the 800 BCE anchor with a population near 50,000-80,000.
         The city was sacked in the general destruction of Assyria, falling in 614 BCE and burning again
         in 612 with the last resistance at Kar-Tukulti-Ninurta; the excavation layers record the fire.
     """),
@@ -556,7 +554,7 @@ _add([
     ("Baghdad", """
         The Abbasid caliph al-Mansur laid out a circular city of 453 hectares on the Tigris in 762 CE,
         joined the head of the Nahrawan canal to the Euphrates to feed it, and within a generation it was
-        the largest city in the Islamic world and the pivot of a trade reaching China. The wide 280,000-
+        one of the largest cities in the Islamic world and the pivot of a trade reaching China. The wide 280,000-
         900,000 band at 800 CE is the "Baghdad problem" of the source literature: Chandler's 700,000-
         900,000, Modelski's 175,000 and Lassner's bath-count estimate of 560,000 all rest on different
         readings of the same geographies and anecdotes. Its contraction before 900 CE is institutional:
@@ -566,18 +564,18 @@ _add([
 ])
 
 # ---------------------------------------------------------------- the counted centuries, 1000 CE to 2025
-# The arc of every city that reaches the table at or after the 1000 CE anchors. As with the older
+# The arc of every city that reaches the ten-city selection at or after the 1000 CE anchors. As with the older
 # entries, nothing here is new evidence: each claim is one the same dossier already carries in its
 # cell notes, its causes or its basis, put in the order a reader needs to follow the bar.
 _add([
     ("Kaifeng", """
-        Kaifeng enters this series as Bianzhou, the Tang provincial seat on the Bianhe, below the cut-off and
+        Kaifeng enters this series as Bianzhou, the Tang provincial seat on the Bianhe, outside the ten-city selection and
         never counted. After the An Lushan rebellion the Xuanwu military commission held the city, and Li
         Mian's wall of 781 enclosed roughly 8.34 square kilometres - a tenth of Chang'an's - around a
         garrison town and the transshipment wharves. The 742 register's 577,507 mouths cover all of
         Chenliu commandery, not the city, and the Yuanhe gazetteer's fall from 82,190 households to 8,218
         records a tax base dissolving under warlord rule rather than an emptying town; Bianzhou is carried
-        here at 55,000 for 800 CE and 70,000 for 900 CE. What the table sees is the Song capital, and its
+        here at 55,000 for 800 CE and 70,000 for 900 CE. What the ten-city selection records is the Song capital, and its
         numbers are a debate about a register rather than about a city. The Kaifeng fu counts of
         260,000-466,000 households for
         1078-79 have been read as anything from one to two million people, because the household unit
@@ -590,38 +588,38 @@ _add([
         steps. The Jin took the city in 1126-27, carried the emperor, the court, the libraries and the
         artisan wards north, and the Song court re-founded itself at Hangzhou; the Yuan then routed the
         Grand Canal past Kaifeng, the Yellow River breached repeatedly in 1344-60, and the Ming transfer
-        of the capital to Nanjing in 1368 left a regional market town that never re-entered the table.
+        of the capital to Nanjing in 1368 left a regional market town that never re-entered the ten-city selection.
     """),
     ("Hangzhou", """
         Hangzhou enters the series as Lin'an, the Southern Song capital after 1138, and leaves it as the
         Qing delta's textile and canal market. Gernet's study of the household registers is the reason
         the city is placed at all: Lin'an's counted households, multiplied by a plausible family size and
         corrected for the soldiers and the imperial clan, give something near a million inside the wall
-        and the suburban belt, which made it the largest city in the world at the anchor 1200. The
+        and the suburban belt, which made it one of the largest cities in the world at the 1200 anchor. The
         Mongol takeover in 1276 did not destroy it - Marco Polo's extravagant count belongs to that
         decade - but Hangzhou lost the court, and with it the fiscal and grain apparatus that had fed
         the city. Under the Ming and Qing it recovers as the delta's silk-finishing and canal entrepot,
         which is why the series holds it in the 300,000-550,000 range from 1400 to 1850 rather than
         following the older million claims. The real break is the Taiping occupation of 1860-64: the
         Qing reconquest found the ward registers empty, and the steamship round the delta took the canal
-        trade to Shanghai, so the city is still below the cut-off in 1900 and never returns.
+        trade to Shanghai, so the city is still outside the ten-city selection in 1900 and never returns.
     """),
     ("Beijing", """
-        Beijing is in the table twice for opposite reasons. The first time is the Yuan and Ming reconstruction:
+        Beijing is in the ten-city selection twice for opposite reasons. The first time is the Yuan and Ming reconstruction:
         the Jin and Mongol Dadu, the Yongle transfer of 1421, the forced resettlement of officials and
         artisans, and the rebuilt Grand Canal of 1411-15 refilled a city the Ming capture of 1368 had
         emptied; the 1553 outer wall then enclosed the southern artisan wards, and the salt, tribute-grain
-        and court trades made it again the largest city in East Asia, near a million by the 1630s on the
+        and court trades made it again one of the largest cities in East Asia, near a million by the 1630s on the
         grain-consumption reconstruction. The second is the Qing boom: the banner garrison, the temples and
         the outer-city markets ride the eighteenth-century doubling of China's population to Chandler's
         1,648,000 for 1850, the peak in this series. Its fall is not a catastrophe but a transfer - the
         treaty ports took the trade after 1842, the Taiping and Nian wars drained the canal cities, the
         banner economy ended with the dynasty in 1912, and the republican capital moved to Nanjing in 1928.
-        Beijing therefore leaves the table at 1900 and does not re-enter here, because the city's later growth
+        Beijing therefore leaves the ten-city selection at 1900 and does not re-enter here, because the city's later growth
         is counted inside a municipal boundary of province size that the modern series counts elsewhere.
     """),
     ("Nanjing", """
-        Nanjing's one appearance at the head of the series is political. The Hongwu emperor made it capital in
+        Nanjing's single appearance, with the highest inferred estimate in the series, is political. The Hongwu emperor made it capital in
         1368, and the wall he built - the longest continuous city wall in the world, enclosing about
         thirty-five square kilometres including hills, lakes and empty ground - is the only part of the
         claim that can be measured. The registers of the 1390s are the reason the city is placed near
@@ -629,10 +627,10 @@ _add([
         counts cover the registered population of a forced resettlement, with the guard colonies and the
         artisan wards added by inference. The Yongle transfer of 1421 takes the court, the bureaucracy and
         the palace economy to Beijing at a stroke; Nanjing keeps a secondary capital, the exam compound and
-        the textile workshops, and its population falls back below the cut-off for the rest of this series.
+        the textile workshops, and its population falls back outside the ten-city selection for the rest of this series.
         What the later columns record of it is the Taiping capital of 1853-64, whose recapture by Zeng
         Guofan's Xiang army left the city half empty, and the republican capital of 1928-37 that the
-        modern agglomeration series counts outside this table.
+        modern agglomeration series counts outside this ten-city selection.
     """),
     ("Suzhou", """
         Suzhou is the clearest case in the series of a city whose size depends on what line you draw. Chandler's
@@ -641,7 +639,7 @@ _add([
         a million or more across the eight counties whose cloth, dyeing and grain traffic the city
         organised. The band carried here holds both and the point value sits between them, because the
         looms that supplied the tribute cloth trade and the boat traffic of the lake district genuinely
-        made one economy of that ground. Suzhou reaches the table at 1600, holds through the Kangxi and
+        made one economy of that ground. Suzhou reaches the ten-city selection at 1600, holds through the Kangxi and
         Qianlong decades, and disappears with the same two events: the sea route took the canal grain to
         Shanghai from the 1840s, and the Taiping armies took the city in 1860, after which the Qing
         reconquest of 1863-64 found the loom districts broken. It never re-enters.
@@ -653,17 +651,17 @@ _add([
         By the Genroku decade the commoner surveys of the town magistrates and the ward lists put the
         merchant ground near a million, and Saito and Takashima's reconstruction of the samurai wards that
         no survey counted gives 1,138,500 for 1721 - the reason this series places Edo above Chandler's
-        688,000 figure, which measured only the merchant city. Edo is the largest city in the world at
+        688,000 figure, which measured only the merchant city. Edo is one of the largest cities in the world at
         1700 and 1800 and the only one of them with no king or emperor in it. Then it falls twice for
         documented reasons: the abolition of the domain-residence duty in 1862 and of the samurai stipends
         after 1871 emptied the great households, and the city's own record of the 1923 earthquake and the
         1945 firebombing records the second. The Meiji railways, the 1943 merger of city and prefecture and
-        the post-1945 reconstruction put it back at the head of Asia, and the UN's built-up footprint makes
-        it the world's third city in 2025 - now shrinking, because Japan's national population has fallen
+        the post-1945 reconstruction put it back among Asia's largest cities, and the UN's built-up footprint makes
+        it third-listed in the 2025 UN series - now shrinking, because Japan's national population has fallen
         every year since 2008 and Tokyo grows only by taking the country's young people.
     """),
     ("Osaka", """
-        Osaka is the table's merchant city, and its history in this series is a sequence of boundary changes.
+        Osaka is the merchant city of this series, and its history in this series is a sequence of boundary changes.
         It begins as the castle town Toyotomi Hideyoshi built and Tokugawa Ieyasu took in 1615: the tenka no
         daidokoro, the repository where a fifth of the shogunate's rice was graded, stored and sold, with
         the kabuki and publishing trades of the merchant quarters. The commoner surveys of the town
@@ -671,9 +669,9 @@ _add([
         reading agrees, which is why the city is carried at 1600 and peaks at 1700; the Kyoho reforms of
         1716 checked it. The treaty ports of 1858-59 and the Meiji mills returned it as the Manchester of
         Japan - Dotonbori spinning, the Dojima rice exchange's futures market, the zaibatsu shipping lines -
-        and Chandler's class-C figures put it back in the table at 1900. From 1950 the table counts the UN's
+        and Chandler's class-C figures put it back in the ten-city selection at 1900. From 1950 the series counts the UN's
         Kinki major metropolitan area, which contains Kobe, Kyoto and Nara as well as Osaka; the 2000 and
-        2025 columns go back to a single built-up footprint, so the same city leaves the table twice for a
+        2025 columns go back to a single built-up footprint, so the same city leaves the ten-city selection twice for a
         reason that is cartographic and not economic, and Kyoto's later history is inside Osaka's bar.
     """),
     ("Angkor", """
@@ -693,7 +691,7 @@ _add([
         The end is a drift rather than a sack: Carter's and Klassen's radiocarbon dates put the abandonment of
         the civic-ceremonial centre from about 1350, as its hydraulic system was reorganised and the Khmer court
         moved south to the Bassac and then to Longvek, so the mounds were largely empty by the fifteenth century
-        and the table loses the largest city it had.
+        and the series loses its largest city.
     """),
     ("Guangzhou", """
         The city's whole pattern is a port that the state confines rather than a capital it hosts. After the An
@@ -703,36 +701,36 @@ _add([
         office of 971 CE kept the southern port inside the Chinese system. Arab merchants were there from the
         ninth century, and the Cohong monopoly of 1757 routed every European charter through one
         street of foreign factories, which is what carried Chandler's 500,000-800,000 reading of 1800 into
-        the table for the first time since the Southern Song. The boat-shops, the guild halls and the Pearl
+        the ten-city selection for the first time since the Southern Song. The boat-shops, the guild halls and the Pearl
         delta hinterland kept growing after the 1842-44 treaties moved the foreign trade to Shanghai, and
-        the city is among the largest in the table in 1850 on the strength of them. Then the sequence is brutal: the Second
+        the city is among the most populous entries in the ten-city selection in 1850 on the strength of them. Then the sequence is brutal: the Second
         Opium War's bombardment of 1856-57, the collapse of the river traffic, the 1911 revolution, the
         Japanese occupation of 1938-43, and the 1949-79 system which sent national industry and the
-        entrepot trade to Shanghai and Tianjin. The city returns to the table in 2000 as the delta
+        entrepot trade to Shanghai and Tianjin. The city returns to the ten-city selection in 2000 as the delta
         conurbation the UN's built-up grid measures, 18,970 thousand of it, because the Special Economic
         Zones of 1979-84 and the migrant factories of Shenzhen, Foshan and Dongguan grew up around it.
     """),
     ("Shanghai", """
-        Shanghai is a river-mouth county town that the treaties made a world city, and it appears in the table
+        Shanghai is a river-mouth county town that the treaties made a world city, and it appears in the ten-city selection
         only twice because the boundaries used to measure it keep moving. The 1842-43 opening of the port, the
         steamship line that took the delta's canal trade off the Grand Canal, and the flood of refugees
         from the Taiping war of 1853-64 built the Chinese city and the concessions side by side; Chandler
-        has it past a million by the 1900s and it passes the table's threshold only in the UN's 1950 series.
-        That appearance and the 1950-79 period's state industry are what put it fifth in 2025: the Pudong
+        has it past a million by the 1900s and it passes the selection threshold only in the UN's 1950 series.
+        That appearance and the 1950-79 period's state industry are why it carries the fifth-highest inferred estimate in 2025: the Pudong
         New Area of 1990, the Yangshan deep-water port and the 2013 free-trade zone filled a built-up
         footprint of 803 square kilometres, yet File 19's 2000 row - drawn on the same grid before the
-        Pudong build-out counted - leaves the city outside the table for one column. Its arc is therefore the
-        clearest example in this table of a bar moving because the measuring line did.
+        Pudong build-out counted - leaves the city outside the ten-city selection for one column. Its arc is therefore the
+        clearest example in this selection of a bar moving because the measuring line did.
     """),
     ("Tianjin", """
         Tianjin's career is that of a canal and sea junction that states used instead of building. The Ming
         garrison town at the Haihekou guarded the approach to Beijing, the 1860 treaties gave it the nine
         concessions whose docks, railways and customs ran northern China's trade, and the Qing
         modernisation works - the arsenal, the telegraph, the tramway - made it the north's manufacturing
-        city. Chandler's class-C series carries it through the table's threshold in the twentieth century,
-        and the UN agglomeration puts it among the world's largest, but in this table its own municipal
+        city. Chandler's class-C series carries it through the selection threshold in the twentieth century,
+        and the UN agglomeration puts it among the world's largest agglomerations, but in this selection its own municipal
         boundary is where the household-registration system held people while Beijing and Shanghai filled;
-        it therefore stays a city surveyed in the notes rather than carried in the table.
+        it therefore stays a city surveyed in the notes rather than carried in the ten-city selection.
     """),
     ("Jakarta", """
         Jakarta begins as Sunda Kelapa, the pepper port of the Hindu kingdom of Sunda, and becomes Batavia:
@@ -740,18 +738,18 @@ _add([
         capital in a malarial delta whose population the company's Chinese, Malay and slave quarters kept
         below 100,000 for two centuries. The city is carried here only on the modern agglomeration series -
         the UN's 2025 table puts Jabodetabek at 25,592 thousand in 2000 and 41,914 thousand in 2025, the
-        largest single growth anywhere in this dataset. Its mechanism is the ring road and the commuter
+        greatest numeric increase anywhere in this dataset. Its mechanism is the ring road and the commuter
         rail: the 1966 master plan, the vehicle-ownership boom after 1981 and the conversion of Bekasi,
         Tangerang, Depok and Bogor's rice fields made one contiguous grid of what were separate towns, and
-        factory employment from Central Java keeps filling it faster than any city on earth.
+        factory employment from Central Java keeps filling it at one of the fastest rates on earth.
     """),
     ("Manila", """
         Manila is the Pacific entrepot that the Acapulco galleons made. Miguel Lopez de Legazpi's settlement
         of 1571, the walled Intramuros of 1590 and the Parian where the Chinese silk merchants were
         confined turned a river-mouth barangay into the hinge between Chinese silk and American silver;
         the 1603 and 1609 massacres of the Chinese population, the Dutch blockade, and the galleon trade's
-        end in 1815 all show in the city's narrow band, which never reaches the table before the modern
-        series. The table comes from File 19's 2000 and 2025 built-up footprints - 17,799 and 24,735
+        end in 1815 all show in the city's narrow band, which never reaches the ten-city selection before the modern
+        series. The modern entry comes from File 19's 2000 and 2025 built-up footprints - 17,799 and 24,735
         thousand - which count Metro Manila plus the Rizal, Cavite and Laguna towns that the expressway and
         the railway belt drew in after the 1975 authority was created, with outsourcing employment in
         Bonifacio Global City and flood-plain resettlement on the Pasig doing the growing.
@@ -760,11 +758,11 @@ _add([
         Seoul's earlier name is the reason it is not carried earlier. Hanyang, founded as the Joseon capital in
         1394 inside a wall circuit of about eight kilometres, held the court, the bureaucracy and the
         tributary missions, but the dynasty's own counts and the modern scholarship keep it under 200,000
-        until the nineteenth century, below this table's cut-off at every pre-modern anchor. What changes
+        until the nineteenth century, outside the ten-city selection at every pre-modern anchor. What changes
         everything is the twentieth: the Japanese colonial industrialisation of the 1930s, the war of 1950-53
         which emptied and then refilled the city, and the export factories and Gangnam apartment townships
-        of 1968-87, which doubled it in twenty years. Seoul enters the table in the UN's 2000 built-up column
-        at 18,963 thousand and remains in the table in 2025 at 22,490 thousand, the last generation of its growth:
+        of 1968-87, which doubled it in twenty years. Seoul enters the ten-city selection in the UN's 2000 built-up column
+        at 18,963 thousand and remains in the ten-city selection in 2025 at 22,490 thousand, the last generation of its growth:
         the semiconductor complexes at Hwaseong and Pyeongtaek still pull people in, but South Korea's
         fertility rate has been below one child since 2023.
     """),
@@ -784,20 +782,20 @@ _add([
         the first city here whose figure rests on an administrative enumeration. Haussmann is what makes
         the modern figure: the Second Empire's boulevards drove the old quarters out, the 1860 annexation
         moved the boundary over the communes, and the class-C reading of 3,330,000 for 1900 is that
-        suburban city, not the commune. Paris stays in the table through 1950 on the UN's departmental
+        suburban city, not the commune. Paris stays in the ten-city selection through 1950 on the UN's departmental
         agglomeration and leaves at 2000 when the built-up grid measures less sprawl than the older series
         did; the communes' own population fell from 1954 while the region grew.
     """),
     ("Venice", """
         Venice is carried late and leaves early, and both halves are economic. The city's size before 1400 is
         unrecorded, because the lagoon settlements' growth is invisible to the fiscal series that date the
-        rest of medieval Europe; what carries it into the table at 1400 is the hearth and church enumerations
+        rest of medieval Europe; what carries it into the ten-city selection at 1400 is the hearth and church enumerations
         read through Russell's study and digitised by Cesaretti and his colleagues, with the quarantine
         stations, the state galley fleet and the terraferma conquests after 1339 pulling people into the
         lagoons. The 1500 peak of about 110,000-165,000 is the height of the German-trade and Arsenal
         economy. Its decline is not a sack: the Atlantic trades moved finance and cloth to Lisbon, Seville,
         Amsterdam and London, the 1629-31 plague took perhaps a quarter of the city, and the mainland
-        wool towns took what remained; Venice falls below the cut-off by 1600 in this series and is still
+        wool towns took what remained; Venice falls outside the ten-city selection by 1600 in this series and is still
         141,000 under Austrian administration in 1850.
     """),
     ("London", """
@@ -810,7 +808,7 @@ _add([
         docks begun in 1800 made it the first European doubling in this series. From here the counts are
         government prints rather than reconstructions: Farr's Metropolitan Commission of Sewers district
         gives 2,362,236 for 1851, the 1901 census gives 4,536,541 for the Administrative County, and the
-        term conurbation was coined for the ground neither boundary covered. London is the largest city in the table at 1850
+        term conurbation was coined for the ground neither boundary covered. London carries the highest inferred estimate in the ten-city selection at 1850
         and 1900, still among the largest in 1950 on the UN's agglomeration, and gone by 2000 - the 1965 Greater London
         boundary, the new towns and the built-up grid all measuring something smaller than the metropolis
         the older series counted.
@@ -823,45 +821,45 @@ _add([
         monopoly through the Bay, the Piazza del Mercato quarter, the banking and silk trades that drew the
         Apulian and Calabrian towns into the capital, and the 1647 revolt against the new fruit taxes that
         the series shows as a check rather than a collapse. Under Murat and then the Bourbon restoration the
-        city reaches Chandler's 430,000 for 1800, its peak here and the largest city in Italy; the 1861
+        city reaches Chandler's 430,000 for 1800, its peak here and pre-eminent among Italian cities; the 1861
         unification and the brigandage war of 1861-65 turn it into the country that emigrates, and the
-        emigration of the 1880s-1910s to the Americas is why Naples is below the cut-off by 1850 and never
+        emigration of the 1880s-1910s to the Americas is why Naples is outside the ten-city selection by 1850 and never
         returns, while Milan and Turin industrialise.
     """),
     ("Moscow", """
         Moscow enters this series late and only once, because the thing that made it big is twentieth-century
         and administrative. The medieval city behind the Kremlin walls and the Kitay-gorod, the customs line
-        of 1592 and the White City wall of 1593, kept the residence of the grand princes well below the cut-off
+        of 1592 and the White City wall of 1593, kept the residence of the grand princes well outside the ten-city selection
         while Novgorod, Pskov and the Volga towns traded; Chandler's 1,120,000 for 1900 is the last
         imperial figure. Then the state moved the capital back from Petrograd in March 1918, the First Five
         Year Plan put factories outside the old walls, the metro opened in 1935, and the passport and
         collective-farm system locked the commuter villages just outside while directing growth into the
         city. Moscow is carried at 1950 with the UN's 5,356,000 agglomeration - Chandler's 5,100,000 agrees -
-        and leaves the table at 2000 when the 1991 collapse of the Soviet administrative machine removed the
+        and leaves the ten-city selection at 2000 when the 1991 collapse of the Soviet administrative machine removed the
         direction of its industry and Russia's population fell through the 1990s.
     """),
     ("Saint Petersburg", """
-        This city is in the table for fifty years and named three ways, which is why its arc is short. Peter I
+        This city is in the ten-city selection for fifty years and named three ways, which is why its arc is short. Peter I
         founded it on the Neva in 1703 as a window and a shipyard, moved the court there in 1712, and
         populated it by decree with the artisans, the navy and the foreign contractors of a war being fought
         to pay for it. Chandler's class-C series carries it to 502,000 by 1850 and 1,439,000 by 1900 on the
         Putilov and Baltic works and the railway arrivals from the black-earth provinces, and it reaches the
-        in the table at the two industrial anchors of this series. Everything after is loss: renamed Petrograd in 1914
+        ten-city selection at the two industrial anchors of this series. Everything after is loss: renamed Petrograd in 1914
         with the anti-German mood of the war, emptied of the government when Lenin moved the capital back to
         Moscow in 1918, renamed Leningrad in 1924, and then starved for 872 days between 8 September 1941 and
         27 January 1944, whose dead are counted in the city's own memorial figures. The 1950 UN row is the
-        city rising out of that hole rather than a European metropolis, so the file carries it below the cut-off
-        while Moscow takes the Russian place.
+        city rising out of that hole rather than a European metropolis, so the file carries it outside the ten-city selection
+        while Moscow carries the Russian entry.
     """),
     ("Berlin", """
         Berlin's rise is the most abrupt in the European half of this dataset, and it has a date. The
         Hohenzollern residence of 1500-1700 is a town of 5,000-50,000 on the Spree, invisible in de Vries's
         comparison of European cities; the customs union of 1834, the locomotive works of the Borsig line
         and the first Prussian railway of 1838 turn it into a factory capital, and Chandler's class-C figure
-        of 446,000 for 1850 puts it in the table for the first time. The electrical, machine and chemical works
+        of 446,000 for 1850 puts it in the ten-city selection for the first time. The electrical, machine and chemical works
         of Wedding and Moabit, the Ringbahn of the 1870s and the capital of the new empire take it to
         2,707,000 by 1900, and the 1920 Greater Berlin law merges the surrounding towns, estates and rural
-        districts into the city that the UN series still counts. It leaves the table at the very next anchor,
+        districts into the city that the UN series still counts. It leaves the ten-city selection at the very next anchor,
         for the reason the twentieth century supplies: the division of 1945-49 and the wall of 13 August 1961
         cut the western sectors off from the Brandenburg hinterland that had fed them, and the city proper
         held fewer people than in the 1930s.
@@ -869,36 +867,36 @@ _add([
     ("Vienna", """
         Vienna is the Habsburgs' capital before it is a city, and its size shows it. The inner districts'
         enumerations, the 1700-1780 military estimates and the suburb belts that the Turkish wars of 1683 and
-        1716-18 rebuilt hold the city below the cut-off through the eighteenth century; the industrialisation of
+        1716-18 rebuilt hold the city outside the ten-city selection through the eighteenth century; the industrialisation of
         the 1850s-70s, the Czech and Hungarian migration of the 1890s and the incorporated Vorstadte of
-        1890-92 put Chandler's 1,698,000 into the table at 1900, the city at its height as Central Europe's
+        1890-92 put Chandler's 1,698,000 into the ten-city selection at 1900, the city at its height as Central Europe's
         largest market. Then three political events in thirty years take it out: the 1918 collapse of the
         dynasty leaves a capital of two million inside a republic of seven, the Anschluss of 1938 adds the
         Reichsgau's industry for ten years and the 1945 siege and bombardment remove it, and the 1955 State
         Treaty makes the city a border town in a divided continent whose hinterland is now another country's.
-        The UN's 1950 agglomeration places it below the cut-off, where it stays.
+        The UN's 1950 agglomeration places it outside the ten-city selection, where it stays.
     """),
     ("Manchester", """
         Manchester's place in this series is a definition's achievement rather than a municipality's. The
         cotton parish of the 1750s, the canals to Liverpool of 1821, the railways and the mill towns of
         Salford, Stretford and Stockport are what Chandler's class-C line counts as one urban area of 1,435,000
-        in 1900, which is why the world's cotton capital reaches the table in the anchor where Britain's
+        in 1900, which is why the cotton capital of the world reaches the ten-city selection in the anchor where Britain's
         enumerations exist and no earlier: the county-borough print was a fraction of it, and the UN still
         prints the same ground as Greater Manchester. Its fall is the same industry's: the interwar loss of
         the export markets, the cotton collapse of 1945-65, and the slum-clearance and New Town policies of
         the 1956-66 Comprehensive Development Areas, which moved the population out of the mill towns into
         separate counts. By the 1951 census the conurbation had stopped growing, and the 1950 UN row leaves it
-        below the cut-off.
+        outside the ten-city selection.
     """),
     ("Philadelphia", """
         Philadelphia is surveyed in this series but never carried in it, and the reason is arithmetic rather than
-        decline. William Penn's grid of 1682, the river port and the craft trades made it the largest city of
+        decline. William Penn's grid of 1682, the river port and the craft trades made it the leading city of
         British America and the capital of the states for a decade; Chandler's class-C figures carry the city
         and its contiguous districts to about 1,418,000 by 1900, which leaves it a whisker behind Manchester's cotton
-        conurbation, below the cut-off. It stays in the reference material for the same reason it
-        leaves the table in reality: the shipyards, steel and textile plants began the deindustrialisation of
+        conurbation, outside the ten-city selection. It stays in the reference material for the same reason it
+        drops out of the ten-city selection in reality: the shipyards, steel and textile plants began the deindustrialisation of
         the 1950s-70s that moved work to the Sun Belt, the city's own count peaked in 1950 and fell for
-        thirty years, and the UN's built-up footprint for the Delaware valley falls below the table's threshold
+        thirty years, and the UN's built-up footprint for the Delaware valley falls below the selection threshold
         throughout.
     """),
     ("New York", """
@@ -907,15 +905,15 @@ _add([
         Irish immigration of the 1840s made the built-up edge of 1850 spill past Manhattan; the print of
         696,115 for the five counties retro-applied in Bulletin 38 and Chandler's 645,845 agree at that
         anchor, which is rare in this dataset. The consolidation of 1898, the Ellis Island arrivals of eight million people before 1920 and
-        the steel skyline took it to the census print of 3,437,202 and a place just behind London in the table in 1900. New York
-        is the world's largest city in the UN's 1950 agglomeration series at 12,338,000, with the Long Island
+        the steel skyline took it to the census print of 3,437,202 and a figure just behind London in the ten-city selection in 1900. New York
+        is the largest agglomeration in the UN's 1950 series at 12,338,000, with the Long Island
         and New Jersey parkway suburbs inside the line. Then the measuring changed: File 19's contiguous
         built-up grid draws the row labelled New York City far tighter than the old New York-Newark
-        administrative agglomeration, so the city is outside the table in 2000 and 2025 while its own
+        administrative agglomeration, so the city is outside the ten-city selection in 2000 and 2025 while its own
         population grew. Nothing in the arc is a decline; the line moved.
     """),
     ("Chicago", """
-        Chicago exists in this table only because of the railway, and only for half a century. A fort and a
+        Chicago exists in this series only because of the railway, and only for half a century. A fort and a
         swamp at the canal mouth in 1833, the plank road and the first railroad of 1848, the stockyards of
         1865 and the grain elevators that made the prairie's maize and pork move east, took the incorporated
         city from nothing to Chandler's 1,717,000 by 1900 - rebuilt, after the fire of 1871, in the steel
@@ -923,13 +921,13 @@ _add([
         of 4,999,000, several times the city proper, is packing, steel and aircraft-engine production with
         the first South Side towers. The stockyards closed in 1971 and the Calumet mills after 1977, the
         population moved to the Sun Belt, and the built-up grid that File 19 uses stops growing; Chicago is
-        outside the table in 2000 and never returns.
+        outside the ten-city selection in 2000 and never returns.
     """),
     ("Los Angeles", """
-        Los Angeles is the largest city in this dataset that never reaches the table, and the explanation is in
+        Los Angeles is the most populous city surveyed in this dataset that never reaches the ten-city selection, and the explanation is in
         the definition it is measured by. The 1781 pueblo, the Mexican-era adobe town of 1850 and the
         transcontinental railway of 1876, then the oil fields, the movies and the housing of 1920-45 made a
-        basin of municipalities rather than a city; the UN's 1950 agglomeration places it just below the cut-off in that
+        basin of municipalities rather than a city; the UN's 1950 agglomeration places it just outside the ten-city selection in that
         column, behind Shanghai, and the built-up grid of File 19 draws it as several
         separate footprints, because Los Angeles County's urban areas are not contiguous on the ESA-CCI
         class surface. The 1965-92 freeways and the immigration from Mexico and East Asia are what the
@@ -945,17 +943,17 @@ _add([
         garrison town of 641, carries Egypt's lead from the eighth century; the Fatimid walled city of 969 takes
         the court, the army and the administration across the open ground between them, and from the 1000 anchor
         the two are counted as one conurbation - al-Mansur's walls, al-Azhar's colleges and Creswell's measured
-        fabric putting it eighth in that table, behind Cordoba and the Song cities. The Ayyubid programme
+        fabric putting it eighth in the ten-city selection, behind Cordoba and the Song cities. The Ayyubid programme
         after 1176 and the Mamluk waqf, dole and refugee-trade economy then hold it between 190,000 and 225,000
         with a band to 300,000 through the fourteenth and fifteenth centuries, on al-Maqrizi's market topography
         rather than on any register. The Ottoman conquest of 1517 breaks the apparatus rather than the city: no
         count survives, the tax-farming economy contracts through the seventeenth century, and the plague returns
-        of the 1640s-50s empty quarters, which is why the city falls below the cut-off at 1700 for the first time
+        of the 1640s-50s empty quarters, which is why the city falls outside the ten-city selection at 1700 for the first time
         since it was walled, even though it is still Egypt's primate city. Chandler's 186,000 for 1800 and
-        260,000 for 1850 keep it outside the table while Muhammad Ali's army and mills, the cotton and Suez
+        260,000 for 1850 keep it outside the ten-city selection while Muhammad Ali's army and mills, the cotton and Suez
         works of the 1860s, the British occupation after 1882 and the cotton boom of 1914-18 concentrate the
-        country's growth there; the 1950 file's al-Qahirah row of 2,493,514 is still below the cut-off and the
-        2000 built-up grid sits below the cut-off at 15,677 thousand. The city returns only at 2025, appears again as
+        country's growth there; the 1950 file's al-Qahirah row of 2,493,514 still falls outside the ten-city selection, as does the
+        2000 built-up grid at 15,677 thousand. The city returns only at 2025, appearing as
         Greater Cairo's 384-odd square kilometres of built-up grid filled with Delta migration and the desert new
         towns ordered from 1979.
     """),
@@ -969,7 +967,7 @@ _add([
         took the city in November 1221 after a revolt, sacked and divided it, and dammed the Murghab canals -
         the qanat network being the only thing that made agriculture possible on that plain. Barthold's survey of
         the province and the oasis map show a town beside a ruin field thereafter, which is why the city never
-        re-enters the table.
+        re-enters the ten-city selection.
     """),
     ("Nishapur", """
         Nishapur was Merv's twin in Khurasan: the twin towns of Nishapur and Kanarudih, the turquoise mines and
@@ -1027,25 +1025,25 @@ _add([
         1325, rebuilt by the Spaniards after 1521 on the same grid and the same causeways, is among the largest
         cities the Americas had before the nineteenth century - and the hardest to number, because the
         conquest-era accounts run from Cortes' and Bernal Diaz's tens of thousands to Borah's millions with the
-        lake-bed survey between them. The band in this table is deliberately wide - 150,000 with a range of
+        lake-bed survey between them. The band in this series is deliberately wide - 150,000 with a range of
         60,000 to 300,000 at 1500 - and the 1790 Revillagigedo census, whose casta table is the one genuine
         colonial print held here, is the check on the later years. What the series records of the intervening
         centuries is contraction: the cocoliztli epidemics of 1545-48 and 1576-81 empty the native
         quarters, the 1629 flood and the silver boom move weight to Puebla and Guanajuato, and the city sits
-        below the cut-off until the modern agglomeration series. Then the growth is entirely documented:
+        outside the ten-city selection until the modern agglomeration series. Then the growth is entirely documented:
         import-substitution industry of 1940-80, the settling of the drained lake bed in Iztapalapa and
-        Ecatepec, and the rural migration that made the basin the largest Spanish-speaking city on earth -
+        Ecatepec, and the rural migration that made the basin one of the largest Spanish-speaking urban areas on earth -
         followed by the 1985 and 1992 earthquakes, the water table, and the deconcentration policy from 1982
-        that ends the city's run in the table.
+        that ends the city's run in the selection.
     """),
     ("Potosí", """
         Potosí is the clearest case in this dataset of a city that is dated, described and deliberately left
-        unranked. Silver was found on the Cerro Rico in 1545; within a generation the mining town above the
+        outside the ten-city selection. Silver was found on the Cerro Rico in 1545; within a generation the mining town above the
         freezing altiplano had, on the colonial state's own arithmetic, one of the largest populations on
         earth. The 1572 census ordered by Viceroy Toledo counts near 120,000 and the 1611 report near 160,000,
         and both come down to us through Bakewell's study of the mita, with the draft labour from the Andean
         villages, the azogue refineries on the riverbeds, the mint and the assayers' accounts of the ore. The
-        figures are kept out of the table because they count a rotating mita population in tents and barracks
+        figures are kept outside the ten-city selection because they count a rotating mita population in tents and barracks
         as residents, and because the same archive records the collapse: ore and mercury grades failing from the
         early seventeenth century, the revolts of the miners' factions in 1649 and 1661, and the loss of the
         mines in the independence wars after 1810, which leaves the reference material holding some fifteen
@@ -1056,9 +1054,9 @@ _add([
         and then an industrial one: Mughal governors took it from the Bara-Bhuiyans in the early seventeenth
         century, the city's muslin weaving and its river trade to Calcutta and Europe made it the richest
         market of Bengal, and the loss of the nawab's court after Plassey in 1757 and the Company's textile
-        policies shrank it to a colonial district town. None of that is countable at the table's threshold, so
+        policies shrank it to a colonial district town. None of that is countable at the selection threshold, so
         the city carries no published figure before the modern UN series - and then it grows faster than any
-        city in the table except Jakarta: 17,435 thousand in 2000 on a built-up footprint of 194 square
+        other city in the ten-city selection except Jakarta: 17,435 thousand in 2000 on a built-up footprint of 194 square
         kilometres, the smallest and densest in the row, and 36,585 thousand in 2025. The dated causes are
         the 1947 partition that put it inside a new Pakistan, the 1971 war that made it a capital, the jute
         and then garment-export economy of Ashulia and Narayanganj, and the cyclone and river-erosion
@@ -1069,12 +1067,12 @@ _add([
         boundary is not the place. Job Charnock's factory of 1690, the capture of Fort William in 1756 and the
         Battle of Plassey the next year made the Company's capital, the Warren Hastings and Wellesley building
         programmes laid out the white town, and the jute mills, the port and the railways of Bengal made the
-        European quarter and the black town the largest city of British India by the middle of the century -
+        European quarter and the black town the leading city of British India by the middle of the century -
         with the segregated native quarters, the bubonic plague of the 1890s and the 1943 famine inside the same
         band, and none of the colonial prints of the city's total held here. What the corporation
         counted, and what the agglomeration counts, differ by a factor of three or more because Howrah, Haora
-        and the suburb belts on the west bank were separate authorities. The UN's 1950 agglomeration puts it
-        fifth at 4,604,000, the 2000 and 2025 built-up footprints place it fifth and ninth, and the growth has
+        and the suburb belts on the west bank were separate authorities. The UN's 1950 agglomeration places it
+        fifth in the ten-city selection at 4,604,000, the 2000 and 2025 built-up footprints place it fifth and ninth, and the growth has
         dated causes: the
         partition refugees of 1947 and the Bangladesh refugees of 1971, then the delta's settlement growth up
         the Sealdah lines while industrial licensing kept the factories off the city's own land.
@@ -1084,9 +1082,9 @@ _add([
         a good harbour, taken by the British East India Company in 1839 and made the port of the Sindh
         hinterland by the Indus steamers and the 1880 railway, it stayed a modest presidency town until
         partition in 1947 - when the migration of the Urdu-speaking muhajir communities from India's north-west
-        made it, almost overnight, the largest city of the new Pakistan and its capital until 1959. The UN's
-        agglomeration series carries that step at its end: 21,423 thousand in 2025, below the cut-off in that column and
-        outside the table here, with the built-up footprint of the Malir and Lyari corridors and the migration
+        made it, almost overnight, the leading city of the new Pakistan and its capital until 1959. The UN's
+        agglomeration series carries that step at its end: 21,423 thousand in 2025, below the selection threshold in that column and
+        outside the ten-city selection here, with the built-up footprint of the Malir and Lyari corridors and the migration
         from Punjab and the Pashtun belt doing the growing. No census print of the colonial town is held in
         the reference material here, so its earlier curve is described rather than numbered.
     """),
@@ -1096,19 +1094,19 @@ _add([
         in the 1851-52 bombardment and annexed in 1861, it became the palm-oil and then the railway terminus
         of southern Nigeria; the colonial census series from 1911, the Lagos Island and mainland quarters, and the
         1960 independence capital's civil-service and port growth are what the reference material holds. The city
-        passes the table's threshold only in the UN's post-1975 built-up series, where it is the fastest-growing
-        case on the continent, and it stays outside the table at 2000 and 2025 because Nigeria's own
+        passes the selection threshold only in the UN's post-1975 built-up series, where it is the fastest-growing
+        case on the continent, and it stays outside the ten-city selection at 2000 and 2025 because Nigeria's own
         census commissions have disputed its agglomeration total at every count since 1991.
     """),
     ("Kinshasa", """
-        Kinshasa's absence from the table is a fact about records rather than about people. Leopold II's 1881
+        Kinshasa's absence from the ten-city selection is a fact about records rather than about people. Leopold II's 1881
         station on the downstream bank of the Congo, the 1908 transfer of the Congo basin to the Belgian state and
         the port and Matadi railway terminus of the 1920s made it a city of tens of thousands under an
         administration that counted its citizens and its enumerated population on different rules; the colonial
         enumerations and the first national census of 1970 are what the reference material carries, with Mobutu's
         1965-97 Zaire, the 1971 renaming, and the two Congo wars of 1996-2003 behind its later growth. In the UN's
-        built-up series it is among the fastest-growing cities in the world, and in this table it remains a
-        surveyed neighbour of the table: outside the table at both the 2000 and the 2025 anchor, with the
+        built-up series it is among the fastest-growing cities in the world, and in this series it remains a
+        surveyed neighbour of the ten-city selection: outside it at both the 2000 and the 2025 anchor, with the
         1975 and 2000 columns of the UN series carrying its growth instead.
     """),
     ("Mumbai", """
@@ -1121,8 +1119,8 @@ _add([
         capital. India's own municipal and
         corporation counts are always smaller than the agglomeration, because Thane and the satellite towns
         across the island bridge are separate authorities; that is why the UN series measures Mumbai at 15,953 thousand in
-        2000 and 20,203 thousand in 2025, below the cut-off in both columns, and why it is surveyed here in
-        the notes rather than carried in the table.
+        2000 and 20,203 thousand in 2025, outside the ten-city selection in both columns, and why it is surveyed here in
+        the notes rather than carried in the ten-city selection.
     """),
     ("Lahore", """
         Lahore is the oldest continuously great city of the Punjab and one this series can date but not number.
@@ -1131,9 +1129,9 @@ _add([
         and Mughal periods and in the Ain-i-Akbari's urban listings; the Sikh state of Ranjit Singh and the
         British annexation of 1849 brought the railway, the Cantt and the University town. No pre-modern count
         survives for it, and the colonial census of the walled city is not the agglomeration the UN series
-        measures, so Lahore stays a surveyed neighbour of the table here - growing on the 1947 partition
+        measures, so Lahore stays a surveyed neighbour of the ten-city selection here - growing on the 1947 partition
         migration and on the Punjab's rural-to-urban shift, and counted in the 100-largest tables rather than
-        in this table.
+        in this selection.
     """),
     ("Buenos Aires", """
         Buenos Aires is carried at one anchor only, and both its entry and its exit are explained. The 1580
@@ -1142,22 +1140,21 @@ _add([
         small; what makes it enormous is the Atlantic economy after 1870 - the refrigerated meat exports, the
         railway web radiating from the port, and the Italian and Spanish immigration of the 1880s to the 1930s
         that put it ahead of every city in the mother country. The UN's 1950 row for the capital federal plus
-        the conurbano counts 5,166,000, which is the anchor's entry and makes it the largest city of the
-        southern hemisphere in this table; the internal migration of the 1940s and the villa miseria of the
-        sugar-refining and meat-packing suburbs are what that footprint had absorbed. It falls below the cut-off
+        the conurbano counts 5,166,000, which is the anchor's entry and makes it the largest southern-hemisphere entry in this ten-city selection; the internal migration of the 1940s and the villa miseria of the
+        sugar-refining and meat-packing suburbs are what that footprint had absorbed. It falls outside the ten-city selection
         at 2000 with dated causes: the deindustrialisation of the 1976-83 dictatorship, the 1989 hyperinflation
         and the 2001-02 collapse, and the growth of Cordoba and Rosario, which ended the capital's primacy over
         a country whose population growth had moved to the pampas cities and to Brazil.
     """),
     ("São Paulo", """
-        São Paulo is the largest city in the Americas that this table carries only in its modern columns, because
+        São Paulo is the most populous city in the Americas that this series carries only in its modern columns, because
         its growth is entirely a twentieth-century product of industry and of a state. A plateau town behind the
         Serra do Mar, it rode the coffee frontier of the Paranaiba valley, the railway down to Santos and the
         immigrant labour the provincial government subsidised; the 1888 abolition and the collapse of the coffee
         economy after 1930 broke the planter order and the factories of the Bras and Mooca districts took its
         place. The war-era import substitution of the 1930s-40s, the ABC automobile and chemical belt of the
         1950s-70s, the northeast-to-Southeast migration and the favela growth along the rail cuttings produced a
-        built-up agglomeration of 16,702 thousand in 2000 - the only South American city in the table
+        built-up agglomeration of 16,702 thousand in 2000 - the only South American city in the ten-city selection
         once Buenos Aires fell out - and 18,950 thousand in 2025, when Brazil's growth moved back to
         the north-east and to the interior cities of Minas Gerais and Goias and the built-up grid stopped
         absorbing them.

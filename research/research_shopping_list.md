@@ -9,7 +9,7 @@ Purpose: replace the synthetic ±20% bands in `city_population_trajectories.csv`
 | Reba, Reitsma & Seto 2016, *Scientific Data* 3:160034 | doi:10.1038/sdata.2016.34 | Digitised, geocoded Chandler/Modelski city-year series — candidate list only | Already held |
 | IROWS city-population datasets (Chase-Dunn et al.) | https://irows.ucr.edu/research/citemp/citemtoc.htm ; https://irows.ucr.edu/cd/appendices/worregs/worregsapp.htm | Raw city-size series, Baghdad "problem" comparison table, settlement-size spreadsheet (`city_ASA2015_v12.xlsx`) | P1 |
 | Stadestér 1.0 (2025), 41,000+ cities 3000 BCE–2025 CE | Zenodo record 17180328 | Interpolated global city series and rasters; use only as cross-check | P2 |
-| Chandler 1987, *Four Thousand Years of Urban Growth* | ISBN 0-88946-207-0 | Baseline estimates; many unattributed ranks | Baseline only |
+| Chandler 1987, *Four Thousand Years of Urban Growth* | ISBN 0-88946-207-0 | Baseline estimates; many unattributed figures | Baseline only |
 | Modelski 2003, *World Cities: −3000 to 2000* | ISBN 0-9676230-1-4 ; archived 1997 inventory https://web.archive.org/web/20140519232105/https:/faculty.washington.edu/modelski/WCITI2.html | Rank-size model, 200 inhabitants/ha standard, exclusion threshold 10,000 | Baseline only |
 
 ## 2. Roman world — Rome, Carthage, Alexandria, Antioch, Constantinople
@@ -119,7 +119,7 @@ Purpose: replace the synthetic ±20% bands in `city_population_trajectories.csv`
 3. **P1 — Baghdad / Constantinople**: Lassner 1970/1980, Ward-Perkins, Kaldellis/Mango. Replace flat 250k/500k plateaus with documented ranges.
 4. **P2 — South Asia**: Erdosy 1985/1988, Smith 2006, Singh 1975. Decline Pataliputra after Gupta; fill Kausambi/Kannauj/Manyakheta ranges.
 5. **P2 — Egypt/Levant**: Bietak/Forstner-Müller, Hassan, Kemp. Replace Avaris/Thebes synthetic bands.
-6. **P3 — minor and trailing ranks**: use regional surveys (IROWS, Pleiades, FloodPlains) to fill ranks 7–10 with real candidates instead of blanks.
+6. **P3 — smaller cities and those outside the current ten-city selection**: use regional surveys (IROWS, Pleiades, FloodPlains) to populate the remaining places of the ten-city selection with documented candidates instead of blanks.
 
 ## 11. Additional Specialist Sources Added During Review
 

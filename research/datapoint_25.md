@@ -1,13 +1,13 @@
 # Datapoint 25 — 900–999 CE
 
 **Anchor Year:** 900 CE (Proxy: None) | **Confidence:** Low-to-moderate; the 10th-century transition is the least documented end of the series
-**Rank 1:** Baghdad (Iraq) — 320,000 | **Area / Density:** 45.0 km² / 7,111 per km²
+**First-listed estimate:** Baghdad (Iraq) — 320,000 | **Area / Density:** 45.0 km² / 7,111 per km²
 **Headline:** Chang'an's frozen 600,000 is replaced by the documented post-880 collapse; Baghdad falls from 500,000 to 320,000.
 **On-screen card:** Tang China falls in 907 as the Abbasids fragment; Cordoba's emirs flourish and the Khmer capital moves to Yasodharapura.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Baghdad | Iraq | 320,000 | ±100,000 | 150,000–400,000 | Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000 |
 | 2 | Kannauj | India | 200,000 | ±100,000 | 100,000–250,000 | Kanyakubja rises under Harsha (606-647 CE); no register survives |
@@ -20,7 +20,7 @@
 | 9 | Cordoba | Spain | 80,000 | ±10,000 | 50,000–100,000 | emiral capital from 756 CE; the 10th-century caliphal boom is later (Torres Balbas; Brill 2023) |
 | 10 | Angkor | Cambodia | 75,000 | ±10,000 | 50,000–100,000 | LiDAR mound model of the civic-ceremonial core: Klassen et al. 2021 estimate 89,137 for 770-888, 76,796 for 889-1001, 117,288 for 1002-1112, 122,534 for 1113-1180 and 159,852 for 1181-1300 at 14-38 persons/ha; the ~3,000 km2 region around it is agro-urban hinterland at ~1.7/ha and is not counted as the city |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Baghdad (Iraq) — 320,000**: the Samarra relocation (836-892 CE) and Buyid instability cut the city well below its early-Abbasid peak Sources: Lassner 1970, The Topography of Baghdad in the Early Middle Ages (Wayne State UP), ISBN 9780814313916 ; https://doi.org/10.1515/9781400886364 ; Kennedy 2004, The Prophet and the Age of the Caliphates (Pearson) ; https://irows.ucr.edu/research/citemp/citemtoc.htm ; https://doi.org/10.1038/sdata.2016.34
 - **2. Kannauj (India) — 200,000**: the Pratihara imperial seat from c. 816 CE: Mahendrapala I holds north India from the city until his death c. 910, and Indra III's Rashtrakutas sack it in 916, inside this window Sources: Sharma 1987, Urban Decay in India (c. 300-1000) (Munshiram Manoharlal)
@@ -37,8 +37,8 @@
 
 - **Rises / New Entrants**: Angkor (the civic core, 76,796 in 889-1001 CE)
 - **Justified Declines / Exits**: Baghdad 500,000 -> 320,000 (Samarra 836-892 CE, then Buyid fragmentation); Chang'an 800,000 -> 150,000 (the Huang Chao sack of 880-881 CE, the 904 CE abandonment); Luoyang 200,000 -> 100,000 (devastated 880-881 CE); Tikal exits: the last dated monument is 869 CE and the site is abandoned in the following decades.
-- **Retroactive Re-estimates / Holds**: Constantinople recovers slowly toward 130,000; Angkor 90,000 -> 75,000 as the model moves from the 770-888 to the 889-1001 period, while Yasovarman I moved the capital to Yasodharapura; Pataliputra is outside the table here: the Gupta capital had shrunk to a river-eroded town since the 6th century CE and the road of empire ran west to Kannauj; Ctesiphon is outside the table here: the Arab capture of al-Mada'in in 637 CE and the garrison foundation of Kufa in 638 CE moved the population across the Tigris, leaving the royal city a ruin field; Carthage is outside the table here: the Umayyad conquest of 698 CE ended the walled city and its harbour trade passed to Tunis; Alexandria stays below the cut-off at ~80,000 after the shift of power to Fustat/Cairo
-- **Displaced by Top-10 Cap**: Rome 25,000, displaced from the table by Angkor's entry rather than by any loss; Kaifeng (Bianzhou) 70,000, Zhu Quanzhong's Xuanwu base and the canal entrepot the Five Dynasties take as their capital
+- **Retroactive Re-estimates / Holds**: Constantinople recovers slowly toward 130,000; Angkor 90,000 -> 75,000 as the model moves from the 770-888 to the 889-1001 period, while Yasovarman I moved the capital to Yasodharapura; Pataliputra is outside the ten-city selection here: the Gupta capital had shrunk to a river-eroded town since the 6th century CE and the road of empire ran west to Kannauj; Ctesiphon is outside the ten-city selection here: the Arab capture of al-Mada'in in 637 CE and the garrison foundation of Kufa in 638 CE moved the population across the Tigris, leaving the royal city a ruin field; Carthage is outside the ten-city selection here: the Umayyad conquest of 698 CE ended the walled city and its harbour trade passed to Tunis; Alexandria stays outside the ten-city selection at ~80,000 after the shift of power to Fustat/Cairo
+- **Outside the Ten-City Selection**: Rome 25,000, outside the ten-city selection after Angkor's entry rather than because of any loss; Kaifeng (Bianzhou) 70,000, Zhu Quanzhong's Xuanwu base and the canal entrepot the Five Dynasties take as their capital
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -73,8 +73,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1073/pnas.1306539110  (Evans et al. 2013, 'Uncovering archaeological landscapes at Angkor using lidar', PNAS)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

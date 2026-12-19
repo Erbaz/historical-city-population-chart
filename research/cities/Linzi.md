@@ -20,7 +20,7 @@ Linzi, capital of Qi, was the wealthy eastern city: Duke Huan and his minister G
 
 ## Columns without a figure
 
-- **200 CE** - No estimate in this column. Linzi falls out as an ordinary commandery town with no figure reaching the table at this anchor (Bielenstein 1947; Beck 1986). What happened: Han relocations of Qi's great households to the capital region had taken Linzi's tax base, the Yellow Turban rising broke out in the commandery around it in 184 CE, and the town kept its crafts but lost the court and the monopolies that had filled its markets (Bielenstein 1947; Beck 1986).
+- **200 CE** - No estimate in this column. Linzi falls out as an ordinary commandery town with no figure reaching the ten-city selection at this anchor (Bielenstein 1947; Beck 1986). What happened: Han relocations of Qi's great households to the capital region had taken Linzi's tax base, the Yellow Turban rising broke out in the commandery around it in 184 CE, and the town kept its crafts but lost the court and the monopolies that had filled its markets (Bielenstein 1947; Beck 1986).
 - **300 CE** - Still no estimate at this anchor. Linzi (an ordinary commandery town since the Han deported Qi's households west, with no Jin-period count of its own).
 
 ## Material changes

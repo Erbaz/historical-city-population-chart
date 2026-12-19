@@ -1,13 +1,13 @@
 # Datapoint 20 — 400–499 CE
 
 **Anchor Year:** 400 CE (Proxy: None) | **Confidence:** Low-to-moderate; the Roman and Byzantine figures are the most contested, Antioch and Ctesiphon are area-scaled
-**Rank 1:** Rome (Italy) — 700,000 | **Area / Density:** 13.86 km² / 50,505 per km²
+**First-listed estimate:** Rome (Italy) — 700,000 | **Area / Density:** 13.86 km² / 50,505 per km²
 **Headline:** Rome's 5th-century figure is the last century of annona-scale provisioning; it collapses after the 537-540 Gothic war.
 **On-screen card:** Rome's grain dole still feeds hundreds of thousands when Alaric sacks the city in 410 CE.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Rome | Italy | 700,000 | ±100,000 | 400,000–800,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 2 | Constantinople | Turkey | 480,000 | ±100,000 | 350,000–600,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
@@ -20,7 +20,7 @@
 | 9 | Chang'an | China | ~133,000 | ±70,000 | ~50,000–183,000 (published 50,000–200,000) | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
 | 10 | Teotihuacan | Mexico | 100,000 | ±50,000 | 60,000–140,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Rome (Italy) — 700,000**: the annona entitlement list still runs to ~800,000 (John of Antioch), but the 410 CE Visigothic sack begins a steep contraction Sources: https://doi.org/10.1017/S0003598X00085859 ; Lo Cascio 1994, 'The size of the Roman population: Beloch and the Augustan census', JRS 84:23-40 ; Morley 1996, Metropolis and Hinterland (CUP), ISBN 0521560063 ; Wickham 2005, Framing the Early Middle Ages (OUP), ISBN 0199264498 ; https://doi.org/10.4324/9780203821107
 - **2. Constantinople (Turkey) — 480,000**: Theodosius II's walls (413-414 CE) and the doubling of the dole under Valens: ~480,000-500,000 before the 440s Sources: Mango, 'The Development of Constantinople as an Urban Centre' (medievalists.net copy) ; Mango 1990, 'Constantinople: the New Rome', in The Byzantines (Thames & Hudson) ; https://www.raco.cat/index.php/MemoriasRABL/article/download/23762/23596 ; https://doi.org/10.1017/9781108632614 ; Kaldellis in Bassett ed. 2022, A Cambridge Companion to Constantinople (CUP), ISBN 9781108498180 ; https://doi.org/10.1038/sdata.2016.34
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Teotihuacan re-enters at its 100,000 plateau
-- **Justified Declines / Exits**: Rome 900,000 -> 700,000 after the Visigothic sack of 410 CE and the loss of African grain; Luoyang 200,000 -> 90,000 after the 311 CE sack and the Later Qin warfare, dropping it below the cut-off; the Northern Wei court declares it the new capital in 493 CE; Pataliputra 300,000 -> 250,000 with the late Gupta contraction.
+- **Justified Declines / Exits**: Rome 900,000 -> 700,000 after the Visigothic sack of 410 CE and the loss of African grain; Luoyang 200,000 -> 90,000 after the 311 CE sack and the Later Qin warfare, dropping it outside the ten-city selection; the Northern Wei court declares it the new capital in 493 CE; Pataliputra 300,000 -> 250,000 with the late Gupta contraction.
 - **Retroactive Re-estimates / Holds**: Constantinople 320,000 -> 480,000 (Theodosian walls, dole expansion); Alexandria 300,000 -> 250,000 continuing the post-298 contraction
-- **Displaced by Top-10 Cap**: Luoyang 90,000 between the 311 CE sack and the Northern Wei refoundation of 493 CE; Ephesus; Trier; Mediolanum
+- **Outside the Ten-City Selection**: Luoyang 90,000 between the 311 CE sack and the Northern Wei refoundation of 493 CE; Ephesus; Trier; Mediolanum
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -80,8 +80,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1017/S0956536118000573
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

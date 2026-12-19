@@ -6,7 +6,7 @@
 
 ## The arc
 
-Nippur was never a dynastic capital and it is the more important for that. Its temple of Enlil, the Ekur, was the charter of Mesopotamian kingship: rulers from Kish to Lagash to Ur-Namma rebuilt it to be legitimate, and that endowment is what keeps a city of 15,000-25,000 in the table for a millennium after its political rivals rose and fell. When Kassite Babylonia collapsed c. 1155 BCE, Aramaean and Sutaean settlement and the decay of the central canals emptied the Ekur's supporting countryside, and the religious capital of Sumer became a village.
+Nippur was never a dynastic capital and it is the more important for that. Its temple of Enlil, the Ekur, was the charter of Mesopotamian kingship: rulers from Kish to Lagash to Ur-Namma rebuilt it to be legitimate, and that endowment is what keeps a city of 15,000-25,000 in the ten-city selection for a millennium after its political rivals rose and fell. When Kassite Babylonia collapsed c. 1155 BCE, Aramaean and Sutaean settlement and the decay of the central canals emptied the Ekur's supporting countryside, and the religious capital of Sumer became a village.
 
 ## Anchor by anchor
 

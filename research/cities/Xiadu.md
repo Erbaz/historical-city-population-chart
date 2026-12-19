@@ -17,14 +17,14 @@ Xiadu was the lower capital of Yan, ~900-1,500 hectares of walled enclosure incl
 
 ## Columns without a figure
 
-- **200 BCE** - No estimate in this column. Xiadu, Xinzheng and Shangqiu all exit with the Qin conquests (230-221 BCE). What happened: The Han put the region's administration at Ji (Beijing) in Youzhou; after Zang Tu's rebellion was crushed in 202 BCE Xiadu lost what remained of its capital functions and falls below the cut-off (Bielenstein 1947).
+- **200 BCE** - No estimate in this column. Xiadu, Xinzheng and Shangqiu all exit with the Qin conquests (230-221 BCE). What happened: The Han put the region's administration at Ji (Beijing) in Youzhou; after Zang Tu's rebellion was crushed in 202 BCE Xiadu lost what remained of its capital functions and falls outside the ten-city selection (Bielenstein 1947).
 
 ## Material changes
 
 - **600 BCE, rises** (15,000 to 30,000 -> 40,000 to 100,000): No single event: Yan's northward expansion through the 6th-5th centuries BCE and the iron and bronze working of Xiadu's lower city lie behind the higher range, though the site's great royal building phase comes later (von Falkenhausen 2006; Shelach 2015).
 - **400 BCE, rises** (40,000 to 100,000 -> 80,000 to 150,000): By 400 BCE the interstate war that began with the partition of Jin in 453 BCE had pushed Yan to consolidate its southern seat: the bronze foundries, the knife-coin mint and the garrison lie inside Xiadu's enlarged circuit in this horizon (Lewis 1999).
 - **300 BCE, falls** (80,000 to 150,000 -> 50,000 to 100,000): Qin's generals took Yan's land in 226-222 BCE; King Ji fled to Liaodong and was killed, and Qin replaced the royal capital with commandery garrisons - Xiadu's court, workshops and mint populations dispersed (Shelach 2015).
-- **200 BCE, figure ends** (50,000 to 100,000 -> no figure): The Han put the region's administration at Ji (Beijing) in Youzhou; after Zang Tu's rebellion was crushed in 202 BCE Xiadu lost what remained of its capital functions and falls below the cut-off (Bielenstein 1947).
+- **200 BCE, figure ends** (50,000 to 100,000 -> no figure): The Han put the region's administration at Ji (Beijing) in Youzhou; after Zang Tu's rebellion was crushed in 202 BCE Xiadu lost what remained of its capital functions and falls outside the ten-city selection (Bielenstein 1947).
 
 ## Sources
 

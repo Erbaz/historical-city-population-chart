@@ -1,13 +1,13 @@
 # Datapoint 19 — 300–399 CE
 
 **Anchor Year:** 300 CE (Proxy: 330 CE for Constantinople's refoundation; 361 CE for the Ammianus figure) | **Confidence:** Low-to-moderate; the Roman and Egyptian entries are the best documented, Antioch and Ctesiphon are area-scaled
-**Rank 1:** Rome (Italy) — 900,000 | **Area / Density:** 13.86 km² / 64,935 per km²
+**First-listed estimate:** Rome (Italy) — 900,000 | **Area / Density:** 13.86 km² / 64,935 per km²
 **Headline:** Constantinople's 320,000 is a mid-century value: Byzantium before 330 CE is the same entity, not a second city.
 **On-screen card:** Constantine refounds Byzantium in 330 CE with its own senate, and the new Rome fills in a generation.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Rome | Italy | 900,000 | ±100,000 | 650,000–1,100,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 2 | Constantinople | Turkey | 320,000 | ±100,000 | 300,000–400,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
@@ -20,7 +20,7 @@
 | 9 | Ctesiphon | Iraq | 150,000 | ±80,000 | 100,000–400,000 | royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) |
 | 10 | Chang'an | China | ~117,000 | ±60,000 | ~50,000–167,000 (published 50,000–150,000) | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Rome (Italy) — 900,000**: the Regionary Catalogues (c. 312 CE) count 46,392 insulae against 1,797 domus - the base of both the minimalist and maximalist readings Sources: https://doi.org/10.1017/S0003598X00085859 ; Lo Cascio 1994, 'The size of the Roman population: Beloch and the Augustan census', JRS 84:23-40 ; Morley 1996, Metropolis and Hinterland (CUP), ISBN 0521560063 ; Wickham 2005, Framing the Early Middle Ages (OUP), ISBN 0199264498 ; https://doi.org/10.4324/9780203821107
 - **2. Constantinople (Turkey) — 320,000**: Constantine's refoundation (330 CE) plus the Notitia urbis (c. 425) give ~320,000-350,000 by mid-century (Mango) Sources: Mango, 'The Development of Constantinople as an Urban Centre' (medievalists.net copy) ; Mango 1990, 'Constantinople: the New Rome', in The Byzantines (Thames & Hudson) ; https://www.raco.cat/index.php/MemoriasRABL/article/download/23762/23596 ; https://doi.org/10.1017/9781108632614 ; Kaldellis in Bassett ed. 2022, A Cambridge Companion to Constantinople (CUP), ISBN 9781108498180 ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Constantinople (refounded 330 CE); Jiankang (Eastern Jin capital, 317 CE)
 - **Justified Declines / Exits**: Seleucia exits permanently: destroyed after 165 CE and absorbed by Ctesiphon - the old dataset froze it at 200,000 for 240 more years; Rome 1,000,000 -> 900,000 after the 3rd-century crisis and the 330 CE capital transfer; Alexandria 400,000 -> 300,000 after the 297-298 CE siege.
 - **Retroactive Re-estimates / Holds**: Carthage 180,000 -> 250,000 as the African grain capital; Antioch 200,000 (Liebeschuetz's 4th-century figure)
-- **Displaced by Top-10 Cap**: Teotihuacan 95,000 (left out of the table here; returns at the next anchor); Pataliputra, at 300,000, is carried in the table; Linzi (an ordinary commandery town since the Han deported Qi's households west, with no Jin-period count of its own); Babylon under the Sasanians: a small town among the temple ruins, below the cut-off (Radner 2020)
+- **Outside the Ten-City Selection**: Teotihuacan 95,000 (outside the ten-city selection here; returns at the next anchor); Pataliputra, at 300,000, is carried in the ten-city selection; Linzi (an ordinary commandery town since the Han deported Qi's households west, with no Jin-period count of its own); Babylon under the Sasanians: a small town among the temple ruins, outside the ten-city selection (Radner 2020)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -78,8 +78,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Nylan, Bailey & Poo eds 2015, Chang'an 26 BCE (U. Washington Press), ISBN 9780295994055
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

@@ -1,13 +1,13 @@
 # Datapoint 11 — 800–601 BCE
 
 **Anchor Year:** 800 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the Assyrian and Babylonian entries are survey-anchored, the Greek and Indian ones are area models
-**Rank 1:** Nimrud (Iraq) — 70,000 | **Area / Density:** 3.6 km² / 19,444 per km²
+**First-listed estimate:** Nimrud (Iraq) — 70,000 | **Area / Density:** 3.6 km² / 19,444 per km²
 **Headline:** Nineveh stays modest here because its 750 ha Neo-Assyrian peak begins only after 705 BCE.
 **On-screen card:** Assyria rebuilds Kalhu as an arsenal city, stocked by mass deportation from conquered lands.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Nimrud | Iraq | 70,000 | ±10,000 | 50,000–80,000 | ~360 ha x 150-220 persons/ha (Reade; Parpola) |
 | 2 | Babylon | Iraq | 60,000 | ±10,000 | 40,000–80,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
@@ -20,7 +20,7 @@
 | 9 | Carthage | Tunisia | 20,000 | ±10,000 | 10,000–30,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
 | 10 | Xiadu | China | 20,000 | ±10,000 | 15,000–30,000 | ~900-1,500 ha Yan enclosure including foundry quarters and open zones |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Nimrud (Iraq) — 70,000**: ~360 ha x 150-220 persons/ha (Reade; Parpola) Sources: Mallowan 1966, Nimrud and its Remains (Allen & Unwin) - the excavation report of Kalhu, incl. the 614-612 BCE destruction layers ; Reade 2000, 'The expansion of the Neo-Assyrian Empire', SAPIN 5 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Babylon (Iraq) — 60,000**: the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) Sources: Van De Mieroop 1997, The Ancient Mesopotamian City (OUP) ; Marchetti, Bortolini, Menghi Sartorio, Orru & Zaina 2024, 'Long-Term Urban and Population Trends in the Southern Mesopotamian Floodplains', Journal of Archaeological Research 33:117-158, https://doi.org/10.1007/s10814-024-09197-3 ; Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292 ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Nimrud (Assyrian capital from 879 BCE); Carthage (Phoenician foundation, tradition 814 BCE); Nineveh re-enters at 20,000 as Assyrian power recovers; Linzi, Xiadu and Kaushambi enter as the Chinese and Gangetic urban network re-expands
 - **Justified Declines / Exits**: Thebes 50,000 -> 40,000 under the fragmented 22nd-23rd Dynasties; San Lorenzo exits: the Olmec heartland is depopulated by c. 900 BCE.
 - **Retroactive Re-estimates / Holds**: Haojing is gone with the end of Western Zhou in 771 BCE; Memphis 40,000 -> 48,000 as the Saite dynasty approaches
-- **Displaced by Top-10 Cap**: Jerusalem (10,000-20,000 in Iron Age II; the compilation's 40,000 exceeds what ~50-65 ha of walled ground supports); Susa (revived c. 770-750 BCE under Shutruk-Nahhunte II, just outside this window)
+- **Outside the Ten-City Selection**: Jerusalem (10,000-20,000 in Iron Age II; the compilation's 40,000 exceeds what ~50-65 ha of walled ground supports); Susa (revived c. 770-750 BCE under Shutruk-Nahhunte II, just outside this window)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -67,8 +67,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Grocock & Wilson eds 1998, Carthage Papers (JRA Supplementary Series 28)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

@@ -1,28 +1,39 @@
-# Historical city population — interactive chart
+# Historical city population — research viewer and dataset
 
-A standalone viewer of estimated populations for the world's largest cities from
-**3000 BCE to 2025 CE**. The UI is plain HTML, CSS and JavaScript - no React, Remotion,
-npm or web server is required.
+A standalone viewer and sourced research dataset for studying inferred population ranges and
+urban densities for a working selection of major cities from **3000 BCE to 2025 CE**. Each city
+is treated as an isolated study on its own evidence; the ten cities shown at each anchor come
+from the researchers' prior understanding of the historical record, and their order at an anchor
+is a presentation convention, not a ranking the dataset establishes. The UI is plain HTML, CSS
+and JavaScript - no React, Remotion, npm or web server is required.
 
 ## Synopsis
 
-- **What it is**: a sourced research dataset of the world's largest cities across 39 anchor
-  years from 3000 BCE to 2025 CE - a top-10 ranking at each anchor (379 ranked estimates
-  across 87 cities), 105 city dossiers, 570 long-form trajectory rows and an 87 x 82
+- **What it is**: a sourced research dataset of inferred population ranges across 39 anchor years
+  from 3000 BCE to 2025 CE - a working ten-city selection at each anchor (379 anchor-range
+  entries across 87 cities), 105 city dossiers, 570 long-form trajectory rows and an 87 x 82
   explained period grid.
-- **How estimates are built**: every ranked figure carries a point estimate, a published
-  range and its primary basis (area x density, text/register, or model), with citations.
-  The 31 anchors across 17 cities that carry an earlier published estimate forward are
-  interpolated by a year-weighted linear fit between the nearest non-carried anchors,
-  rounded to whole thousands and flagged with `~`; rows are re-ranked on the fitted value.
-- **Give-or-take**: each ranked estimate has one coarse `±` margin taken from the larger
-  side of its published range, rounded to the nearest power of ten and capped at half the
-  estimate (a capped value uses one significant figure). The exact published range stays
-  beside it in the datapoint notes and the period grid.
+- **Isolated study**: each dossier follows one city's arc, inferred ranges, area/density
+  evidence, uncertainties and sources on that city's own terms. The ten cities per anchor come
+  from the researchers' prerequisite knowledge of the record; the repository does not claim to
+  establish a definitive top-ten list, and entries are ordered by point estimate at each anchor
+  only so the figures are readable. Where a surveyed urban area exists, its density derivation
+  is recorded beside the population range.
+- **How estimates are built**: every anchor figure carries a point estimate, a published range
+  and its primary basis (area x density, text/register, or model), with citations. The 31 anchors
+  across 17 cities that carry an earlier published estimate forward are interpolated by a
+  year-weighted linear fit between the nearest non-carried anchors, rounded to whole thousands
+  and flagged with `~`; rows are ordered on the fitted value as a presentation convention.
+- **Give-or-take**: each anchor estimate has one coarse `±` margin taken from the larger side of
+  its published range, rounded to the nearest power of ten and capped at half the estimate (a
+  capped value uses one significant figure). The exact published range stays beside it in the
+  datapoint notes and the period grid.
 - **Provenance and sync**: `audit_values.py` is the single source of truth; the builders
-  regenerate the CSVs, notes, grids and dossiers, and `validate_csv.py` gates them. The
-  shared research data matches the video project's research outputs; the standalone viewer
-  omits the video-only `depiction_images`, `spotlight_image` and `spotlight_fact` columns.
+  regenerate the CSVs, notes, grids and dossiers, and `validate_csv.py` gates them. The shared
+  research data matches the video project's research outputs; the standalone viewer omits the
+  video-only `depiction_images`, `spotlight_image` and `spotlight_fact` columns. Technical
+  identifiers such as the `rank_i_*` columns retain their original schema names for compatibility;
+  they index the presentation order described above.
 
 ## View it
 
@@ -78,7 +89,7 @@ the markup, styles and logic are edited directly.
 | `research/cities/*.md` | 105 city dossiers; `INDEX.md` maps display names to filenames |
 | `research/datapoint_XX.md` | 39 anchor-year research notes |
 | `research/city_population_trajectories.csv` | Long-form numeric estimates (`range_low`, `range_high`) |
-| `research/historical_city_population_timeline.csv` | 39 x 62 ranked snapshot table |
+| `research/historical_city_population_timeline.csv` | 39 x 62 anchor snapshot dataset |
 | `audit_values.py`, `audit_refs.py`, `city_arcs.py` | The single source-of-truth spec (values, citations, historical arcs) |
 | `build_audited_csv.py` | Regenerates the timeline, trajectories, notes, grids and dossiers from the spec |
 | `build_by_period.py`, `build_city_notes.py` | Grid and dossier generators called by `build_audited_csv.py` |
@@ -108,11 +119,12 @@ It does not download anything or touch the hand-maintained UI files.
 ## Data notes
 
 - Values are published ranges parsed to their midpoint; a leading `~` means the anchor is an
-  interpolation. Blank cells mean no ranked or interpolated estimate exists for that period.
+  interpolation. Blank cells mean no anchor or interpolated estimate is recorded for that period.
 - The basis is urban agglomeration throughout, but the carrier changes: archaeology and
   registers to 1750, Chandler class-C built-up readings for 1800-1900, UN WUP 2018 File 11a
   administrative agglomerations for 1950, and UN WUP 2025 File 19 DEGURBA footprints for
   2000 and 2025. The 1950/2000 definition breaks are described in the cell notes.
-- Cities that leave the ten have their departure explained in the grid note and in the dossier.
+- Cities outside an anchor's ten-city selection have their absence explained in the grid note
+  and in the dossier.
 - Edit the spec, never the generated CSVs, notes or `assets/data.js`; rerun the builders to
   keep prose and numbers in sync.

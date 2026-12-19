@@ -1,13 +1,13 @@
 # Datapoint 01 — 3000–2801 BCE
 
-**Anchor Year:** 3000 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the leading figure is cross-checked by two independent models, the next six are compilation-derived site-scale estimates
-**Rank 1:** Uruk (Iraq) — 40,000 | **Area / Density:** 4.0 km² / 10,000 per km²
+**Anchor Year:** 3000 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the first-listed estimate is cross-checked by two independent models, the next six are compilation-derived site-scale estimates
+**First-listed estimate:** Uruk (Iraq) — 40,000 | **Area / Density:** 4.0 km² / 10,000 per km²
 **Headline:** Adams' 400 ha x 100-125 persons/ha gives 40,000-50,000 at Early Dynastic I; Sandeford's independent model lands at 59,441.
 **On-screen card:** Uruk's temple estates run on the world's first written accounts, inventing the true city.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Uruk | Iraq | 40,000 | ±10,000 | 40,000–50,000 | 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 |
 | 2 | Kish | Iraq | 20,000 | ±10,000 | 15,000–30,000 | urban extent from the Kish expedition's surface survey (Gibson 1972); the headcount itself still rides on the compilation, since no residential excavation report publishes one |
@@ -17,7 +17,7 @@
 | 6 | Memphis | Egypt | 15,000 | ±8,000 | 10,000–30,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
 | 7 | Shuruppak | Iraq | 15,000 | ±8,000 | 10,000–20,000 | Fara-period archive town, excavated for the OGD in 1902-03 (Heinrich & Andrae 1931); the headcount is still compilation-derived |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Uruk (Iraq) — 40,000**: 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 Sources: Adams 1981, Heartland of Cities (U. Chicago Press) ; https://doi.org/10.1098/rsos.171137 ; https://doi.org/10.1080/00438243.2019.1592018 ; Knott 2016, 'The Middle Babylonian / Kassite Period (ca. 1595-1155 B.C.) in Mesopotamia', Heilbrunn Timeline of Art History, The Metropolitan Museum of Art ; https://doi.org/10.1038/sdata.2016.34
 - **2. Kish (Iraq) — 20,000**: urban extent from the Kish expedition's surface survey (Gibson 1972); the headcount itself still rides on the compilation, since no residential excavation report publishes one Sources: Gibson 1972, The City and Area of Kish (Coconut Grove: Field Research Projects) — the Kish expedition's areal and density argument ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
@@ -32,7 +32,7 @@
 - **Rises / New Entrants**: none
 - **Justified Declines / Exits**: none — no city falls without a dated event in this row
 - **Retroactive Re-estimates / Holds**: Uruk, Umma and Lagash-Girsu are re-scaled once for the whole series with area x 100-125/ha instead of mixing Modelski's 1997 and 2003 tables
-- **Displaced by Top-10 Cap**: Mohenjo-daro (urban only from c. 2600 BCE); Tell Leilan (urban only 2600-2200 BCE, Weiss 1993); Shahr-i Sokhta (urban only from c. 2500 BCE)
+- **Outside the Ten-City Selection**: Mohenjo-daro (urban only from c. 2600 BCE); Tell Leilan (urban only 2600-2200 BCE, Weiss 1993); Shahr-i Sokhta (urban only from c. 2500 BCE)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -58,8 +58,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Schmidt 1931, the Fara (Shuruppak) excavation report, University of Pennsylvania Museum Journal 22:3-4 — Fara III is the site's last (Ur III) stratum, smaller than the Early Dynastic town
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

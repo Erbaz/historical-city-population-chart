@@ -1,13 +1,13 @@
 # Datapoint 26 — 1000–1099 CE
 
 **Anchor Year:** 1000 CE (Proxy: None) | **Confidence:** Low-to-moderate; no medieval city in this row has a headcount, and the Chinese entries are register multiplied by a disputed household size
-**Rank 1:** Kaifeng (China) — 550,000 | **Area / Density:** 30.0 km² / 18,333 per km²
-**Headline:** Kaifeng first tops the series: the Song court made it the eastern capital in 960 CE and fed it by four canal grain routes, which is the mechanism behind the largest city the world had yet registered.
+**First-listed estimate:** Kaifeng (China) — 550,000 | **Area / Density:** 30.0 km² / 18,333 per km²
+**Headline:** Kaifeng first carries the highest inferred estimate in this selection: the Song court made it the eastern capital in 960 CE and fed it by four canal grain routes, which is the mechanism behind a city of unprecedented scale.
 **On-screen card:** Song canal-boats feed Kaifeng while the Khmer kings cut Angkor's reservoirs and the Fatimids wall their new capital at Cairo.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Kaifeng | China | 550,000 | ±100,000 | 400,000–700,000 | Northern Song register city: the Kaifeng fu counts of 260,000-466,000 hu for 1078-79 turn on whether guard households are inside, and Song hu are fiscal registrations rather than resident families (Smith, CHC 5.1). Shiba counts the canal suburbs and the garrison wards and reads a million-class city; the figures here sit between the two readings |
 | 2 | Cordoba | Spain | 300,000 | ±100,000 | 200,000–450,000 | emiral capital from 756 CE; the 10th-century caliphal boom is later (Torres Balbas; Brill 2023) |
@@ -20,7 +20,7 @@
 | 9 | Guangzhou | China | 130,000 | ±70,000 | 60,000–200,000 | no census; 9th-century Arab merchant accounts only |
 | 10 | Angkor | Cambodia | 75,000 | ±10,000 | 50,000–100,000 | LiDAR mound model of the civic-ceremonial core: Klassen et al. 2021 estimate 89,137 for 770-888, 76,796 for 889-1001, 117,288 for 1002-1112, 122,534 for 1113-1180 and 159,852 for 1181-1300 at 14-38 persons/ha; the ~3,000 km2 region around it is agro-urban hinterland at ~1.7/ha and is not counted as the city |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Kaifeng (China) — 550,000**: the Song capital from 960 CE, fed by four canal grain routes and registered at 260,000-466,000 households in 1078-79 Sources: https://brill.com/view/journals/tpao/102/1-3/article-p74_4.xml  (DeBlasi 2016, 'Court and Region in Medieval China: The Case of Tang Bianzhou', T'oung Pao 102 - the post-An Lushan military commission at Bianzhou/Kaifeng, a canal transshipment hub governed through its military commissioners; the article gives no urban headcount) ; Jiu Tang Shu 38 (Zhonghua shuju 1975) - the Tianbao register for Chenliu commandery (Bianzhou): 109,876 households and 577,507 mouths spread across the commandery's counties ; Yuanhe Junxian Tuzhi (Li Jifu, 813-815) - Bianzhou's registered households fall from 82,190 at Kaiyuan to 8,218 at Yuanhe, a fiscal collapse under warlord rule rather than a city that emptied ; https://doi.org/10.3998/mpub.19178  (Shiba 1969, Commerce and Society in Sung China, Michigan - Kaifeng and Hangzhou as true 1-million-class cities once suburbs and garrison wards are counted) ; https://doi.org/10.1163/ej.9781905246526.i-676.11  (Hartwell, 'Demographic, Political, and Social Transformations of China, 750-1550', reprinted in Chinese Economic History up to 1949, Brill 2008 - the 1126-42 Jin displacement and why northern Jin registers overstate surviving urban population) ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1017/chol9780521812481.002  (P.J. Smith, 'Introduction: the Sung Dynasty and Its Precursors, 907-1279', Cambridge History of China 5.1, 2009 - Song hu are fiscal registrations, not households, so register totals cannot be multiplied blindly) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Cordoba (Spain) — 300,000**: the caliphate proclaimed in 929 CE, Madinat al-Zahra from 936 CE and the court, factory and guard corps they carried into the city Sources: Torres Balbas 1971, Ciudades hispanomusulmanas (Madrid), ISBN 9788474720624 ; A Companion to Late Antique and Medieval Islamic Cordoba (Brill 2023), ISBN 9789004524156
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Kaifeng (the Song eastern capital from 960 CE, fed by the Bian, Jin, Cai and Guang canals); Cairo (the Fatimid walled city of 969 CE, counted together with Fustat from this anchor)
-- **Justified Declines / Exits**: Chang'an gone: sacked by Huang Chao in 880-881 CE, its walls dismantled and its people moved to Luoyang in 904 CE, and never rebuilt as a capital under the Five Dynasties (Xiong 2000); Fustat absorbed: the Fatimid walled Cairo of 969 CE took Egypt's court, garrison and administration, so the two are counted as one conurbation from this anchor (Creswell 1932-60); Luoyang continues below the cut-off here: the Song made Kaifeng the capital in 960 CE and left Luoyang a secondary Western Capital without its Tang granary administration (Bielenstein 1947); Rome continues below the cut-off here: the city of the papal aristocracy stayed at 20,000-30,000, below every figure in this row (Wickham 2005); Baghdad 320,000 -> 200,000: the Buyid brother-wars of the 970s and 980s, the destruction of the caliphal palaces and the salinisation of the Sawad grain lands cut the city back (Kennedy 2004; Morgan 1986).
+- **Justified Declines / Exits**: Chang'an gone: sacked by Huang Chao in 880-881 CE, its walls dismantled and its people moved to Luoyang in 904 CE, and never rebuilt as a capital under the Five Dynasties (Xiong 2000); Fustat absorbed: the Fatimid walled Cairo of 969 CE took Egypt's court, garrison and administration, so the two are counted as one conurbation from this anchor (Creswell 1932-60); Luoyang continues outside the ten-city selection here: the Song made Kaifeng the capital in 960 CE and left Luoyang a secondary Western Capital without its Tang granary administration (Bielenstein 1947); Rome continues outside the ten-city selection here: the city of the papal aristocracy stayed at 20,000-30,000, below every figure in this row (Wickham 2005); Baghdad 320,000 -> 200,000: the Buyid brother-wars of the 970s and 980s, the destruction of the caliphal palaces and the salinisation of the Sawad grain lands cut the city back (Kennedy 2004; Morgan 1986).
 - **Retroactive Re-estimates / Holds**: Cordoba 80,000 -> 300,000 between the emiral and the caliphal city, the only European entry above 200,000 in this row; Constantinople 130,000 -> 250,000 on the 9th- and 10th-century Macedonian recovery; Kannauj at 180,000 while the Pratihara state still held Kanauj against the Palas; Guangzhou held near 130,000 as the southern port of the Song tribute and shipbuilding system
-- **Displaced by Top-10 Cap**: Merv and Nishapur (Samanid Khurasan, described by the geographers but never counted); Fez, the Idrisid twin towns under the Kalbids; Aleppo; Rayy; Ghazni; Anhilwara Patan
+- **Outside the Ten-City Selection**: Merv and Nishapur (Samanid Khurasan, described by the geographers but never counted); Fez, the Idrisid twin towns under the Kalbids; Aleppo; Rayy; Ghazni; Anhilwara Patan
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -80,8 +80,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1073/pnas.1306539110  (Evans et al. 2013, 'Uncovering archaeological landscapes at Angkor using lidar', PNAS)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

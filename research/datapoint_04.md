@@ -1,13 +1,13 @@
 # Datapoint 04 — 2300–2001 BCE
 
 **Anchor Year:** 2300 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Akkad's site is unidentifiable, so its figure is capital-scale inference only
-**Rank 1:** Uruk (Iraq) — 54,000 | **Area / Density:** 6.0 km² / 9,000 per km²
-**Headline:** Tell Brak (Nagar) and Tell Leilan both continue in the Khabur but fall outside the table here.
+**First-listed estimate:** Uruk (Iraq) — 54,000 | **Area / Density:** 6.0 km² / 9,000 per km²
+**Headline:** Tell Brak (Nagar) and Tell Leilan both continue in the Khabur but fall outside the ten-city selection here.
 **On-screen card:** Sargon of Akkad conquers Sumer and founds the first empire, with Akkad as its capital.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Uruk | Iraq | ~54,000 | ±10,000 | ~44,000–75,000 (published 50,000–100,000) | 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 |
 | 2 | Lagash-Girsu | Iraq | 50,000 | ±10,000 | 40,000–60,000 | Telloh mound plus lower town; no site-specific population study, so capped below the compilation |
@@ -20,7 +20,7 @@
 | 9 | Mari | Syria | ~23,000 | ±10,000 | ~15,000–30,000 (published 15,000–35,000) | 100-150 ha walled town plus lower town (Margueron 2004) |
 | 10 | Shahr-i Sokhta | Iran | 20,000 | ±10,000 | 15,000–30,000 | Period II-III occupation and the graveyard excavation report (Sajjadi et al. 2003); no residential density calibration published |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Uruk (Iraq) — ~54,000**: 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441 Linear interpolation between the dated anchors 2800 BCE and 2000 BCE, not a source estimate; published range at this anchor was 50,000–100,000; original basis: 400 ha x 100-125/ha (Adams 1981); Sandeford's independent model gives 59,441. Sources: Adams 1981, Heartland of Cities (U. Chicago Press) ; https://doi.org/10.1098/rsos.171137 ; https://doi.org/10.1080/00438243.2019.1592018 ; Knott 2016, 'The Middle Babylonian / Kassite Period (ca. 1595-1155 B.C.) in Mesopotamia', Heilbrunn Timeline of Art History, The Metropolitan Museum of Art ; https://doi.org/10.1038/sdata.2016.34
 - **2. Lagash-Girsu (Iraq) — 50,000**: Telloh mound plus lower town; no site-specific population study, so capped below the compilation Sources: Penn Lagash Archaeological Project; Hritz 2021, Umma-Lagash border conflict ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Akkad (Sargon's capital, c. 2340-2154 BCE); Shahr-i Sokhta at its Period II-III maximum
-- **Justified Declines / Exits**: Umma 30,000 -> 25,000 after Lagash's victory under Lugalanda (Stele of the Vultures, c. 2400 BCE); Shuruppak falls out of the table here: the Ur III level at Fara is the site's last stratum, considerably smaller than the Early Dynastic town and ending with the dynasty's catastrophic fall c. 2004 BCE (Schmidt 1931).
+- **Justified Declines / Exits**: Umma 30,000 -> 25,000 after Lagash's victory under Lugalanda (Stele of the Vultures, c. 2400 BCE); Shuruppak falls outside the ten-city selection here: the Ur III level at Fara is the site's last stratum, considerably smaller than the Early Dynastic town and ending with the dynasty's catastrophic fall c. 2004 BCE (Schmidt 1931).
 - **Retroactive Re-estimates / Holds**: Lagash-Girsu 40,000 -> 50,000 during the Early Dynastic III temple-building boom
-- **Displaced by Top-10 Cap**: Tell Brak (still a Mitanni administrative town, below the cut-off); Tell Leilan 15,000; Nippur (the Ekur keeps its charter under Akkad and Ur III patronage, but no surveyed residential estimate exists for the town)
+- **Outside the Ten-City Selection**: Tell Brak (still a Mitanni administrative town, outside the ten-city selection); Tell Leilan 15,000; Nippur (the Ekur keeps its charter under Akkad and Ur III patronage, but no surveyed residential estimate exists for the town)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -66,8 +66,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.2307/4300639  (Sajjadi, Foruzanfar, Shirazi & Baghestani 2003, 'Excavations at Shahr-i Sokhta. First Preliminary Report on the Excavations of the Graveyard, 1997-2000', Iran 41:21)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

@@ -2,12 +2,12 @@
 
 **Anchors** 10 of 39, 1000 CE to 1850 CE
 **Peak band** 400,000-600,000 at 1850 CE
-**Largest at** 1300 CE, 1400 CE
+**Highest inferred estimate in selection at** 1300 CE, 1400 CE
 **How the estimate is made** Southern Song Lin'an fu: register households multiplied by an assumed family size, with Gernet reading the literati descriptions up to 1.5 million and the modern consensus treating those as topoi. The bands here keep the register-based reading and the suburban doubt visible
 
 ## The arc
 
-Hangzhou enters the series as Lin'an, the Southern Song capital after 1138, and leaves it as the Qing delta's textile and canal market. Gernet's study of the household registers is the reason the city is placed at all: Lin'an's counted households, multiplied by a plausible family size and corrected for the soldiers and the imperial clan, give something near a million inside the wall and the suburban belt, which made it the largest city in the world at the anchor 1200. The Mongol takeover in 1276 did not destroy it - Marco Polo's extravagant count belongs to that decade - but Hangzhou lost the court, and with it the fiscal and grain apparatus that had fed the city. Under the Ming and Qing it recovers as the delta's silk-finishing and canal entrepot, which is why the series holds it in the 300,000-550,000 range from 1400 to 1850 rather than following the older million claims. The real break is the Taiping occupation of 1860-64: the Qing reconquest found the ward registers empty, and the steamship round the delta took the canal trade to Shanghai, so the city is still below the cut-off in 1900 and never returns.
+Hangzhou enters the series as Lin'an, the Southern Song capital after 1138, and leaves it as the Qing delta's textile and canal market. Gernet's study of the household registers is the reason the city is placed at all: Lin'an's counted households, multiplied by a plausible family size and corrected for the soldiers and the imperial clan, give something near a million inside the wall and the suburban belt, which made it one of the largest cities in the world at the 1200 anchor. The Mongol takeover in 1276 did not destroy it - Marco Polo's extravagant count belongs to that decade - but Hangzhou lost the court, and with it the fiscal and grain apparatus that had fed the city. Under the Ming and Qing it recovers as the delta's silk-finishing and canal entrepot, which is why the series holds it in the 300,000-550,000 range from 1400 to 1850 rather than following the older million claims. The real break is the Taiping occupation of 1860-64: the Qing reconquest found the ward registers empty, and the steamship round the delta took the canal trade to Shanghai, so the city is still outside the ten-city selection in 1900 and never returns.
 
 ## Anchor by anchor
 

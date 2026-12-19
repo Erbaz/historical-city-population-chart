@@ -9,7 +9,7 @@ Caere, modern Cerveteri, is one of the great Etruscan cities - the bandit-hill n
 
 ## Columns without a figure
 
-- **600 BCE** - Still no estimate at this anchor. Cerveteri 20,000 (displaced by the table's cut-off).
+- **600 BCE** - Still no estimate at this anchor. Cerveteri 20,000 (outside the ten-city selection).
 - **400 BCE** - Still no estimate at this anchor. Cerveteri is listed in this row without a published figure.
 
 ## Named in the anchor notes (1)

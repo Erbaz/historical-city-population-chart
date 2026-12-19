@@ -3,7 +3,8 @@
 Every city that carries data in the spec - those with an anchor figure and those surveyed only in the
 notes around the figures - gets a file with the same five parts:
 
-  * the ledger line: country, anchor span, peak band, and the anchors where the city led the record
+  * the ledger line: country, anchor span, peak band, and the anchors where the city carries the
+    highest inferred estimate in the ten-city selection
   * the arc: a written historical narrative from city_arcs.ARCS
   * the anchor-by-anchor record, one line per column that carries a figure, whose evidence prose is
     taken verbatim from build_by_period.city_cells(), i.e. from the explained grid itself; consecutive
@@ -56,7 +57,7 @@ def unranked_as(city):
 
 
 def stats(city, cells):
-    """Span, peak, leading anchors and gaps, from the same cells the grid publishes."""
+    """Span, peak, first-listed anchors and gaps, from the same cells the grid publishes."""
     anchors = [(DP[j], v) for j, (v, _) in enumerate(cells)
                if v and (not v.startswith("~") or city in RANKED[DP[j]["dp"]])]
     ranked = [(spec, v) for spec, v in anchors if city in RANKED[spec["dp"]]]
@@ -84,7 +85,7 @@ def ledger(city, st):
              + (f"; {st['proxy']} further dated figures" if st["proxy"] else ""),
              f"**Peak band** {COMMA(st['low'])}-{COMMA(st['high'])} at {st['peak']}"]
     if st["rank1"]:
-        lines.append("**Largest at** " + ", ".join(st["rank1"]))
+        lines.append("**Highest inferred estimate in selection at** " + ", ".join(st["rank1"]))
     return lines
 
 
@@ -210,18 +211,18 @@ def index(rows):
            "One file per city in `audit_values.py`: the arc, the anchor-by-anchor record, the"
            " columns without a figure and why, and the sources. Written by `build_city_notes.py`, so the"
            " figures and prose are the ones in the CSV, not a paraphrase of them.", "",
-           "## Cities with an anchor figure", "",
+           "## Cities with an anchor estimate", "",
            "| city | country | anchors | span | peak band |", "| :-- | :-- | --: |"
            " :-- | :-- |"]
     for city, st in ranked:
         out.append(f"| [{city}]({slug(city)}.md) | {country_name(city)} | {len(st['ranked'])} "
                    f"| {st['first']} - {st['last']} | {COMMA(st['low'])}-{COMMA(st['high'])} at"
                    f" {st['peak']} |")
-    out += ["", "## Surveyed without an anchor figure", ""]
+    out += ["", "## Surveyed without an anchor estimate", ""]
     for city, st in rest:
         mentions = len(unranked_as(city))
         how = (f"named in the anchor notes at {mentions} anchor{'s' if mentions != 1 else ''}" if mentions else
-               "kept in the reference material only, with no anchor figure to place")
+               "kept in the reference material only, with no anchor estimate to place")
         out.append(f"- [{city}]({slug(city)}.md) ({country_name(city)}) - {how}; the dossier says what"
                    " the sources do and do not establish")
     out += ["", "Datapoint notes: `research/datapoint_XX.md`. Grids: the CSVs beside this"

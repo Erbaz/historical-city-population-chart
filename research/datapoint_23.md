@@ -1,13 +1,13 @@
 # Datapoint 23 — 700–799 CE
 
 **Anchor Year:** 700 CE (Proxy: None) | **Confidence:** Low-to-moderate; Tang and Islamic entries rest on registers and excavation, Mesoamerican ones on LiDAR scaling
-**Rank 1:** Chang'an (China) — 600,000 | **Area / Density:** 84.0 km² / 7,143 per km²
+**First-listed estimate:** Chang'an (China) — 600,000 | **Area / Density:** 84.0 km² / 7,143 per km²
 **Headline:** Constantinople's 70,000 replaces the old frozen 400,000 and follows the archaeological contraction consensus.
 **On-screen card:** Tang Chang'an becomes the world's greatest city as the Umayyads install themselves at Fustat.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Chang'an | China | 600,000 | ±300,000 | 500,000–1,000,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
 | 2 | Luoyang | China | 400,000 | ±100,000 | 300,000–500,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
@@ -20,7 +20,7 @@
 | 9 | Rome | Italy | 50,000 | ±10,000 | 30,000–80,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 10 | Guangzhou | China | 50,000 | ±30,000 | 30,000–100,000 | no census; 9th-century Arab merchant accounts only |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Chang'an (China) — 600,000**: the High Tang capital: ~1,900,000 people were registered in Jingzhao fu in 742, with 800,000-1,000,000 in the city and its suburbs Sources: Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; Xiong 2000, Sui-Tang Chang'an (CNI / U. Michigan), ISBN 9780892641376 ; Nylan, Bailey & Poo eds 2015, Chang'an 26 BCE (U. Washington Press), ISBN 9780295994055 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Luoyang (China) — 400,000**: ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) Sources: Bielenstein 1976, Lo-yang in Later Han Times, BMFEA 48 ; Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Fustat (the first Muslim capital of Egypt, after 641 CE); Guangzhou (maritime trade quarter under the Tang)
 - **Justified Declines / Exits**: Ctesiphon absent: conquered in 637 CE and eclipsed by Baghdad's foundation in 762 CE - the old file carried it at 250,000 through 900 CE; Alexandria 170,000 -> 110,000 once the Arab administration moved Egypt's capital to Fustat (641 CE); Constantinople 220,000 -> 70,000 (plague, the 715-716 and 717-718 sieges, loss of the African dole); Antioch 100,000 -> 60,000 as a provincial town of the caliphate after the 637/638 CE conquest, with the Abbasid frontier reorganisation in northern Syria drawing off what was left; Teotihuacan gone: below 10,000 by c. 700 CE after the terminal burnings.
 - **Retroactive Re-estimates / Holds**: Chang'an 300,000 -> 600,000 across the High Tang; Luoyang held at 400,000 as the Tang eastern capital
-- **Displaced by Top-10 Cap**: Kha'kh/Baghdad not yet founded; Medina; Damascus (Umayyad capital, no register)
+- **Outside the Ten-City Selection**: Kha'kh/Baghdad not yet founded; Medina; Damascus (Umayyad capital, no register)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -76,8 +76,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Skinner ed. 1977, The City in Late Imperial China (Stanford UP)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

@@ -6,7 +6,7 @@
 
 ## The arc
 
-Nineveh is old as a settlement and young as a metropolis. For most of the second millennium it was the northern temple city of Ishtar, briefly overshadowed when Tukulti-Ninurta I built Kar-Tukulti-Ninurta upstream in the 13th century BCE. Sennacherib made it the Assyrian capital from 705 BCE, enclosing about 750 hectares behind a twelve-kilometre circuit with aqueducts and the garden at Khorsabad, and it became the largest city of its age. That is also why it ends abruptly: in 612 BCE a Median-Babylonian army took and burned it, and the Assyrian state stopped existing.
+Nineveh is old as a settlement and young as a metropolis. For most of the second millennium it was the northern temple city of Ishtar, briefly overshadowed when Tukulti-Ninurta I built Kar-Tukulti-Ninurta upstream in the 13th century BCE. Sennacherib made it the Assyrian capital from 705 BCE, enclosing about 750 hectares behind a twelve-kilometre circuit with aqueducts and the garden at Khorsabad, and it became one of the largest cities of its age. That is also why it ends abruptly: in 612 BCE a Median-Babylonian army took and burned it, and the Assyrian state stopped existing.
 
 ## Anchor by anchor
 

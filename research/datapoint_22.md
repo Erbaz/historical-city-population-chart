@@ -1,13 +1,13 @@
 # Datapoint 22 — 600–699 CE
 
 **Anchor Year:** 600 CE (Proxy: 605 CE for Sui Luoyang; 589 CE for Jiankang's destruction; 606 CE for Harsha's accession at Kannauj) | **Confidence:** Low-to-moderate; several Chinese estimates are rounded, Teotihuacan's terminal value is a modelled collapse range
-**Rank 1:** Luoyang (China) — 400,000 | **Area / Density:** Not established for Luoyang at this anchor: the Sui Eastern Capital's walled area has no single published survey figure km² / not established per km²
+**First-listed estimate:** Luoyang (China) — 400,000 | **Area / Density:** Not established for Luoyang at this anchor: the Sui Eastern Capital's walled area has no single published survey figure km² / not established per km²
 **Headline:** Constantinople is no longer frozen at 400,000: the 7th-century evidence shows real contraction to 150,000-300,000.
 **On-screen card:** The Sui sack Jiankang in 589 CE and rebuild China around the Grand Canal; Teotihuacan's era is over.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Luoyang | China | 400,000 | ±100,000 | 300,000–500,000 | ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976) |
 | 2 | Ctesiphon | Iraq | 300,000 | ±100,000 | 100,000–400,000 | royal residence core ~540 ha; the al-Mada'in conurbation exceeded 1,500 ha (Adams 1965) |
@@ -20,7 +20,7 @@
 | 9 | Rome | Italy | 50,000 | ±30,000 | 30,000–100,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 10 | Teotihuacan | Mexico | 35,000 | ±10,000 | 20,000–40,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Luoyang (China) — 400,000**: Sui Yangdi's Eastern Capital (from 605 CE), filled by forced resettlement from the south and the canal network Sources: Bielenstein 1976, Lo-yang in Later Han Times, BMFEA 48 ; Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Ctesiphon (Iraq) — 300,000**: the Sasanian royal residence at its greatest extent just before the 637 CE Arab conquest Sources: Adams 1965, Land Behind Baghdad (U. Chicago Press), ISBN 9780226004259 ; https://doi.org/10.1038/sdata.2016.34
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Tikal (Late Classic Maya peak, 600-800 CE); Kannauj (Harsha's capital, 606-647 CE)
-- **Justified Declines / Exits**: Jiankang exits: the Sui razed the southern capital in 589 CE, reducing it to a garrison town; Constantinople 480,000 -> 220,000 (plague 541-542, the Persian wars, the loss of the Egyptian dole in 619/641 CE); Antioch 150,000 -> 100,000 (the 540 and 611 CE sacks, the 637 CE conquest); Teotihuacan 100,000 -> 35,000 across the burning of its administrative core; Rome 100,000 -> 50,000 under Lombard pressure and the shrinking papal estate; Pataliputra exits: Xuanzang in 637 CE recorded about 1,000 houses inside the ruins of the Mauryan walls; Carthage survives until 698 CE but falls below the cut-off under Vandal and Byzantine rule.
+- **Justified Declines / Exits**: Jiankang exits: the Sui razed the southern capital in 589 CE, reducing it to a garrison town; Constantinople 480,000 -> 220,000 (plague 541-542, the Persian wars, the loss of the Egyptian dole in 619/641 CE); Antioch 150,000 -> 100,000 (the 540 and 611 CE sacks, the 637 CE conquest); Teotihuacan 100,000 -> 35,000 across the burning of its administrative core; Rome 100,000 -> 50,000 under Lombard pressure and the shrinking papal estate; Pataliputra exits: Xuanzang in 637 CE recorded about 1,000 houses inside the ruins of the Mauryan walls; Carthage survives until 698 CE but falls outside the ten-city selection under Vandal and Byzantine rule.
 - **Retroactive Re-estimates / Holds**: Chang'an 150,000 -> 300,000 on the Sui-Tang refoundation; Luoyang's 400,000 is a new Sui figure, not a carry-forward
-- **Displaced by Top-10 Cap**: none
+- **Outside the Ten-City Selection**: none
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -77,8 +77,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1017/S0956536118000573
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

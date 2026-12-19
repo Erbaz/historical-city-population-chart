@@ -1,13 +1,13 @@
 # Datapoint 09 — 1200–1001 BCE
 
 **Anchor Year:** 1200 BCE (Proxy: 1046 BCE for Anyang's fall; 1190 BCE for Hattusa's destruction) | **Confidence:** Low-to-moderate; Anyang and Pi-Ramses are both highly uncertain, and Hattusa is destroyed within this window
-**Rank 1:** Thebes (Egypt) — 55,000 | **Area / Density:** Not established for Thebes at this anchor: no surveyed residential area for the Waset temple city km² / not established per km²
+**First-listed estimate:** Thebes (Egypt) — 55,000 | **Area / Density:** Not established for Thebes at this anchor: no surveyed residential area for the Waset temple city km² / not established per km²
 **Headline:** Pi-Ramses 160,000 was a compilation figure; the Qantir magnetometry supports 30,000-70,000.
 **On-screen card:** Egypt's court moves to the delta at Pi-Ramses as the eastern Mediterranean starts to unravel.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Thebes | Egypt | ~55,000 | ±10,000 | ~40,000–70,000 (published 50,000–80,000) | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
 | 2 | Anyang | China | 50,000 | ±30,000 | 50,000–150,000 | core network ~3,000 ha, but as scattered lineage and workshop clusters rather than a solid grid |
@@ -20,7 +20,7 @@
 | 9 | Hattusa | Turkey | 15,000 | ±8,000 | 10,000–20,000 | ~180 ha, but much of it temples, granaries and open ground (Seeher 2011: 2,300-20,000) |
 | 10 | San Lorenzo | Mexico | 15,000 | ±8,000 | 10,000–20,000 | San Lorenzo Tenochtitlan at its Formative apogee: the excavated terraced platform complex and its lower town, sized by house-count models over the surveyed occupation (Hirth & Cyphers 2020). The depopulation of the heartland belongs to the following phase, not to these cells |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Thebes (Egypt) — ~55,000**: no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) Linear interpolation between the dated anchors 1400 BCE and 1000 BCE, not a source estimate; published range at this anchor was 50,000–80,000; original basis: no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method). Sources: Kemp 2006, Ancient Egypt: Anatomy of a Civilisation (Routledge) ; Hassan 1993, 'Population', in Dawn of Civilization (U. Chicago Press) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Anyang (China) — 50,000**: Yinxu's ~3,000 ha is a scattered network of lineage and workshop clusters; 50,000 is the conservative floor, well below the 100,000-200,000 that naive area scaling would produce Sources: Liu & Chen 2012, The Archaeology of China (CUP) ; Xu & Wolpert eds 1996, Winnability and War / 'The City of Anyang' ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Pi-Ramses (Ramesside capital from c. 1270 BCE); San Lorenzo (Olmec, final occupation)
 - **Justified Declines / Exits**: Babylon 40,000 -> 50,000 under the early Kassite building programme (Kurigalzu); Knossos destroyed c. 1380-1200 BCE and no longer qualifies; Zhengzhou declined after c. 1400 BCE in favour of Anyang; Nineveh exits: Tukulti-Ninurta I (1243-1207 BCE) moved the royal residence to Kar-Tukulti-Ninurta, leaving Nineveh a temple quarter below this line.
 - **Retroactive Re-estimates / Holds**: Hattusa held at 15,000 at the 1200 BCE anchor; the city is burnt and abandoned c. 1190-1180 BCE, so it is absent from every later row; Uruk held at 25,000 and Nippur at 20,000 on continuing Kassite royal inscriptions at both sanctuaries; Anyang's end (Zhou conquest, c. 1046 BCE) falls just outside this window, so this is its last appearance
-- **Displaced by Top-10 Cap**: none
+- **Outside the Ten-City Selection**: none
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -70,8 +70,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Hirth & Cyphers 2020, Olmec Lithic Economy at San Lorenzo (University Press of Colorado), https://doi.org/10.5876/978164642575
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

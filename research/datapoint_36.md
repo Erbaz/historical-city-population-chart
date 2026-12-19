@@ -1,13 +1,13 @@
 # Datapoint 36 — 1900–1949 CE
 
 **Anchor Year:** 1900 CE (Proxy: None) | **Confidence:** High for Britain and the United States, moderate-to-high for continental Europe and Japan, low for the Ottoman case, whose 1900s counts are register-based
-**Rank 1:** London (UK) — 4,536,000 | **Area / Density:** Not established: the 1901 Administrative County is a political boundary and Chandler's class-C figure is a built-up reading, and no survey of 1900 publishes the conurbation's area, so no density is derived km² / not established per km²
-**Headline:** The 1890s make London and New York the twin capitals of a world trade in grain, cotton and capital, while the Meiji and Tanzimat states rebuild Tokyo and Istanbul as industrial capitals. Beijing, Guangzhou and Suzhou drop out of the table for the first time since the fourteenth century.
-**On-screen card:** For the first time the largest cities are counted by their own governments, and seven of them are Western.
+**First-listed estimate:** London (UK) — 4,536,000 | **Area / Density:** Not established: the 1901 Administrative County is a political boundary and Chandler's class-C figure is a built-up reading, and no survey of 1900 publishes the conurbation's area, so no density is derived km² / not established per km²
+**Headline:** The 1890s make London and New York the twin capitals of a world trade in grain, cotton and capital, while the Meiji and Tanzimat states rebuild Tokyo and Istanbul as industrial capitals. Beijing, Guangzhou and Suzhou drop out of the ten-city selection for the first time since the fourteenth century.
+**On-screen card:** For the first time most cities at this anchor are counted by their own governments, and seven of them are Western.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | London | UK | 4,536,000 | ±100,000 | 4,241,000–4,537,000 | the 1901 census print of 4,536,541 for the Administrative County of London, against Chandler's class-C conurbation figure of 4,241,000 for 1900; the true built-up county was larger than either, which is why the term conurbation was coined for it in 1889 CE |
 | 2 | New York | USA | 3,437,000 | ±1,000,000 | 3,437,000–4,242,000 | the Twelfth Census print of 3,437,202 for the city as consolidated in 1898 CE, five boroughs retro-applied, against Chandler's class-C 4,242,000 which reaches into New Jersey; the band shows exactly how far an agglomeration definition moves the order |
@@ -20,7 +20,7 @@
 | 9 | Manchester | UK | 1,435,000 | ±100,000 | 1,350,000–1,550,000 | Chandler's class-C 1,435,000 for 1900 for the cotton conurbation, which counts Salford, Stretford and the mill towns as one urban area; the county-borough enumeration was a fraction of it, and the UN prints the same ground as Greater Manchester |
 | 10 | Osaka | Japan | 1,100,000 | ±100,000 | 970,000–1,300,000 | Chandler's class-C 970,000 for 1900 for the city, with the returns of the cotton-spinning, shipping and flour mills of the 1890s supplying the upper reading; by 1925 CE he gives 2,219,000 for the same ground |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. London (UK) — 4,536,000**: the electric tube railways of the 1890s, the County of London created in 1889 CE, and the suburban tram belt that took the working population out of the enumerators' old parishes Sources: Census of England and Wales, 1901: Summary Tables. Area, Houses and Population (Census Office, HMSO), full text https://archive.org/download/cu31924030462117/ - prints 4,536,541 for 'the Administrative County of London (including the City of London)', a county figure, not a built-up one ; Chandler 1987 as transcribed in Reba, Reitsma & Seto 2016, table 'Chandler Population Data' (figshare https://doi.org/10.6084/m9.figshare.2059494, file chandlerV2.csv at https://ndownloader.figshare.com/files/5407640, fetched 2026-12-11). Chandler's own definition, quoted in the paper: 'an urban area including suburbs lying outside of the municipal area, and omitting farmland lying within the municipality' ; UN Demographic Yearbook 1955, cities of 100,000 or more (class A: city proper as each country defines it), full text https://archive.org/download/united-nations-demographic-yearbook_1955/ - shown here to prove why it cannot be substituted for an agglomeration series ; https://doi.org/10.1038/sdata.2016.34
 - **2. New York (USA) — 3,437,000**: the borough consolidation of 1898 CE, the Ellis Island immigration of eight million people before 1920 CE, and the skyline of steel frames finished after 1900 Sources: US Census Office, Bulletin 38 of the Twelfth Census: Population of New York by Counties and Minor Civil Divisions (1901), https://www2.census.gov/library/publications/decennial/1900/bulletins/demographic/38-population-ny.pdf - p.19 prints 696,115 (1850) and 3,437,202 (1900) for the city as consolidated in 1898, i.e. the five-borough area retro-applied to both dates ; Chandler 1987 as transcribed in Reba, Reitsma & Seto 2016, table 'Chandler Population Data' (figshare https://doi.org/10.6084/m9.figshare.2059494, file chandlerV2.csv at https://ndownloader.figshare.com/files/5407640, fetched 2026-12-11). Chandler's own definition, quoted in the paper: 'an urban area including suburbs lying outside of the municipal area, and omitting farmland lying within the municipality' ; UN Demographic Yearbook 1955, cities of 100,000 or more (class A: city proper as each country defines it), full text https://archive.org/download/united-nations-demographic-yearbook_1955/ - shown here to prove why it cannot be substituted for an agglomeration series ; https://doi.org/10.1038/sdata.2016.34
@@ -35,14 +35,14 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Chicago, Vienna and Manchester enter on their first conurbation counts; Osaka returns to the table as the Meiji mill age begins
+- **Rises / New Entrants**: Chicago, Vienna and Manchester enter on their first conurbation counts; Osaka returns to the ten-city selection as the Meiji mill age begins
 - **Justified Declines / Exits**: Tokyo 780,000 -> 1,497,000 and then 5,300,000 by 1925: the Great Kanto earthquake of 1 September 1923 CE killed tens of thousands and the reconstruction moved the city's centre down the prefecture; Berlin 450,000 -> 2,707,000 on the 1920 CE Greater Berlin law, which merged the surrounding towns, estates and rural districts into one city.
-- **Retroactive Re-estimates / Holds**: Paris 1,400,000 -> 3,330,000 on the suburban communes inside the class-C boundary and the immigration of the Belle Epoque; London 2,362,000 -> 4,536,000 on the tube-served county belt, the largest counted city in the world until New York passed it on area rather than on people; Saint Petersburg 502,000 -> 1,439,000 through the 1905 and 1917 CE revolutions, the renaming to Petrograd in 1914 CE and the transfer of the capital to Moscow in 1918 CE, which removed the government's half of the city's growth
-- **Displaced by Top-10 Cap**: Philadelphia about 1,418,000 in the same series, a whisker below the cut-off; Cairo below the cut-off again in 1900: the British occupation after 1882 CE and the cotton boom of 1914-18 CE moved Egypt's trade and its growth to Alexandria, and no Egyptian census of the capital's built-up area is held here; Moscow 1,120,000 before it became the Soviet capital, and 1,764,000 by 1925 CE; Calcutta 1,085,000 and Bombay 780,000, the two presidency ports of British India; Mexico City 368,000 under the Porfiriato, the largest city of Latin America; Shanghai at 585,000 in 1850 rising past a million by the 1900s, soon to displace Canton
+- **Retroactive Re-estimates / Holds**: Paris 1,400,000 -> 3,330,000 on the suburban communes inside the class-C boundary and the immigration of the Belle Epoque; London 2,362,000 -> 4,536,000 on the tube-served county belt, among the largest counted cities in the world until New York passed it on area rather than on people; Saint Petersburg 502,000 -> 1,439,000 through the 1905 and 1917 CE revolutions, the renaming to Petrograd in 1914 CE and the transfer of the capital to Moscow in 1918 CE, which removed the government's half of the city's growth
+- **Outside the Ten-City Selection**: Philadelphia about 1,418,000 in the same series, a whisker outside the ten-city selection; Cairo outside the ten-city selection again in 1900: the British occupation after 1882 CE and the cotton boom of 1914-18 CE moved Egypt's trade and its growth to Alexandria, and no Egyptian census of the capital's built-up area is held here; Moscow 1,120,000 before it became the Soviet capital, and 1,764,000 by 1925 CE; Calcutta 1,085,000 and Bombay 780,000, the two presidency ports of British India; Mexico City 368,000 under the Porfiriato, among the largest cities of Latin America; Shanghai at 585,000 in 1850 rising past a million by the 1900s, soon to pass Canton
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-The first anchor in which printed national enumerations exist for most of the table: Britain's 1901 census print for the Administrative County and the US Twelfth-Census print for the 1898-consolidated New York. Chandler's class-C conurbation figures remain the frame everywhere else, and no Russian, German, Austrian or French print of the agglomeration is held here; the definition is still the built-up area rather than the UN's DEGURBA agglomerations of the last two anchors. The list is European and North American here partly because those are the states that counted.
+The first anchor in which printed national enumerations exist for most of the ten-city selection: Britain's 1901 census print for the Administrative County and the US Twelfth-Census print for the 1898-consolidated New York. Chandler's class-C conurbation figures remain the frame everywhere else, and no Russian, German, Austrian or French print of the agglomeration is held here; the definition is still the built-up area rather than the UN's DEGURBA agglomerations of the last two anchors. The list is European and North American here partly because those are the states that counted.
 
 ## Sources
 
@@ -59,8 +59,8 @@ The first anchor in which printed national enumerations exist for most of the ta
 - de Vries 1984, European Urbanization 1500-1800 (Methuen), ISBN 0416362907
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

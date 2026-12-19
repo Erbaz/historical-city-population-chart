@@ -6,15 +6,15 @@
 
 ## The arc
 
-Moscow enters this series late and only once, because the thing that made it big is twentieth-century and administrative. The medieval city behind the Kremlin walls and the Kitay-gorod, the customs line of 1592 and the White City wall of 1593, kept the residence of the grand princes well below the cut-off while Novgorod, Pskov and the Volga towns traded; Chandler's 1,120,000 for 1900 is the last imperial figure. Then the state moved the capital back from Petrograd in March 1918, the First Five Year Plan put factories outside the old walls, the metro opened in 1935, and the passport and collective-farm system locked the commuter villages just outside while directing growth into the city. Moscow is carried at 1950 with the UN's 5,356,000 agglomeration - Chandler's 5,100,000 agrees - and leaves the table at 2000 when the 1991 collapse of the Soviet administrative machine removed the direction of its industry and Russia's population fell through the 1990s.
+Moscow enters this series late and only once, because the thing that made it big is twentieth-century and administrative. The medieval city behind the Kremlin walls and the Kitay-gorod, the customs line of 1592 and the White City wall of 1593, kept the residence of the grand princes well outside the ten-city selection while Novgorod, Pskov and the Volga towns traded; Chandler's 1,120,000 for 1900 is the last imperial figure. Then the state moved the capital back from Petrograd in March 1918, the First Five Year Plan put factories outside the old walls, the metro opened in 1935, and the passport and collective-farm system locked the commuter villages just outside while directing growth into the city. Moscow is carried at 1950 with the UN's 5,356,000 agglomeration - Chandler's 5,100,000 agrees - and leaves the ten-city selection at 2000 when the 1991 collapse of the Soviet administrative machine removed the direction of its industry and Russia's population fell through the 1990s.
 
 ## Anchor by anchor
 
-- **1950 CE** - 5,300,000-5,700,000. The UN agglomeration, whose Soviet growth was an administrative project as much as an economic one. No estimate follows at the 2000 CE anchor. Moscow falls below the cut-off at 11,195 thousand after the 1991 CE collapse of the Soviet administrative machine that had directed its industry.
+- **1950 CE** - 5,300,000-5,700,000. The UN agglomeration, whose Soviet growth was an administrative project as much as an economic one. No estimate follows at the 2000 CE anchor. Moscow falls outside the ten-city selection at 11,195 thousand after the 1991 CE collapse of the Soviet administrative machine that had directed its industry.
 
 ## Columns without a figure
 
-- **2000 CE** - No estimate in this column. Moscow falls below the cut-off at 11,195 thousand after the 1991 CE collapse of the Soviet administrative machine that had directed its industry. What happened: The 1991 CE collapse of the Soviet administrative machine removed the direction of the city's industry, and Russia's population fell through the 1990s; the grid also excludes the commuter belt.
+- **2000 CE** - No estimate in this column. Moscow falls outside the ten-city selection at 11,195 thousand after the 1991 CE collapse of the Soviet administrative machine that had directed its industry. What happened: The 1991 CE collapse of the Soviet administrative machine removed the direction of the city's industry, and Russia's population fell through the 1990s; the grid also excludes the commuter belt.
 
 ## Material changes
 

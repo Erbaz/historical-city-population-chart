@@ -1,12 +1,13 @@
 """Regenerates the wide city x period matrix from the audited spec.
 
-  * research/city_population_by_period_explained.csv  one row per ranked city, one range per anchor,
-                                                      with one evidence note beside every range
+  * research/city_population_by_period_explained.csv  one row per city carried at an anchor,
+                                                      one range per anchor, with one evidence note beside every range
 
-Every cell is resolved in one order, and the note names the kind: a ranked anchor range, a
-dated in-window `event()` figure, the spec sentence that left the city outside the ten (blank
-cell), or a straight-line interpolation between the city's own dated anchors. Nothing is
-carried forward silently and no note is cut mid-sentence.
+Every cell is resolved in one order, and the note names the kind: an anchor range recorded in
+the ten-city selection, a dated in-window `event()` figure, the spec sentence that left the
+city outside the anchor's ten-city selection (blank cell), or a straight-line interpolation
+between the city's own dated anchors. Nothing is carried forward silently and no note is cut
+mid-sentence.
 
 Run:  python build_by_period.py        (write)
       python build_by_period.py --dry  (report only)
@@ -24,7 +25,7 @@ RANKED = {s["dp"]: {it["city"]: it for it in s["items"]} for s in DP}
 
 
 def cities():
-    """Every ranked city, in first-appearance order."""
+    """Every city carried at an anchor, in first-appearance order."""
     out = []
     for spec in DP:
         for it in spec["items"]:
@@ -47,7 +48,7 @@ def last_ranked_dp(city):
 def departure_clause(city, nxt, note_len):
     """Why the city is gone at the next anchor, written into the cell that ends its run.
 
-    The reader meets the last ranked column first, so the dated event belongs there. Pointing at the
+    The reader meets the last column carrying a figure first, so the dated event belongs there. Pointing at the
     next column instead left 77 cells ending in a method note plus a cross-reference, which is what a
     reviewer of the Pi-Ramses row objected to. The exit sentence is the summary the cell prints, since
     the blank cell below carries the registered cause in full and a row that says one sentence twice
@@ -257,7 +258,7 @@ EVENTS_WORDS = ("sack", "captur", "conque", "raze", "burn", "destroy", "destruct
                 "unravel", "split", "ceded", "cession", "annex", "secede", "famine")
 METHOD_WORDS = ("no rigorous published figure", "no residential density", "no census", "not surveyed",
                 "no settlement-area estimate", "compilation-derived", "below the tenth", "below the ten",
-                "displaced by the rank", "re-ranked", "the table avoids", "no published figure",
+                "outside the ten-city selection", "the selection avoids", "no published figure",
                 "no headcount", "estimate is contested", "no town figure", "outside the ten",
                 "no residential survey", "no residential estimate", "no estimate", "no count")
 
@@ -272,12 +273,12 @@ def turn_audit(city, cells):
     """(anchor, kind, state) for every downfall or fall of one city, judged from the cell it lands in.
 
     A fall is explained where the number changes, because city_cells() attaches `What happened:` to it.
-    An exit is not: the bar stops in the last ranked column while the cause is printed in the blank
-    column after it. Four states come out, and the last two are the research work:
+    An exit is not: the bar stops in the last column carrying a figure while the cause is printed in
+    the blank column after it. Four states come out, and the last two are the research work:
 
       shown      the column where the change lands names a historical event.
       elsewhere  an exit whose own column is a phase label; the event sits one column later.
-      method     neither column names an event, only how the city was counted or ranked.
+      method     neither column names an event, only how the city was counted or selected.
       none       the spec registers no cause for the turn at all.
     """
     out = []
@@ -286,7 +287,8 @@ def turn_audit(city, cells):
             continue
         spec = DP[j]
         label = f"{spec['start']} {spec['era']}"
-        ending = note.split("leaves the ten", 1)[1] if "leaves the ten" in note else ""
+        ending = (note.split("leaves the ten-city selection here", 1)[1]
+                  if "leaves the ten-city selection here" in note else "")
         if j + 1 < len(cells) and not cells[j + 1][0]:
             cause = cells[j + 1][1].split("What happened:", 1)[1] if "What happened:" in cells[j + 1][1] else ""
             if has_event(ending):

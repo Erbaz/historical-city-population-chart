@@ -93,8 +93,8 @@ const CITY_COUNTRY: Record<string, string> = {
   fustat: "EG",
   cordoba: "ES",
   kyoto: "JP",
-  // Cities the series ranks from 1000 CE onward. The validator in
-  // video_idea/historical_city_population_timeline/validate_csv.py fails the build if a ranked
+  // Cities the series carries from 1000 CE onward. The validator in
+  // video_idea/historical_city_population_timeline/validate_csv.py fails the build if a carried
   // city is missing here, because the bar would then render without a flag.
   cairo: "EG",
   tokyo: "JP",

@@ -16,7 +16,7 @@ Ctesiphon began as a royal camping place opposite Seleucia and grew, under the S
 ## Columns without a figure
 
 - **700 CE** - No estimate in this column. Ctesiphon absent: conquered in 637 CE and eclipsed by Baghdad's foundation in 762 CE - the old file carried it at 250,000 through 900 CE. What happened: Arab armies took Ctesiphon in 637 CE after Qadisiyya and the Sasanian court vanished; when the Abbasids founded Baghdad 30 km up the Tigris in 762 CE and canalised its water from the royal city, al-Mada'in decayed into mounds (Lassner 1970).
-- **900 CE** - Still no estimate at this anchor. Ctesiphon is outside the table here: the Arab capture of al-Mada'in in 637 CE and the garrison foundation of Kufa in 638 CE moved the population across the Tigris, leaving the royal city a ruin field.
+- **900 CE** - Still no estimate at this anchor. Ctesiphon is outside the ten-city selection here: the Arab capture of al-Mada'in in 637 CE and the garrison foundation of Kufa in 638 CE moved the population across the Tigris, leaving the royal city a ruin field.
 
 ## Material changes
 

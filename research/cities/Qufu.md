@@ -5,7 +5,7 @@
 
 ## The arc
 
-Qufu, capital of Lu, is listed as a continuing Warring States town that the table cannot hold: its estimates stay below the cut-off at the 300 and 200 BCE anchors. It matters to this dataset for a different reason - the surviving records of the state whose court it was give the household figures later historians use to scale the smaller cities of the plain.
+Qufu, capital of Lu, is listed as a continuing Warring States town that the ten-city selection cannot hold: its estimates stay below the selection threshold at the 300 and 200 BCE anchors. It matters to this dataset for a different reason - the surviving records of the state whose court it was give the household figures later historians use to scale the smaller cities of the plain.
 
 ## Columns without a figure
 

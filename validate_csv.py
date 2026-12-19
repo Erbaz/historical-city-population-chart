@@ -1,10 +1,11 @@
 """Integrity checks for research/historical_city_population_timeline.csv and the derived grids.
 Run: python validate_csv.py
-Fails on: field-count drift, duplicate/alias cities, cities ranked outside their
+Fails on: field-count drift, duplicate/alias cities, cities carried outside their
 documented lifetimes, numeric/prose mismatches, malformed URLs, unexplained >20% drops,
-missing rank-1 area/density, compilation-only rank-1 citations, unmapped flag countries, and on the two
-period grids: an unlabelled interpolation, a spliced-in series phrase, a blank cell with no reason, an exit
-reason about another city, an unlabelled anchor-year proxy, or a grid that disagrees with trajectories.
+missing first-listed area/density, compilation-only citations for the first-listed estimate, unmapped
+flag countries, and on the two period grids: an unlabelled interpolation, a spliced-in series phrase,
+a blank cell with no reason, an exit reason about another city, an unlabelled anchor-year proxy, or a
+grid that disagrees with trajectories.
 Also fails when a city dossier in research/cities/ is stale, oversized, or drops one of its causes.
 """
 import csv, io, os, re, sys
@@ -25,8 +26,8 @@ CANON = {"Nagar (Tell Leilan)": "Tell Leilan", "Shahr-e Sukhteh": "Shahr-i Sokht
          "Kosambi": "Kaushambi", "Patna": "Pataliputra (Patna)",
          "Pataliputra": "Pataliputra (Patna)", "Lagash": "Lagash-Girsu",
          "Girsu": "Lagash-Girsu", "Byzantium": "Constantinople",
-         # The modern aliases this series deliberately does not rank under: each trajectory runs on one
-         # canonical name, so a row that slips an alias in is the same city listed twice, not a new one.
+         # The modern aliases this study deliberately does not carry separately: each trajectory runs on
+         # one canonical name, so a row that slips an alias in is the same city listed twice, not a new one.
          "Istanbul": "Constantinople", "Edo": "Tokyo", "Peking": "Beijing", "Canton": "Guangzhou",
          "Hangchow": "Hangzhou", "Calcutta": "Kolkata", "Batavia": "Jakarta", "Saigon": "Ho Chi Minh City",
          "Tenochtitlan": "Mexico City", "Hanyang": "Seoul", "al-Qahira": "Cairo", "Al-Qahira": "Cairo",
@@ -35,7 +36,7 @@ CANON = {"Nagar (Tell Leilan)": "Tell Leilan", "Shahr-e Sukhteh": "Shahr-i Sokht
 
 # Signed-year windows in which each city is defensibly occupiable at >=10,000 people.
 # Two windows for Carthage: Punic (destroyed 146 BCE) and Roman (refounded c. 29 BCE,
-# conquered 698 CE). Cities outside this table have no upper bound.
+# conquered 698 CE). Cities not listed here have no upper bound.
 WINDOWS = {
     "Carthage": [(-814, -146), (-29, 697)],
     "Xianyang": [(-1000, -206)], "Ctesiphon": [(-250, 762)], "Seleucia": [(-305, 221)],
@@ -47,12 +48,12 @@ WINDOWS = {
     "Akkad": [(-2340, -2154)], "Ebla": [(-2500, -2240)], "Shahr-i Sokhta": [(-2500, -1800)],
     "Isin": [(-2400, -1700)], "Larsa": [(-2500, -1700)], "Nimrud": [(-879, -600)],
     # Nippur and Uruk survive the Sealand dynasty: Kassite royal inscriptions continue at
-    # the Ekur and at the Inanna temple. They leave the ranking only after c. 1155 BCE.
+    # the Ekur and at the Inanna temple. They leave the ten-city selection only after c. 1155 BCE.
     "Nippur": [(-3000, -1155)], "Shuruppak": [(-3000, -1600)], "Umma": [(-3000, -1600)],
     "Veii": [(-1000, -396)], "Taranto": [(-700, -272)], "Xiadu": [(-700, -226)],
     "Kaushambi": [(-700, -200)], "Linzi": [(-700, 200)], "Alexandria": [(-331, 9999)],
     "Constantinople": [(330, 9999)], "Jiankang": [(-3000, 589)], "Teotihuacan": [(-100, 650)],
-    # The modern cases: a city cannot be ranked before its own foundation as a counted place. Edo is
+    # The modern cases: a city cannot enter the selection before its own foundation as a counted place. Edo is
     # carried under Tokyo from the 1603 shogunal settlement, Saint Petersburg from Peter's 1703 fortress,
     # Chicago from the 1833 town charter, Mexico City on the basin city that outlived Tenochtitlan.
     "Tokyo": [(1603, 9999)], "Saint Petersburg": [(1703, 9999)], "Chicago": [(1833, 9999)],
@@ -65,8 +66,8 @@ WINDOWS = {
 }
 REBA = "10.1038/sdata.2016.34"
 
-# The on-screen card must describe the period, not the table. These are the meta/statistical
-# phrasings the reviewer rejected.
+# The on-screen card must describe the period, not the dataset or its ordering. These are the
+# meta/statistical phrasings the reviewer rejected.
 META_WORDS = ("ranking", "dataset", "the data", "rank 1", "rank 10", "top-10", "estimate",
               "survey", "interpolat", "threshold", "at most", "on plan", "residential",
               "minimalist", "reading", "clear 10,000", "cap ", "capped")
@@ -122,12 +123,12 @@ for n, r in enumerate(rows[1:], 1):
     for c in cities:
         w = WINDOWS.get(CANON.get(c, c))
         if w and not any(a <= hi and b >= lo for a, b in w):
-            errors.append(f"DP{n}: {c} ranked outside its documented window {w}")
+            errors.append(f"DP{n}: {c} carried outside its documented window {w}")
         if FLAGS and not has_flag(c):
             errors.append(f"DP{n}: {c} has no entry in src/utils/flags.ts (flag will not render)")
     pops = [int(r[23+i]) for i in range(10) if r[23+i]]
     if pops != sorted(pops, reverse=True):
-        errors.append(f"DP{n}: ranks not descending")
+        errors.append(f"DP{n}: estimates not in descending order")
     if any(p < 10000 for p in pops):
         errors.append(f"DP{n}: population below 10,000")
     summary = r[h.index("summary")]
@@ -138,34 +139,35 @@ for n, r in enumerate(rows[1:], 1):
     if hit:
         errors.append(f"DP{n}: small_description talks about the data, not the period ({', '.join(hit)})")
     if cities and cities[0] not in summary:
-        errors.append(f"DP{n}: rank-1 city absent from summary")
+        errors.append(f"DP{n}: first-listed city absent from summary")
     if cities and f"{int(pops[0]):,}" not in summary:
-        errors.append(f"DP{n}: rank-1 population absent from summary")
+        errors.append(f"DP{n}: first-listed population absent from summary")
     for c in cities:
         if c not in description:
             errors.append(f"DP{n}: {c} absent from description")
     for cell in r:
         if "https:/" in cell and "https://" not in cell:
             errors.append(f"DP{n}: malformed URL")
-    # a rank-1 estimate must be anchored by something other than the compilation index
+    # a first-listed estimate must be anchored by something other than the compilation index
     c1 = r[h.index("rank_1_citations")]
     if REBA in c1 and len(c1.replace(REBA, "").strip(" ;0123456789.")) < 20:
-        errors.append(f"DP{n}: rank 1 cited only to the Reba/Chandler/Modelski index")
+        errors.append(f"DP{n}: first-listed estimate cited only to the Reba/Chandler/Modelski index")
     area = r[h.index("urban_area_estimate_km2")]
     dens = r[h.index("density_estimate_per_km2")]
     if not area.startswith("Not established") and not re.match(r"^[\d.]+", area):
         errors.append(f"DP{n}: urban_area_estimate_km2 not numeric: {area[:40]}")
     if not area.startswith("Not established") and not re.match(r"^[\d,]+", dens):
         errors.append(f"DP{n}: area given but density is not numeric")
-    # A city may only sit outside the ten if the ranked tenth is at least as large:
-    # otherwise the cap, not the evidence, is what removed it.
-    unseg = notes.split("Continuing but below rank 10 or unranked: ", 1)
+    # A city may only sit outside the ten-city selection if the tenth-listed estimate is at least
+    # as large: otherwise the working selection, not the evidence, is what excluded it.
+    unseg = notes.split("Recorded in the notes but outside this anchor's ten-city selection: ", 1)
     if len(unseg) > 1:
         for name, val in re.findall(r"(?:^|, )([A-Z][A-Za-z. -]{1,22}) (~?\d{1,3},\d{3})",
                                     unseg[1].split(" Threshold:", 1)[0]):
             if int(val.replace(",", "").lstrip("~")) >= (pops[-1] if pops else 0):
-                errors.append(f"DP{n}: unranked {name.strip()} at {val} is at or above rank 10 ({pops[-1]:,})")
-    # an exit above the next row's rank-10 value needs a dated event in the next row's notes
+                errors.append(f"DP{n}: note-only city {name.strip()} at {val} is at or above the "
+                              f"tenth-listed estimate ({pops[-1]:,})")
+    # an exit above the next row's tenth-listed value needs a dated event in the next row's notes
     if prev:
         pm = {prev[3+i]: int(prev[23+i]) for i in range(10) if prev[3+i]}
         cm = {r[3+i]: int(r[23+i]) for i in range(10) if r[3+i]}
@@ -173,7 +175,8 @@ for n, r in enumerate(rows[1:], 1):
             if pops and pm[c] >= pops[-1]:
                 base = CANON.get(c, c).split(" (")[0]
                 if base not in notes or not re.search(r"\d{3,4} (BCE|CE)", notes):
-                    errors.append(f"DP{n}: {c} exits at {pm[c]:,} above the new rank 10 with no dated event in that row")
+                    errors.append(f"DP{n}: {c} exits at {pm[c]:,} above the new tenth-listed estimate "
+                                  f"with no dated event in that row")
         for c in set(pm) & set(cm):
             if pm[c] > 0 and cm[c] < 0.8 * pm[c] and CANON.get(c, c).split(" (")[0] not in notes:
                 errors.append(f"DP{n}: {c} drops >20% without a dated justification in methodology_notes")
@@ -238,7 +241,7 @@ if os.path.exists(EXPL) and os.path.exists(TRJ):
                     errors.append(f"{city} {col}: the exit note explains somebody else "
                                   f"({reason[:40]}...)")
             if not val and src is not None:
-                errors.append(f"{city} {col}: the trajectory ranks this city here but the grid cell is blank")
+                errors.append(f"{city} {col}: the trajectory carries this city here but the grid cell is blank")
 
     # ---- every material change in the matrix must say what happened to the city ------------
     # A phase note explains how a figure was derived; it is not an answer to "why did this city
@@ -257,7 +260,7 @@ if os.path.exists(EXPL) and os.path.exists(TRJ):
 
     # ---- the audit columns must match what the spec can actually justify ---------------------
     # unexplained_turns/downfall_audit are the research queue: a turn whose own column names a
-    # measurement or ranking note instead of something that happened to the city. Recomputed here so
+    # measurement or ordering note instead of something that happened to the city. Recomputed here so
     # the list cannot drift from the notes the same build wrote beside it.
     from build_by_period import city_cells, cities, interpolated_index, turn_audit
     audit_interp = interpolated_index()
@@ -286,9 +289,9 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"VALIDATION PASSED: {len(DP)} rows x {len(HEADER)} fields; ranks descending and >=10,000; no duplicate,"
-      " alias or out-of-window cities; prose synced with numbers; every >20% drop logged;"
-      " rank-1 area/density and non-compilation citations present; flags mapped;"
-      " fact cards describe the period, not the table; the period grid matches the trajectories, labels "
+print(f"VALIDATION PASSED: {len(DP)} rows x {len(HEADER)} fields; estimates in descending order and >=10,000;"
+      " no duplicate, alias or out-of-window cities; prose synced with numbers; every >20% drop logged;"
+      " first-listed area/density and non-compilation citations present; flags mapped;"
+      " fact cards describe the period, not the study; the period grid matches the trajectories, labels "
       "every interpolation, keep each exit reason on its own subject and mark the anchor-year proxies;"
       f" {len(dossier_files) - 1} city dossiers in research/cities/ carry every cause in the grid")

@@ -6,7 +6,7 @@
 
 ## The arc
 
-Kanyakubja, Kannauj, rises with Harsha, who made it one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, his guest, describes a city of fine brickwork, gardens and monasteries. It returns at the end of the series as the prize of the tripartite struggle between the Pratiharas, Palas and Rashtrakutas, among the largest in the table at 900 CE with 100,000-250,000 - a city whose importance is political geography, the crossing of the Ganges-Jumna doab trade, rather than any single building programme.
+Kanyakubja, Kannauj, rises with Harsha, who made it one of his two capitals after acceding c. 606 CE and ruled north India from it until 647; Xuanzang, his guest, describes a city of fine brickwork, gardens and monasteries. It returns at the end of the series as the prize of the tripartite struggle between the Pratiharas, Palas and Rashtrakutas, among the largest in the ten-city selection at 900 CE with 100,000-250,000 - a city whose importance is political geography, the crossing of the Ganges-Jumna doab trade, rather than any single building programme.
 
 ## Anchor by anchor
 

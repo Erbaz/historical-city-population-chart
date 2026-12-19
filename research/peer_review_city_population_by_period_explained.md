@@ -1,5 +1,7 @@
 # Peer Review: `city_population_by_period_explained.csv`
 
+*Framing note: this file is a historical peer-review record preserved verbatim apart from this note. References to rankings, "Top 10" positions and similar ordering language reflect the project's earlier framing; the current presentation treats ordering as a display convention and studies each city's population density and inferred range on the evidence.*
+
 **Reviewed files:**
 - `city_population_by_period_explained.csv` (54 cities × 25 period estimates + 25 note columns)
 - Upstream sources checked: `city_population_trajectories.csv` (411 lines), `historical_city_population_timeline.csv` (25 datapoints), `build_audited_csv.py`, and `validate_csv.py`

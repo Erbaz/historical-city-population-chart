@@ -1,13 +1,13 @@
 # Datapoint 17 — 100–199 CE
 
 **Anchor Year:** 100 CE (Proxy: None) | **Confidence:** Moderate for the first four entries; low for Teotihuacan and the Indian entries, where no register survives
-**Rank 1:** Rome (Italy) — 1,000,000 | **Area / Density:** 13.86 km² / 72,150 per km²
+**First-listed estimate:** Rome (Italy) — 1,000,000 | **Area / Density:** 13.86 km² / 72,150 per km²
 **Headline:** The 1,000,000 figure is the annona-based consensus; Storey's household-density method is retained as the range floor.
 **On-screen card:** Trajan's Rome is the first city anywhere to reach a million, fed by Egypt's state grain fleet.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Rome | Italy | 1,000,000 | ±500,000 | 450,000–1,200,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 2 | Alexandria | Egypt | 500,000 | ±100,000 | 300,000–500,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
@@ -20,7 +20,7 @@
 | 9 | Carthage | Tunisia | 100,000 | ±50,000 | 60,000–200,000 | Punic core ~300-325 ha plus Megara (Lancel 1995; Hoyos 2011); Roman colony ~200-320 ha |
 | 10 | Teotihuacan | Mexico | 70,000 | ±10,000 | 60,000–80,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Rome (Italy) — 1,000,000**: the first city anywhere past a million on the annona reading; Storey's density method still allows 450,000, shown as the range floor Sources: https://doi.org/10.1017/S0003598X00085859 ; Lo Cascio 1994, 'The size of the Roman population: Beloch and the Augustan census', JRS 84:23-40 ; Morley 1996, Metropolis and Hinterland (CUP), ISBN 0521560063 ; Wickham 2005, Framing the Early Middle Ages (OUP), ISBN 0199264498 ; https://doi.org/10.4324/9780203821107
 - **2. Alexandria (Egypt) — 500,000**: 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak Sources: https://doi.org/10.2307/284172 ; https://doi.org/10.1163/9789047406389_006 ; Haas 1997, Alexandria in Late Antiquity (Johns Hopkins UP), ISBN 9780801853777 ; https://doi.org/10.1038/sdata.2016.34
@@ -35,10 +35,10 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Teotihuacan enters - the previous dataset omitted the largest pre-industrial city in the Americas entirely; Carthage re-enters at 100,000: the colony filled out through the Julio-Claudian and Flavian grain trade
+- **Rises / New Entrants**: Teotihuacan enters - the previous dataset omitted one of the Americas' largest pre-industrial cities entirely; Carthage re-enters at 100,000: the colony filled out through the Julio-Claudian and Flavian grain trade
 - **Justified Declines / Exits**: Chang'an 250,000 -> 150,000 after the 23 CE sack and the loss of capital status; Linzi 200,000 -> 150,000 through the Han population transfers; Seleucia 200,000 -> 150,000 on the way to its destruction by Avidius Cassius in 165 CE.
 - **Retroactive Re-estimates / Holds**: Alexandria held at its Delia/Scheidel ceiling of 500,000; El Mirador absent: abandoned c. 150 CE inside this window
-- **Displaced by Top-10 Cap**: El Mirador (abandoned c. 150 CE); Babylon 40,000 continues below the cut-off: the drain of people and administration to Seleucia and then Sasanian Ctesiphon left it a temple town (Adams 1965; Van De Mieroop 1997); Memphis 60,000 stays below the cut-off: under Roman rule Egypt's administration, tax and grain export ran through Alexandria, leaving Memphis a nome town with its Ptah and Apis cults (Bagnall & Frier 1994)
+- **Outside the Ten-City Selection**: El Mirador (abandoned c. 150 CE); Babylon 40,000 continues outside the ten-city selection: the drain of people and administration to Seleucia and then Sasanian Ctesiphon left it a temple town (Adams 1965; Van De Mieroop 1997); Memphis 60,000 stays outside the ten-city selection: under Roman rule Egypt's administration, tax and grain export ran through Alexandria, leaving Memphis a nome town with its Ptah and Apis cults (Bagnall & Frier 1994)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -76,8 +76,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1017/S0956536118000573
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

@@ -1,13 +1,13 @@
 # Datapoint 29 — 1300–1399 CE
 
 **Anchor Year:** 1300 CE (Proxy: None) | **Confidence:** Low-to-moderate; the European entries are roll-based, the Asian ones register- and model-based
-**Rank 1:** Hangzhou (China) — 450,000 | **Area / Density:** Not established: no published survey gives a built-up area for Hangzhou at this anchor, so no density is derived km² / not established per km²
+**First-listed estimate:** Hangzhou (China) — 450,000 | **Area / Density:** Not established: no published survey gives a built-up area for Hangzhou at this anchor, so no density is derived km² / not established per km²
 **Headline:** Hangzhou and Paris trade under the Mongol peace, and Angkor's court turns to Theravada Buddhism.
 **On-screen card:** Marco Polo's Hangzhou, Mamluk Cairo and Philip IV's Paris trade across the Mongol peace.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Hangzhou | China | 450,000 | ±100,000 | 300,000–600,000 | Southern Song Lin'an fu: register households multiplied by an assumed family size, with Gernet reading the literati descriptions up to 1.5 million and the modern consensus treating those as topoi. The bands here keep the register-based reading and the suburban doubt visible |
 | 2 | Beijing | China | 300,000 | ±100,000 | 200,000–400,000 | Yuan Dadu, abandoned after 1368 and rebuilt as the Ming capital from 1421: the size rests on the Fudan Qing and Ming volumes and on Naquin's quarter-by-quarter reading of temple, garrison and market space, with Elliott-Campbell-Lee supplying the banner half of the Qing city. Chandler's million-class figures are multiplier-dependent and are labelled CONTESTED |
@@ -20,7 +20,7 @@
 | 9 | Guangzhou | China | 160,000 | ±80,000 | 80,000–250,000 | no census; 9th-century Arab merchant accounts only |
 | 10 | Venice | Italy | 85,000 | ±10,000 | 60,000–100,000 | church-hearth enumerations and the Russell series digitised by Cesaretti et al. 2016, anchored to the Rialto-and-San-Marco built-up islands |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Hangzhou (China) — 450,000**: the Yuan Lin'an lu registers and Marco Polo's description of a city of ten-thousand bridges Sources: https://doi.org/10.3998/mpub.19178  (Shiba 1969, Commerce and Society in Sung China, Michigan - Kaifeng and Hangzhou as true 1-million-class cities once suburbs and garrison wards are counted) ; Gernet 1962, Daily Life in China on the Eve of the Mongol Invasion 1250-1276 (Stanford UP), ISBN 0804707200 - Lin'an/Hangzhou from literati topoi; now read as an upper bound ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1017/chol9780521812481.002  (P.J. Smith, 'Introduction: the Sung Dynasty and Its Precursors, 907-1279', Cambridge History of China 5.1, 2009 - Song hu are fiscal registrations, not households, so register totals cannot be multiplied blindly) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Beijing (China) — 300,000**: Kublai Khan's Dadu, walled from 1267-72, supplied by the reopened Grand Canal from 1289 CE Sources: Naquin 2000, Peking: Temples and City Life, 1400-2000 (UC Press), ISBN 0520219910 - the inner/outer city, bannerrights and temple-fair catchments for Qing Beijing ; https://doi.org/10.3406/etchi.2016.1559  (Elliott, Campbell & Lee 2016, 'A Demographic Estimate of the Population of the Qing Eight Banners', Etudes chinoises XXXV-1 - the garrison half of Beijing) ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Paris (the Capetian capital of the taille rolls, the first European city above 200,000 since Cordoba); Beijing as Dadu (the Yuan capital walled from 1267-72 CE); Venice (the Rialto islands counted from hearth enumerations)
 - **Justified Declines / Exits**: Merv gone: Tolui's army sacked it in November 1221 CE after a revolt and dammed the Murghab canals, and the oasis never recovered its urban system (Barthold 1977; Morgan 1986); Nishapur gone with it in 1221 CE, the same destruction of the qanat network that ends Khurasan's city network (Morgan 1986); Baghdad gone: Hulagu took the city on 10 February 1258 CE, the caliph died in the sack and the Tigris irrigation collapsed, leaving a provincial town (Morgan 1986); Kaifeng 450,000 -> 200,000 under the Yuan, when the Grand Canal reroute to Hangzhou and the 1328-1332 fighting drained its canal trade (Hartwell 2008); Cairo 195,000 -> 220,000 is a rise, not a hold: the Mamluk capital absorbed the refugee trade of the post-1258 Near East and the sultans' waqf building.
 - **Retroactive Re-estimates / Holds**: Angkor 160,000 held at the 1181-1300 core estimate (Klassen et al. 2021); Hangzhou 400,000 -> 450,000 as the Yuan provincial market it remained after 1276 CE; Guangzhou and Kyoto held at their 1200 CE levels; Constantinople 320,000 -> 180,000: the 1204 Latin occupation, the 1235-1261 decline and the 1261 recapture of a ruined city (Mango 1990; Pachymeres)
-- **Displaced by Top-10 Cap**: Tabriz, Ilkhanid seat after 1258 CE, without a counted figure; Damascus and Aleppo after the 1260 Mongol raids; Delhi under the Khaljis: the sultanate's capital since 1206 CE, but Alauddin Khalji's accounts of 1308-1312 CE tax houses and ration the markets rather than count inhabitants; Quanzhou at its Yuan maritime peak; Florence below the cut-off before the 1348 plague; Tula, abandoned by c. 1150 CE
+- **Outside the Ten-City Selection**: Tabriz, Ilkhanid seat after 1258 CE, without a counted figure; Damascus and Aleppo after the 1260 Mongol raids; Delhi under the Khaljis: the sultanate's capital since 1206 CE, but Alauddin Khalji's accounts of 1308-1312 CE tax houses and ration the markets rather than count inhabitants; Quanzhou at its Yuan maritime peak; Florence outside the ten-city selection before the 1348 plague; Tula, abandoned by c. 1150 CE
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -77,8 +77,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Skinner ed. 1977, The City in Late Imperial China (Stanford UP)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

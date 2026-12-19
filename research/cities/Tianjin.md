@@ -5,7 +5,7 @@
 
 ## The arc
 
-Tianjin's career is that of a canal and sea junction that states used instead of building. The Ming garrison town at the Haihekou guarded the approach to Beijing, the 1860 treaties gave it the nine concessions whose docks, railways and customs ran northern China's trade, and the Qing modernisation works - the arsenal, the telegraph, the tramway - made it the north's manufacturing city. Chandler's class-C series carries it through the table's threshold in the twentieth century, and the UN agglomeration puts it among the world's largest, but in this table its own municipal boundary is where the household-registration system held people while Beijing and Shanghai filled; it therefore stays a city surveyed in the notes rather than carried in the table.
+Tianjin's career is that of a canal and sea junction that states used instead of building. The Ming garrison town at the Haihekou guarded the approach to Beijing, the 1860 treaties gave it the nine concessions whose docks, railways and customs ran northern China's trade, and the Qing modernisation works - the arsenal, the telegraph, the tramway - made it the north's manufacturing city. Chandler's class-C series carries it through the selection threshold in the twentieth century, and the UN agglomeration puts it among the world's largest agglomerations, but in this selection its own municipal boundary is where the household-registration system held people while Beijing and Shanghai filled; it therefore stays a city surveyed in the notes rather than carried in the ten-city selection.
 
 ## Sources
 

@@ -2,12 +2,12 @@
 
 **Anchors** 2 of 39, 2000 CE to 2025 CE
 **Peak band** 41,000,000-43,000,000 at 2025 CE
-**Largest at** 2025 CE
+**Highest inferred estimate in selection at** 2025 CE
 **How the estimate is made** the Sunda Kelapa-Batavia trajectory on the UN's current agglomeration definition, which is why Jakarta's place in the UN table moves from 30th to 1st across the 2000-2025 break (Box 2.2 of the WUP 2025 summary)
 
 ## The arc
 
-Jakarta begins as Sunda Kelapa, the pepper port of the Hindu kingdom of Sunda, and becomes Batavia: the VOC took it in 1619, named it for the Batavia shipwrecked in 1628, and built a canal-grid capital in a malarial delta whose population the company's Chinese, Malay and slave quarters kept below 100,000 for two centuries. The city is carried here only on the modern agglomeration series - the UN's 2025 table puts Jabodetabek at 25,592 thousand in 2000 and 41,914 thousand in 2025, the largest single growth anywhere in this dataset. Its mechanism is the ring road and the commuter rail: the 1966 master plan, the vehicle-ownership boom after 1981 and the conversion of Bekasi, Tangerang, Depok and Bogor's rice fields made one contiguous grid of what were separate towns, and factory employment from Central Java keeps filling it faster than any city on earth.
+Jakarta begins as Sunda Kelapa, the pepper port of the Hindu kingdom of Sunda, and becomes Batavia: the VOC took it in 1619, named it for the Batavia shipwrecked in 1628, and built a canal-grid capital in a malarial delta whose population the company's Chinese, Malay and slave quarters kept below 100,000 for two centuries. The city is carried here only on the modern agglomeration series - the UN's 2025 table puts Jabodetabek at 25,592 thousand in 2000 and 41,914 thousand in 2025, the greatest numeric increase anywhere in this dataset. Its mechanism is the ring road and the commuter rail: the 1966 master plan, the vehicle-ownership boom after 1981 and the conversion of Bekasi, Tangerang, Depok and Bogor's rice fields made one contiguous grid of what were separate towns, and factory employment from Central Java keeps filling it at one of the fastest rates on earth.
 
 ## Anchor by anchor
 

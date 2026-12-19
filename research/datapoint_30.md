@@ -1,13 +1,13 @@
 # Datapoint 30 — 1400–1499 CE
 
 **Anchor Year:** 1400 CE (Proxy: None) | **Confidence:** Low; the 14th-century European rolls are post-plague troughs and the Chinese figures are register bands
-**Rank 1:** Hangzhou (China) — 350,000 | **Area / Density:** Not established: no published survey gives a built-up area for Hangzhou at this anchor, so no density is derived km² / not established per km²
+**First-listed estimate:** Hangzhou (China) — 350,000 | **Area / Density:** Not established: no published survey gives a built-up area for Hangzhou at this anchor, so no density is derived km² / not established per km²
 **Headline:** Beijing's 120,000 is the emptiest it ever was; the Yongle transfer will refill it by decree, not by harvest.
 **On-screen card:** Plague, Timur and the Ming refounding of Beijing: three ways a fifteenth-century city can lose a hundred thousand people.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Hangzhou | China | 350,000 | ±100,000 | 250,000–450,000 | Southern Song Lin'an fu: register households multiplied by an assumed family size, with Gernet reading the literati descriptions up to 1.5 million and the modern consensus treating those as topoi. The bands here keep the register-based reading and the suburban doubt visible |
 | 2 | Nanjing | China | 300,000 | ±100,000 | 250,000–500,000 | Ming capital from 1368 to 1421, whose some 35 km wall circuit with thirteen gates is measurable but whose population is a register-and-topos reading; CONTESTED |
@@ -19,7 +19,7 @@
 | 8 | Venice | Italy | 100,000 | ±10,000 | 80,000–110,000 | church-hearth enumerations and the Russell series digitised by Cesaretti et al. 2016, anchored to the Rialto-and-San-Marco built-up islands |
 | 9 | Constantinople | Turkey | 90,000 | ±50,000 | 50,000–120,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Hangzhou (China) — 350,000**: the Southern Song capital after 1138, whose canal-and-lake footprint the Arabic and Chinese geographers describe as the greatest market city of the age Sources: https://doi.org/10.3998/mpub.19178  (Shiba 1969, Commerce and Society in Sung China, Michigan - Kaifeng and Hangzhou as true 1-million-class cities once suburbs and garrison wards are counted) ; Gernet 1962, Daily Life in China on the Eve of the Mongol Invasion 1250-1276 (Stanford UP), ISBN 0804707200 - Lin'an/Hangzhou from literati topoi; now read as an upper bound ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1017/chol9780521812481.002  (P.J. Smith, 'Introduction: the Sung Dynasty and Its Precursors, 907-1279', Cambridge History of China 5.1, 2009 - Song hu are fiscal registrations, not households, so register totals cannot be multiplied blindly) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Nanjing (China) — 300,000**: the Ming capital from 1368 CE behind some 35 km of brick wall with thirteen gates, completed in 1393 - the longest city wall circuit in the world at that date Sources: Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; Skinner ed. 1977, The City in Late Imperial China (Stanford UP) ; Chandler 1987, Four Thousand Years of Urban Growth (St. Martin's) ; https://doi.org/10.1038/sdata.2016.34
@@ -33,10 +33,10 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Nanjing (the Hongwu Ming capital from 1368 CE); Vijayanagara's survey is cited below the cut-off here, since no defensible 1400 CE count exists
-- **Justified Declines / Exits**: Kaifeng gone: the Yuan provincial downgrade, the 1344-1360 Yellow River floods and breaches and the Ming transfer of the capital to Nanjing in 1368 CE left it a regional market town (Hartwell 2008; the Fudan Ming volume); Angkor 160,000 -> out of the table as the hydraulic system of the civic-ceremonial centre was reorganised and the court moved south to the Bassac, a gradual abandonment dated by radiocarbon from c. 1350 CE (Carter et al. 2019; Klassen et al. 2021); Paris 225,000 -> 125,000: the Black Death reached the city in 1348-1349 CE and the war, famine and second plague waves of 1380-1420 held it down (Cesaretti et al. 2016; Dupquier 1988); Beijing 300,000 -> 120,000: the Ming capture of Dadu in 1368 CE and the removal of the court and bureaucracy to Nanjing emptied the Yuan capital for fifty years; Constantinople 180,000 -> 90,000 across the 14th-century civil wars, the 1354 Gallipoli earthquake that opened Europe to Ottoman crossing, and the 1394-1402 blockade.
+- **Rises / New Entrants**: Nanjing (the Hongwu Ming capital from 1368 CE); Vijayanagara's survey is recorded with the cities outside the ten-city selection here, since no defensible 1400 CE count exists
+- **Justified Declines / Exits**: Kaifeng gone: the Yuan provincial downgrade, the 1344-1360 Yellow River floods and breaches and the Ming transfer of the capital to Nanjing in 1368 CE left it a regional market town (Hartwell 2008; the Fudan Ming volume); Angkor 160,000 -> outside the ten-city selection as the hydraulic system of the civic-ceremonial centre was reorganised and the court moved south to the Bassac, a gradual abandonment dated by radiocarbon from c. 1350 CE (Carter et al. 2019; Klassen et al. 2021); Paris 225,000 -> 125,000: the Black Death reached the city in 1348-1349 CE and the war, famine and second plague waves of 1380-1420 held it down (Cesaretti et al. 2016; Dupquier 1988); Beijing 300,000 -> 120,000: the Ming capture of Dadu in 1368 CE and the removal of the court and bureaucracy to Nanjing emptied the Yuan capital for fifty years; Constantinople 180,000 -> 90,000 across the 14th-century civil wars, the 1354 Gallipoli earthquake that opened Europe to Ottoman crossing, and the 1394-1402 blockade.
 - **Retroactive Re-estimates / Holds**: Hangzhou 450,000 -> 350,000 as the Ming reduced its quarter system and moved overseas trade to Ningbo and Guangzhou; Cairo held at 200,000 with the Mamluk waqf economy intact after the 1348-1349 CE plague; Guangzhou and Kyoto held near their 1300 CE levels; Venice 85,000 -> 100,000 on the pre-plague hearth series and its recovery after 1348 CE
-- **Displaced by Top-10 Cap**: Florence after the 1348 CE plague, below the cut-off; Delhi after Timur's sack of 1398 CE; Damascus and Aleppo after Timur's sack of 1400-1401 CE; Tabriz under the Qara Qoyunlu; Fez under the Marinids; Suzhou and Quanzhou on register totals only
+- **Outside the Ten-City Selection**: Florence after the 1348 CE plague, outside the ten-city selection; Delhi after Timur's sack of 1398 CE; Damascus and Aleppo after Timur's sack of 1400-1401 CE; Tabriz under the Qara Qoyunlu; Fez under the Marinids; Suzhou and Quanzhou on register totals only
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -67,8 +67,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Kaldellis in Bassett ed. 2022, A Cambridge Companion to Constantinople (CUP), ISBN 9781108498180
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

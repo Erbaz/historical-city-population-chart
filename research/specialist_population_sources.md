@@ -77,7 +77,7 @@ Purpose: Verified historical, archaeological, and demographic estimates digested
   - **Maximalist / Annona & Demographic Consensus — Lo Cascio, Scheidel, Morley (*Metropolis and Hinterland*), Oates (1934)**: **800,000–1,000,000** (`1 CE – 200 CE`), based on *annona* grain recipients (~200,000 adult male citizens), multi-story *insulae*, and regional urbanization ratios of Roman Italy.
 - **Trajectory (`300 BCE – 500 CE`)**:
   - `300 BCE`: ~100,000–150,000; `200 BCE`: ~150,000–250,000.
-  - `1 CE – 200 CE`: **450,000–1,000,000** (must be in Top 10, typically Rank 1!).
+  - `1 CE – 200 CE`: **450,000–1,000,000** (within the ten-city selection; usually the highest inferred estimate).
   - `300 CE – 400 CE`: declining after 3rd-century crisis and Constantine's transfer of capital (330 CE) → **~500,000–800,000** in `300–400 CE`, dropping sharply after Visigoth (410 CE) and Vandal (455 CE) sacks to **<100,000** by `500 CE`.
 
 ### Carthage (Tunisia)
@@ -139,7 +139,7 @@ Purpose: Verified historical, archaeological, and demographic estimates digested
 - **Mauryan–Gupta Peak (`400 BCE – 300 CE`)**:
   - Erdosy (1985, *JESHO* 28:1): **~1,200 ha (12 km²)** fortified area c. 300 BCE (outlier mega-site in the Ganges valley); *Cambridge World History* ch. 19 places imperial peak `2nd c. BCE – 3rd c. CE` (**~200,000–400,000** scholarly range).
 - **Post-Gupta Decline (`400–900 CE`)**:
-  - Singh (1975, *PIHC* 36) & Xuanzang (637 CE): River shifts (Son/Ganges), floods, and political decentralization reduced Pataliputra to **ruins / a small walled town of ~1,000 houses (~5,000–10,000 people)** by the 7th century CE. **Must drop out of the Top 10 after `400–500 CE`** (cannot stay at `500,000` in `600–900 CE`).
+  - Singh (1975, *PIHC* 36) & Xuanzang (637 CE): River shifts (Son/Ganges), floods, and political decentralization reduced Pataliputra to **ruins / a small walled town of ~1,000 houses (~5,000–10,000 people)** by the 7th century CE. **Must leave the ten-city selection after `400–500 CE`** (cannot stay at `500,000` in `600–900 CE`).
 
 ### Kaushambi (India)
 - **Area & Trajectory**: Erdosy (1985/1988) & Smith (2006, `doi:10.1007/s10814-006-9002-7`): grew `12 -> 50 -> 200 -> 226 ha` across NBPW/Early Historic phases (~**50,000–100,000** at ~200–226 ha; `180,000` is an aggressive upper bound). 2023 GPR confirms later abandonment.
@@ -189,7 +189,7 @@ Purpose: Verified historical, archaeological, and demographic estimates digested
 - **The 2000 ten as printed**: Tokyo 30,303 · Jakarta 25,592 · Guangzhou 18,970 · Seoul 18,963 · Kolkata 18,355 · New Delhi 17,969 · Manila 17,799 · Mexico City 17,598 · Dhaka 17,435 · São Paulo 16,702. Just outside: Mumbai 15,953 · Cairo 15,677 · Osaka 14,488 · Los Angeles 11,196 · Moscow 11,195.
 - **Narrative** (printed p. 25): nine of the ten in 2025 are in Asia and Cairo is the exception; Mexico City and São Paulo were in the ten in 2000 and had been displaced by 2010; Tokyo fell from first in 2000 to third in 2025 and is projected to shrink to 30.7 million by 2050. Figure 2.2 covers 2000–2050 only.
 - **The definition break** (Box 2.2, printed p. 33): the 2018 revision took city boundaries "mostly according to country-specific definitions utilized by Governments", while the 2025 revision applies the harmonized **Degree of Urbanization** — a city is a contiguous high-density built-up grid cluster of at least 50,000 inhabitants, counted identically everywhere. Table 2.2 prints both readings for the 2025 ten: Jakarta 42 vs 12 million (rank 1 vs 30), Guangzhou 28 vs 15 (6 vs 20), Seoul 22 vs 10 (10 vs 37), Kolkata 23 vs 16 (9 vs 17), Manila 25 vs 15 (8 vs 19), Dhaka 37 vs 25 (2 vs 4), Tokyo 33 vs 37 (3 vs 1), New Delhi 30 vs 35 (4 vs 2), Shanghai 30 vs 30 (5 vs 3), Cairo 26 vs 23 (7 vs 5).
-- **Consequence for this dataset**: the harmonized definition is the only city ranking WUP 2025 publishes for 2000 and 2025, and because it is applied identically to every country it is the closest thing to an "urban agglomeration throughout" series at the modern end. It is **not** continuous with the pre-1950 figures, which are footprint and register readings, and it reorders the classic list (Tokyo 1st→3rd, Jakarta 30th→1st). That break has to be stated in the anchor `basis`, the `methodology_notes`, the trajectory rows and every affected dossier, the way the 900 CE scope note is stated now.
+- **Consequence for this study**: the harmonized definition is the only city-level series WUP 2025 publishes for 2000 and 2025, and because it is applied identically to every country it is the closest thing to an "urban agglomeration throughout" series at the modern end. It is **not** continuous with the pre-1950 figures, which are footprint and register readings, and it reorders the UN's classic list (Tokyo 1st→3rd, Jakarta 30th→1st). That break has to be stated in the anchor `basis`, the `methodology_notes`, the trajectory rows and every affected dossier, the way the 900 CE scope note is stated now.
 
 ### 8.2 What could not be retrieved (so the search is not repeated)
 - WUP 2025 machine-readable city files: `https://population.un.org/wup/downloads/` links only four country-level Degree-of-Urbanization workbooks (F01–F04, "Countries and Aggregates"). No city or agglomeration file is linked, and the probed paths (`assets/Download/Urban%20Agglomerations/WUP2025-F03-Urban_Agglomerations.xlsx`, `…/Cities/…`, `assets/Download/WUP2025-F03-…`) all return 404; `main-*.js` on that page 404s too, so the list cannot be read out of the app bundle.
@@ -227,7 +227,7 @@ Each row was resolved live; the text after `→` is what the resolver returned, 
 - **Vågene et al. 2018** (1545 *cocoliztli*, *Salmonella* Paratyphi C, *Nature Ecology & Evolution* 2:552): real per secondary citation; no DOI verified, and the guessed 2023 follow-up DOI returns "Resource not found". Cite without an identifier or not at all.
 - **Bakewell on Potosí**: no title verifiable in that pass; the 1611 "160,000" is a topos repeated in secondary literature, not a count.
 - **Chandler's China and Islamic mega-figures** (Beijing, Suzhou, Hangzhou, Canton, Istanbul): multiplier-dependent, no verified specialist series, so those bands stay wide and explicitly flagged.
-- **Calcutta 1800**: no verifiable count — footnote band only, never a ranked cell.
+- **Calcutta 1800**: no verifiable count — footnote band only, never a carried estimate in the ten-city selection.
 - **Travel/chronicle topoi** already labelled in the pass: Potosí 160k, Isfahan 400–600k, Naples 300–500k, Constantinople 600–700k (Cinucî), Beijing "1M including suburbs" (Ricci-derived), Marco Polo's Hangzhou, the "80,000 slain" at Yangzhou.
 
 ## 9. The carriers used for the 1000–2025 CE extension
@@ -257,7 +257,7 @@ Each row was resolved live; the text after `→` is what the resolver returned, 
 
 ### 9.2 Refused during this extension
 - **Mantran's ~700,000 for Istanbul c. 1600** — rejected in favour of Toprak's register-based 300,000–400,000; the larger figure is a topos of the older French synthesis.
-- **Any Isfahan figure above 100,000 as a ranked cell** — the traveler counts differ by a factor of four and Matthee keeps the range open, so the city stays unranked and unnumbered.
+- **Any Isfahan figure above 100,000 as a carried estimate** — the traveler counts differ by a factor of four and Matthee keeps the range open, so the city stays outside the ten-city selection and unnumbered.
 - **Chandler's 688,000 for Edo** — a full-city count would need the warrior half, which the shogunate never enumerated; Saito & Takashima's reconstruction is used instead.
 - **"Mexico City 1790 = 112,916"** — still not asserted (see §8.4); the INEGI facsimile's own table is what is cited.
 - **`philbr`, `carroll1966`, `laurissen`, `bull38`** — keys that appeared in earlier drafts and do **not** exist in `audit_refs.py`; nothing cites them.

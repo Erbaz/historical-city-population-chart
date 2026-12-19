@@ -5,7 +5,7 @@
 
 ## The arc
 
-Tiryns is kept in the reference material as the check on Mycenae: the same period, the same cyclopean walls with a gallery entrance and a megaron palace, and an excavation history that produced only rough settlement-area figures rather than a defensible headcount. It never reaches the table in this series, and no specialist estimate of its population is used here, because the surviving arguments are about the citadel rather than about the town beneath it.
+Tiryns is kept in the reference material as the check on Mycenae: the same period, the same cyclopean walls with a gallery entrance and a megaron palace, and an excavation history that produced only rough settlement-area figures rather than a defensible headcount. It never reaches the ten-city selection in this series, and no specialist estimate of its population is used here, because the surviving arguments are about the citadel rather than about the town beneath it.
 
 ## Columns without a figure
 

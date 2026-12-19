@@ -7,7 +7,7 @@ Rules enforced here (see .agents/skills/researcher/SKILL.md):
   * Anything cited author-year-title-publisher only is still locatable but carries no
     invented identifier.
   * Compilations (reba2016 / chandler1987 / modelski2003) are baselines and must never
-    be the only citation on a rank-1 cell.
+    be the only citation on a first-listed cell.
 """
 
 CITE = {
@@ -168,7 +168,7 @@ CITE = {
     "hansen2020": "Hansen et al. 2020, El Mirador / Mirador Basin Project reports",
     "culbert1993": "Culbert 1993, 'Classic Maya Pattern of Settlement', in Lowland Maya Civilization (U. Texas Press)",
     # ---- Site reports added by the 2026-12-11 peer-review pass -----------------------
-    # These replace the compilation-only citation on the Bronze Age ranks. Each was checked
+    # These replace the compilation-only citation on the Bronze Age entries. Each was checked
     # on the day it was written: the DOI-bearing ones on the resolver itself, the monographs
     # on a publisher / library / institute record. No identifier is invented here.
     "gibson1972": "Gibson 1972, The City and Area of Kish (Coconut Grove: Field Research Projects) — the "
@@ -418,7 +418,7 @@ COUNTRY = {
     "Mathura": "IN", "Taxila (India)": "PK", "Manyakheta": "IN",
     "Kyoto": "JP", "Teotihuacan": "MX", "Monte Alban": "MX", "San Lorenzo": "MX",
     "El Mirador": "GT", "Tikal": "GT", "Calakmul": "GT", "Caracol": "BZ",
-    # ---- cities the 1000-2025 CE extension ranks (keys mirror src/utils/flags.ts) ----
+    # ---- cities the 1000-2025 CE extension carries (keys mirror src/utils/flags.ts) ----
     "Cairo": "EG", "Kaifeng": "CN", "Hangzhou": "CN", "Nanjing": "CN", "Beijing": "CN",
     "Shanghai": "CN", "Tianjin": "CN", "Wuhan": "CN", "Tokyo": "JP", "Osaka": "JP",
     "Kamakura": "JP", "Delhi": "IN", "Kolkata": "IN", "Mumbai": "IN", "Chennai": "IN",

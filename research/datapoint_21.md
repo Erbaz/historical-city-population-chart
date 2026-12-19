@@ -1,13 +1,13 @@
 # Datapoint 21 — 500–599 CE
 
 **Anchor Year:** 500 CE (Proxy: None) | **Confidence:** Low-to-moderate; the first two entries are well argued, the Indian and Mesoamerican entries are inferences
-**Rank 1:** Constantinople (Turkey) — 480,000 | **Area / Density:** 6.0 km² / 80,000 per km²
+**First-listed estimate:** Constantinople (Turkey) — 480,000 | **Area / Density:** 6.0 km² / 80,000 per km²
 **Headline:** The old file's five-way 500,000 tie is replaced by ordered, individually sourced estimates.
-**On-screen card:** Justinian's Constantinople is the world's largest city when the plague of 541 arrives.
+**On-screen card:** Justinian's Constantinople is at its height when the plague of 541 arrives.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Constantinople | Turkey | 480,000 | ±100,000 | 400,000–600,000 | ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th |
 | 2 | Jiankang | China | 450,000 | ±100,000 | 300,000–500,000 | Southern Dynasties capital; registered households only, no walled-area census (Chittick 2020) |
@@ -20,7 +20,7 @@
 | 9 | Teotihuacan | Mexico | 100,000 | ±50,000 | 60,000–140,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
 | 10 | Pataliputra (Patna) | India | 100,000 | ±50,000 | 50,000–250,000 | ~1,200 ha fortified rectangle (Erdosy 1985); Xuanzang in 637 CE saw ~1,000 houses in its ruins |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Constantinople (Turkey) — 480,000**: Ward-Perkins: ~500,000 between 500 and 540 CE, with scholarly claims to 600,000 before the Justinianic Plague of 541-542 Sources: Mango, 'The Development of Constantinople as an Urban Centre' (medievalists.net copy) ; Mango 1990, 'Constantinople: the New Rome', in The Byzantines (Thames & Hudson) ; https://www.raco.cat/index.php/MemoriasRABL/article/download/23762/23596 ; https://doi.org/10.1017/9781108632614 ; Kaldellis in Bassett ed. 2022, A Cambridge Companion to Constantinople (CUP), ISBN 9781108498180 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Jiankang (China) — 450,000**: the Liang peak under northern refugee migration (Chittick 2020; Ge Jianxiong's register-based estimates) Sources: Chittick 2020, The Jiankang Empire in Chinese and World History (OUP), ISBN 9780190937546 ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Luoyang re-enters at 400,000 as the Northern Wei capital (493-534 CE); Kannauj absent here: Kanyakubja only rises under Harsha (606-647 CE)
 - **Justified Declines / Exits**: Rome 700,000 -> 100,000: the 455 CE Vandal sack and the 537-540 Gothic war ended annona-scale provisioning; Carthage exits: captured by the Vandals in 439 CE and reduced under Vandal and later Byzantine rule (the 533-534 reconquest did not restore its 300,000); Alexandria 250,000 -> 200,000 (Haas: late-antique contraction); Antioch 200,000 -> 150,000 (earthquakes of 526/528 CE, the 540 CE Persian sack); Pataliputra 250,000 -> 100,000 (Gupta collapse, Hun incursions c. 500 CE).
 - **Retroactive Re-estimates / Holds**: Jiankang 350,000 -> 450,000 before the Hou Jing rebellion's devastation (548-552 CE); Constantinople at its Justinianic ceiling, bounded above by the plague
-- **Displaced by Top-10 Cap**: Kannauj (Kanyakubja is not a royal seat until Harsha takes it c. 606 CE); Beth Lapat/Gundeshapur (Sasanian war-prison camp town; no survey of its residential area); Fustat (founded 641 CE, so absent)
+- **Outside the Ten-City Selection**: Kannauj (Kanyakubja is not a royal seat until Harsha takes it c. 606 CE); Beth Lapat/Gundeshapur (Sasanian war-prison camp town; no survey of its residential area); Fustat (founded 641 CE, so absent)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -78,8 +78,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Singh 1975, 'The Decline of Pataliputra', Proceedings of the Indian History Congress 36
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

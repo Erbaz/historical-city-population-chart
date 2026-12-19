@@ -2,7 +2,7 @@
 
 **Anchors** 14 of 39, 1000 BCE to 900 CE; 1 further dated figures
 **Peak band** 300,000-500,000 at 500 CE
-**Largest at** 600 CE
+**Highest inferred estimate in selection at** 600 CE
 **How the estimate is made** ~200,000 intramural and ~500,000 for greater Luoyang in the Later Han (Bielenstein 1976)
 
 ## The arc
@@ -25,11 +25,11 @@ Luoyang is the most persistent city in the series, carried at 15 of 25 anchors a
 - **600 CE** - 300,000-500,000. Within-window proxy for this column: 605 CE for Sui Luoyang; 589 CE for Jiankang's destruction; 606 CE for Harsha's accession at Kannauj. Northern Wei and Sui-Tang Luoyang: Yang Xuanzhi's Luoyang qielan ji, written 547 CE, describes the walled city's wards, markets and monasteries, and under the Tang the city is the eastern capital with its own registered households (Bielenstein 1976; Bielenstein 1947).
 - **700 CE** - 300,000-500,000. Northern Wei and Sui-Tang Luoyang: Yang Xuanzhi's Luoyang qielan ji, written 547 CE, describes the walled city's wards, markets and monasteries, and under the Tang the city is the eastern capital with its own registered households (Bielenstein 1976; Bielenstein 1947).
 - **800 CE** - 150,000-300,000. Late Tang Luoyang: the eastern capital after the An Lushan devastation of 755-763 CE and Huang Chao's capture in 880 CE, with the Tang registers under-counting garrison troops and refugee inflows (Bielenstein 1947). What happened: An Lushan's rebels took Luoyang in 756 CE and made it the capital of their Yan; three years of fighting around it, the tax collapse and the military governors who followed emptied the eastern residence of court and workshops (Twitchett 1979).
-- **900 CE** - 50,000-150,000. Late Tang Luoyang: the eastern capital after the An Lushan devastation of 755-763 CE and Huang Chao's capture in 880 CE, with the Tang registers under-counting garrison troops and refugee inflows (Bielenstein 1947). No estimate follows at the 1000 CE anchor. Luoyang continues below the cut-off here: the Song made Kaifeng the capital in 960 CE and left Luoyang a secondary Western Capital without its Tang granary administration (Bielenstein 1947). What happened: The tenth-century wars finished it: Huang Chao's army took Luoyang at the end of 880 CE and ran back through it in flight in 881, and the warlords who fought over it after that burned its wards and markets (Dalby 1979; Ge 1986).
+- **900 CE** - 50,000-150,000. Late Tang Luoyang: the eastern capital after the An Lushan devastation of 755-763 CE and Huang Chao's capture in 880 CE, with the Tang registers under-counting garrison troops and refugee inflows (Bielenstein 1947). No estimate follows at the 1000 CE anchor. Luoyang continues outside the ten-city selection here: the Song made Kaifeng the capital in 960 CE and left Luoyang a secondary Western Capital without its Tang granary administration (Bielenstein 1947). What happened: The tenth-century wars finished it: Huang Chao's army took Luoyang at the end of 880 CE and ran back through it in flight in 881, and the warlords who fought over it after that burned its wards and markets (Dalby 1979; Ge 1986).
 
 ## Columns without a figure
 
-- **200 BCE** - No estimate in this column. Luoyang leaves the table: the Han court moved west to Chang'an in 202 BCE and the city kept only its commandery-administration scale. What happened: Qin's conquest of 256 and 249 BCE ended Zhou royal rule at Luoyang and the First Emperor drew the empire's nobles, wealth and workshops west to Xianyang; the old eastern capital shrank to a commandery town (Liu & Chen 2012; Bielenstein 1947).
+- **200 BCE** - No estimate in this column. Luoyang leaves the ten-city selection: the Han court moved west to Chang'an in 202 BCE and the city kept only its commandery-administration scale. What happened: Qin's conquest of 256 and 249 BCE ended Zhou royal rule at Luoyang and the First Emperor drew the empire's nobles, wealth and workshops west to Xianyang; the old eastern capital shrank to a commandery town (Liu & Chen 2012; Bielenstein 1947).
 - **1000 CE** - No estimate in this column. Luoyang drops out here. What happened: The Song made Kaifeng the capital in 960 CE and Luoyang only the secondary Western Capital, so its garrison, granary administration and court trades moved east (Bielenstein 1947).
 
 ## Material changes

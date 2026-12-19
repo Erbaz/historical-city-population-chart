@@ -1,13 +1,13 @@
 # Datapoint 08 — 1400–1201 BCE
 
 **Anchor Year:** 1400 BCE (Proxy: None) | **Confidence:** Low-to-moderate; the Egyptian sequence is method-derived, the Shang and Aegean values rest on excavated footprints
-**Rank 1:** Thebes (Egypt) — 60,000 | **Area / Density:** Not established for Thebes at this anchor: the Waset temple-city footprint has no surveyed residential area km² / not established per km²
+**First-listed estimate:** Thebes (Egypt) — 60,000 | **Area / Density:** Not established for Thebes at this anchor: the Waset temple-city footprint has no surveyed residential area km² / not established per km²
 **Headline:** No per-century Egyptian population figures exist, so Thebes and Memphis are method-derived from footprint, not sourced totals.
 **On-screen card:** Ahmose I takes Avaris and expels the Hyksos c. 1530 BCE, ending the delta dynasty.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Thebes | Egypt | 60,000 | ±10,000 | 50,000–80,000 | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
 | 2 | Babylon | Iraq | ~45,000 | ±10,000 | ~28,000–60,000 (published 30,000–50,000) | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
@@ -20,7 +20,7 @@
 | 9 | Nineveh | Iraq | 15,000 | ±8,000 | 10,000–20,000 | ~750 ha inside the 12 km wall only after Sennacherib (705-690 BCE); provincial before that |
 | 10 | Hattusa | Turkey | 15,000 | ±8,000 | 10,000–20,000 | ~180 ha, but much of it temples, granaries and open ground (Seeher 2011: 2,300-20,000) |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Thebes (Egypt) — 60,000**: no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) Sources: Kemp 2006, Ancient Egypt: Anatomy of a Civilisation (Routledge) ; Hassan 1993, 'Population', in Dawn of Civilization (U. Chicago Press) ; https://doi.org/10.1038/sdata.2016.34
 - **2. Babylon (Iraq) — ~45,000**: the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) Linear interpolation between the dated anchors 1600 BCE and 1200 BCE, not a source estimate; published range at this anchor was 30,000–50,000; original basis: the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020). Sources: Van De Mieroop 1997, The Ancient Mesopotamian City (OUP) ; Marchetti, Bortolini, Menghi Sartorio, Orru & Zaina 2024, 'Long-Term Urban and Population Trends in the Southern Mesopotamian Floodplains', Journal of Archaeological Research 33:117-158, https://doi.org/10.1007/s10814-024-09197-3 ; Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292 ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Zhengzhou (Erligang/Shang walled city, inner town ~300 ha); Nineveh returns with the Middle Assyrian restoration of the Ishtar temple under Ashur-uballit I (c. 1363-1328 BCE); Mycenae (carried from this anchor on the late 16th-15th century citadel build-out)
 - **Justified Declines / Exits**: Avaris gone after the Hyksos expulsion (c. 1530 BCE); Erlitou exits: it loses its elite functions c. 1530-1500 BCE as Zhengzhou takes over; Kish exits with no figure of its own at this anchor: the new Kassite royal city drew off the region's royal role, leaving Kish a temple town (Knott 2016); Shangqiu falls out: no excavated Shang enclosure supports a town here once Zhengzhou is counted; Tiryns and Athens are not counted: each is a citadel of a few hectares at this anchor, so the compilation's 10,000-15,000 is not carried.
 - **Retroactive Re-estimates / Holds**: Babylon held at 40,000 through the Kassite period; Uruk held at 25,000 and Nippur at 20,000 on the Kassite temple endowments (Karaindash at the Inanna temple; the Ekur at Nippur); Thebes 30,000 -> 60,000 on the 18th-Dynasty temple economy (method-derived and disclosed)
-- **Displaced by Top-10 Cap**: none
+- **Outside the Ten-City Selection**: none
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -70,8 +70,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Schachner 2021, Hattusa: City of the Gods and Temples (Philipp von Zabern)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

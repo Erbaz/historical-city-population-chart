@@ -22,22 +22,22 @@ Carthage appears twice in this series because it was destroyed and rebuilt. The 
 
 ## Columns without a figure
 
-- **1 CE** - No estimate at this anchor. Carthage after the 146 BCE destruction: nothing fills the Punic shells until the Augustan refoundation of c. 29 BCE, and the colony only re-enters the table in the 2nd century CE. What happened: The refounded Colonia Iulia Concordia Carthago began as a veteran colony on the burned site and Africa's boom towns were still small, so the city only re-enters the table in the 2nd century CE (Lancel 1995).
-- **500 CE** - No estimate in this column. Carthage exits: captured by the Vandals in 439 CE and reduced under Vandal and later Byzantine rule (the 533-534 reconquest did not restore its 300,000). What happened: Geiseric took Carthage almost intact in October 439 CE; cut off from the imperial dole administration and ruled by an Arian military elite, it fell out of the world's largest (Liebeschuetz 2001).
-- **600 CE** - Still no estimate at this anchor. Carthage survives until 698 CE but falls below the cut-off under Vandal and Byzantine rule.
+- **1 CE** - No estimate at this anchor. Carthage after the 146 BCE destruction: nothing fills the Punic shells until the Augustan refoundation of c. 29 BCE, and the colony only re-enters the ten-city selection in the 2nd century CE. What happened: The refounded Colonia Iulia Concordia Carthago began as a veteran colony on the burned site and Africa's boom towns were still small, so the city only re-enters the ten-city selection in the 2nd century CE (Lancel 1995).
+- **500 CE** - No estimate in this column. Carthage exits: captured by the Vandals in 439 CE and reduced under Vandal and later Byzantine rule (the 533-534 reconquest did not restore its 300,000). What happened: Geiseric took Carthage almost intact in October 439 CE; cut off from the imperial dole administration and ruled by an Arian military elite, it ceased to be among the world's largest cities (Liebeschuetz 2001).
+- **600 CE** - Still no estimate at this anchor. Carthage survives until 698 CE but falls outside the ten-city selection under Vandal and Byzantine rule.
 - **800 CE** - Still no estimate at this anchor. Carthage absent: the Umayyad conquest of 698 CE ended the city, and Tunis took over (the old file still carried it at 500,000).
-- **900 CE** - Still no estimate at this anchor. Carthage is outside the table here: the Umayyad conquest of 698 CE ended the walled city and its harbour trade passed to Tunis.
+- **900 CE** - Still no estimate at this anchor. Carthage is outside the ten-city selection here: the Umayyad conquest of 698 CE ended the walled city and its harbour trade passed to Tunis.
 
 ## Material changes
 
 - **600 BCE, rises** (10,000 to 30,000 -> 50,000 to 150,000): Tyre broken by Babylon (573/572 BCE) and the Phoenician cities under Persia (539 BCE) left Carthage the motherland's trade; victory at Alalia in the 540s opened Sardinia and the west (Lancel 1995).
 - **400 BCE, rises** (50,000 to 150,000 -> 80,000 to 200,000): Under the Magonids from c. 550 BCE Carthage became the Punic metropolis: the Megara quarter, new harbours, temples and fleets against Syracuse packed the 300-325 ha core (Lancel 1995).
 - **200 BCE, falls** (100,000 to 250,000 -> 50,000 to 200,000): The First Punic War (264-241 BCE) cost Sicily and indemnities, the Mercenary War (240-238) followed, and Zama in 202 BCE imposed a 10,000-talent penalty and a tributary peace (Hoyos 2011).
-- **1 CE, figure ends** (50,000 to 200,000 -> no figure): The refounded Colonia Iulia Concordia Carthago began as a veteran colony on the burned site and Africa's boom towns were still small, so the city only re-enters the table in the 2nd century CE (Lancel 1995).
+- **1 CE, figure ends** (50,000 to 200,000 -> no figure): The refounded Colonia Iulia Concordia Carthago began as a veteran colony on the burned site and Africa's boom towns were still small, so the city only re-enters the ten-city selection in the 2nd century CE (Lancel 1995).
 - **200 CE, rises** (60,000 to 200,000 -> 100,000 to 250,000): Septimius Severus, African himself, enlarged Carthage and confirmed it as the hub of the African grain fleets; by c. 200 CE it was the second city of the Latin West (Liebeschuetz 2001).
 - **300 CE, rises** (100,000 to 250,000 -> 150,000 to 300,000): Third-century Africa's villas, olive presses and grain shipments kept Carthage growing as the proconsul's seat and the embarkation point of the dole that fed Rome (Wickham 2005).
 - **400 CE, rises** (150,000 to 300,000 -> 200,000 to 400,000): Fourth-century Africa was the West's richest province: Carthage, capital of the diocese and grain hub for both Romes, reached its ceiling just before the Vandal blow (Wickham 2005).
-- **500 CE, figure ends** (200,000 to 400,000 -> no figure): Geiseric took Carthage almost intact in October 439 CE; cut off from the imperial dole administration and ruled by an Arian military elite, it fell out of the world's largest (Liebeschuetz 2001).
+- **500 CE, figure ends** (200,000 to 400,000 -> no figure): Geiseric took Carthage almost intact in October 439 CE; cut off from the imperial dole administration and ruled by an Arian military elite, it ceased to be among the world's largest cities (Liebeschuetz 2001).
 
 ## Sources
 

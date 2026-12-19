@@ -6,7 +6,7 @@
 
 ## The arc
 
-Shanghai is a river-mouth county town that the treaties made a world city, and it appears in the table only twice because the boundaries used to measure it keep moving. The 1842-43 opening of the port, the steamship line that took the delta's canal trade off the Grand Canal, and the flood of refugees from the Taiping war of 1853-64 built the Chinese city and the concessions side by side; Chandler has it past a million by the 1900s and it passes the table's threshold only in the UN's 1950 series. That appearance and the 1950-79 period's state industry are what put it fifth in 2025: the Pudong New Area of 1990, the Yangshan deep-water port and the 2013 free-trade zone filled a built-up footprint of 803 square kilometres, yet File 19's 2000 row - drawn on the same grid before the Pudong build-out counted - leaves the city outside the table for one column. Its arc is therefore the clearest example in this table of a bar moving because the measuring line did.
+Shanghai is a river-mouth county town that the treaties made a world city, and it appears in the ten-city selection only twice because the boundaries used to measure it keep moving. The 1842-43 opening of the port, the steamship line that took the delta's canal trade off the Grand Canal, and the flood of refugees from the Taiping war of 1853-64 built the Chinese city and the concessions side by side; Chandler has it past a million by the 1900s and it passes the selection threshold only in the UN's 1950 series. That appearance and the 1950-79 period's state industry are why it carries the fifth-highest inferred estimate in 2025: the Pudong New Area of 1990, the Yangshan deep-water port and the 2013 free-trade zone filled a built-up footprint of 803 square kilometres, yet File 19's 2000 row - drawn on the same grid before the Pudong build-out counted - leaves the city outside the ten-city selection for one column. Its arc is therefore the clearest example in this selection of a bar moving because the measuring line did.
 
 ## Anchor by anchor
 
@@ -15,11 +15,11 @@ Shanghai is a river-mouth county town that the treaties made a world city, and i
 
 ## Columns without a figure
 
-- **2000 CE** - No estimate in this column. Shanghai drops out here. What happened: File 19's 2000 footprint predates the 1990-2010 CE Pudong build-out and the suburban metro, so the city sits below the cut-off here and returns to the table at the next anchor (Cao 2024).
+- **2000 CE** - No estimate in this column. Shanghai drops out here. What happened: File 19's 2000 footprint predates the 1990-2010 CE Pudong build-out and the suburban metro, so the city sits outside the ten-city selection here and returns to the ten-city selection at the next anchor (Cao 2024).
 
 ## Material changes
 
-- **2000 CE, figure ends** (4,200,000 to 4,500,000 -> no figure): File 19's 2000 footprint predates the 1990-2010 CE Pudong build-out and the suburban metro, so the city sits below the cut-off here and returns to the table at the next anchor (Cao 2024).
+- **2000 CE, figure ends** (4,200,000 to 4,500,000 -> no figure): File 19's 2000 footprint predates the 1990-2010 CE Pudong build-out and the suburban metro, so the city sits outside the ten-city selection here and returns to the ten-city selection at the next anchor (Cao 2024).
 
 ## Sources
 

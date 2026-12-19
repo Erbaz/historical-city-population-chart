@@ -1,13 +1,13 @@
 # Datapoint 32 — 1600–1699 CE
 
 **Anchor Year:** 1600 CE (Proxy: None) | **Confidence:** Low-to-moderate: Japan and France rest on dated counts, China on two reconstructions that differ by a factor of two, the Ottoman and Mughal cases on registers read through a chronicle
-**Rank 1:** Beijing (China) — 900,000 | **Area / Density:** Not established: the Ming wall circuits of Beijing are surveyed, but no published study gives a built-up area for the city at this anchor, so no density is derived km² / not established per km²
-**Headline:** The Tokugawa peace and the Ming textile boom put the Yangzi delta and the Kansai at the head of the world's cities for the first time, while the Atlantic trades begin to pull finance away from Venice and Aleppo.
+**First-listed estimate:** Beijing (China) — 900,000 | **Area / Density:** Not established: the Ming wall circuits of Beijing are surveyed, but no published study gives a built-up area for the city at this anchor, so no density is derived km² / not established per km²
+**Headline:** The Tokugawa peace and the Ming textile boom expanded the Yangzi delta and the Kansai while the Atlantic trades begin to pull finance away from Venice and Aleppo.
 **On-screen card:** Edo's castle town, Osaka's rice warehouses and London's brick suburbs overtake the old Mediterranean cities.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Beijing | China | 900,000 | ±500,000 | 700,000–1,240,000 | late-Ming Peking before the 1644 CE fall: Chandler's class-C built-up reading is 706,000 for 1600 while Xu, van Leeuwen & van Zanden reconstruct 1,240,000 for the 1630s from grain consumption, so the band holds both and no register survives to settle them |
 | 2 | Hangzhou | China | 550,000 | ±300,000 | 300,000–1,000,000 | the Yangzi delta market city: Chandler reads 270,000 for the walled fu, the rice-consumption reconstruction of Xu et al. puts about 1,000,000 in the 1630s, and the difference is the suburban belt the county registers never counted |
@@ -17,10 +17,10 @@
 | 6 | Suzhou | China | 300,000 | ±100,000 | 150,000–500,000 | the empire's textile workshop city at the head of the canal: Chandler's 134,000 is the walled fu, while the delta reading of roughly half a million covers the eight counties of the market network, so the two figures are not the same place |
 | 7 | Paris | France | 220,000 | ±10,000 | 200,000–245,000 | the baptism and burial rolls of the thirty-two parishes, modelled by Blanchet & Biraben against the taille fragments; Chandler's 245,000 for 1600 sits at the top of that range and de Vries's European series is the check on it |
 | 8 | London | UK | 220,000 | ±100,000 | 187,000–230,000 | the Bills of Mortality parishes plus the liberties outside the walls: Chandler's 187,000 is the floor and Harding's review of the 1550-1700 evidence puts the 1630s near a quarter million, with the growth checked against the muster and hearth returns |
-| 9 | Naples | Italy | 210,000 | ±10,000 | 180,000–230,000 | the viceregal capital's fiscal hearth and baptism series, read through Muto's account of the Neapolitan debate; the topos of the largest city of Italy is contested there, and Chandler's 224,110 for 1600 is the ceiling used here |
+| 9 | Naples | Italy | 210,000 | ±10,000 | 180,000–230,000 | the viceregal capital's fiscal hearth and baptism series, read through Muto's account of the Neapolitan debate; the topos of Naples as Italy's leading city is contested there, and Chandler's 224,110 for 1600 is the ceiling used here |
 | 10 | Cairo | Egypt | 200,000 | ±100,000 | 150,000–250,000 | an Ottoman provincial capital counted from the waqf and tax-farming records rather than any register: Raymond's survey of the Arab cities gives the shape and Chandler's class-C figure of 200,000 for 1600 the scale, with Bulaq's port included |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Beijing (China) — 900,000**: the capital inside the 1553 CE outer wall, its artisan wards and the Grand Canal grain that made a court of that size possible Sources: Xu, van Leeuwen & van Zanden 2018, 'Urbanization in China, ca. 1100-1900', Frontiers of Economics in China 13(3):322-368, Table 12; open-access PDF via the authors' KNAW repository record https://pure.knaw.nl/portal/en/publications/urbanization-in-china-ca-11001900 (no DOI is registered for it) ; https://doi.org/10.1017/9781108587334.010  (Cao, Dong & von Glahn 2022, 'Population Change', in Brand, Frank & Takeda eds, The Cambridge Economic History of China, vol. 1, CUP) ; Naquin 2000, Peking: Temples and City Life, 1400-2000 (UC Press), ISBN 0520219910 - the inner/outer city, bannerrights and temple-fair catchments for Qing Beijing ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; Chandler 1987 as transcribed in Reba, Reitsma & Seto 2016, table 'Chandler Population Data' (figshare https://doi.org/10.6084/m9.figshare.2059494, file chandlerV2.csv at https://ndownloader.figshare.com/files/5407640, fetched 2026-12-11). Chandler's own definition, quoted in the paper: 'an urban area including suburbs lying outside of the municipal area, and omitting farmland lying within the municipality' ; https://doi.org/10.1038/sdata.2016.34
 - **2. Hangzhou (China) — 550,000**: the silk finishing and canal junction that the Qing kept as the delta's entrepot, with the weaving quarters lying outside the Ming wall Sources: Xu, van Leeuwen & van Zanden 2018, 'Urbanization in China, ca. 1100-1900', Frontiers of Economics in China 13(3):322-368, Table 12; open-access PDF via the authors' KNAW repository record https://pure.knaw.nl/portal/en/publications/urbanization-in-china-ca-11001900 (no DOI is registered for it) ; https://doi.org/10.1017/9781108587334.010  (Cao, Dong & von Glahn 2022, 'Population Change', in Brand, Frank & Takeda eds, The Cambridge Economic History of China, vol. 1, CUP) ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; Chandler 1987 as transcribed in Reba, Reitsma & Seto 2016, table 'Chandler Population Data' (figshare https://doi.org/10.6084/m9.figshare.2059494, file chandlerV2.csv at https://ndownloader.figshare.com/files/5407640, fetched 2026-12-11). Chandler's own definition, quoted in the paper: 'an urban area including suburbs lying outside of the municipal area, and omitting farmland lying within the municipality' ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Osaka, Suzhou and London enter on their first defensible counts; Naples enters as the hearth series of the kingdom's capital become usable
 - **Justified Declines / Exits**: Constantinople 110,000 -> 350,000 is the recovery of a capital, not a re-reading: the water supply, the imperial building campaigns and the Galata suburbs of the late 1500s CE refilled the peninsula.
 - **Retroactive Re-estimates / Holds**: Beijing 500,000 -> 900,000 on the completion of the outer wall in 1553 CE and the refill of the artisan wards, with the band widened to hold both modern reconstructions; Kyoto 160,000 -> 350,000 on Hideyoshi's wall of the 1580s CE and the 1634 count of more than 410,000, which the Cambridge history then reduces to 350,000 by 1700 CE; Paris 200,000 -> 220,000 on the rolls after Henry IV's entry of 1594 CE; Cairo held at 200,000 within one band as an Ottoman provincial capital whose register base is thin but continuous
-- **Displaced by Top-10 Cap**: Isfahan, made a Safavid capital in 1598 CE but counted only by travelers whose claims the specialist literature labels speculation, with no quasi-official count before the 1870s; Florence, Milan, Seville and Lisbon below the cut-off; Delhi and Agra: Akbar held court at Agra and then Fatehpur Sikri from 1571 CE, so Delhi stayed a provincial town until Shah Jahan refounded it as Shahjahanabad from 1639 CE, and the Mughal accounts give households rather than totals; Potosi, whose silver was discovered in 1545 CE and whose assize town outgrew most of Europe; Suzhou's satellite towns of Songjiang and Jiaxing on Ming registers alone
+- **Outside the Ten-City Selection**: Isfahan, made a Safavid capital in 1598 CE but counted only by travelers whose claims the specialist literature labels speculation, with no quasi-official count before the 1870s; Florence, Milan, Seville and Lisbon outside the ten-city selection; Delhi and Agra: Akbar held court at Agra and then Fatehpur Sikri from 1571 CE, so Delhi stayed a provincial town until Shah Jahan refounded it as Shahjahanabad from 1639 CE, and the Mughal accounts give households rather than totals; Potosi, whose silver was discovered in 1545 CE and whose assize town outgrew most of Europe; Suzhou's satellite towns of Songjiang and Jiaxing on Ming registers alone
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -71,8 +71,8 @@ No census exists for any city in this row. The figures are built-up-area and fis
 - Creswell 1932-60, Early Muslim Architecture (Oxford: Clarendon Press) - the measured Fatimid, Ayyubid and Mamluk fabric of Cairo and Fustat, which is what an area-based reading of the medieval city rests on; no ISBN is attached to the multi-volume Clarendon edition
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

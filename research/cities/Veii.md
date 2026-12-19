@@ -6,7 +6,7 @@
 
 ## The arc
 
-Veii was the rival: an Etruscan city of 20,000-30,000 controlling the Tiber's salt road only ten kilometres from Rome, and Rome's single most important early adversary. Rome took it in 396 BCE after a decade-long siege, divided its territory among Roman citizens, and the rival settlement shrank to a small town; its one appearance in the table, at 600 BCE, is the last generation of its independence.
+Veii was the rival: an Etruscan city of 20,000-30,000 controlling the Tiber's salt road only ten kilometres from Rome, and Rome's single most important early adversary. Rome took it in 396 BCE after a decade-long siege, divided its territory among Roman citizens, and the rival settlement shrank to a small town; its one appearance in the ten-city selection, at 600 BCE, is the last generation of its independence.
 
 ## Anchor by anchor
 

@@ -2,12 +2,12 @@
 
 **Anchors** 11 of 39, 400 BCE to 700 CE
 **Peak band** 300,000-500,000 at 1 CE
-**Largest at** 300 BCE, 200 BCE
+**Highest inferred estimate in selection at** 300 BCE, 200 BCE
 **How the estimate is made** 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak
 
 ## The arc
 
-Alexander founded the city in 331 BCE on a strip between the sea and Lake Mareotis and Ptolemy I made it a capital from 305/304 BCE; the royal quarters, the Mouseion and Library, the Pharos and the twin harbours drew Greeks, Egyptians, Jews and Persians into a grid city of some 920-1,000 hectares. It is second at nearly every anchor from 300 BCE to 200 CE because it was the grain port of the eastern Mediterranean - 300,000-500,000 people, with Scheidel's caution that Egyptian agricultural surplus set the ceiling. Its fall is a sequence of transfers rather than one catastrophe: Diocletian's siege of 297-298 CE after Zenobia's takeover razed quarters, Constantine took the court in 330, and Amr ibn al-As captured the city in 641/642 CE and moved the garrison, the administration and the customs to Fustat.
+Alexander founded the city in 331 BCE on a strip between the sea and Lake Mareotis and Ptolemy I made it a capital from 305/304 BCE; the royal quarters, the Mouseion and Library, the Pharos and the twin harbours drew Greeks, Egyptians, Jews and Persians into a grid city of some 920-1,000 hectares. It is listed second at nearly every anchor from 300 BCE to 200 CE because it was the grain port of the eastern Mediterranean - 300,000-500,000 people, with Scheidel's caution that Egyptian agricultural surplus set the ceiling. Its fall is a sequence of transfers rather than one catastrophe: Diocletian's siege of 297-298 CE after Zenobia's takeover razed quarters, Constantine took the court in 330, and Amr ibn al-As captured the city in 641/642 CE and moved the garrison, the administration and the customs to Fustat.
 
 ## Anchor by anchor
 
@@ -20,12 +20,12 @@ Alexander founded the city in 331 BCE on a strip between the sea and Lake Mareot
 - **400 CE** - 150,000-400,000. Roman Alexandria: the empire's second city and the grain-egress port, damaged by the 115-117 CE Diaspora revolt and by the siege of 297-298 CE. The evidence is papyrological, cemetery-based and rhetorical, never a census (Delia 1988; Haas 1997). What happened: With Constantinople the imperial residence from 330 CE, Alexandria lost the court and part of its grain traffic, and the Brucheion palaces stood largely empty (Haas 1997).
 - **500 CE** - 150,000-300,000. Roman Alexandria: the empire's second city and the grain-egress port, damaged by the 115-117 CE Diaspora revolt and by the siege of 297-298 CE. The evidence is papyrological, cemetery-based and rhetorical, never a census (Delia 1988; Haas 1997).
 - **600 CE** - 150,000-200,000. Roman Alexandria: the empire's second city and the grain-egress port, damaged by the 115-117 CE Diaspora revolt and by the siege of 297-298 CE. The evidence is papyrological, cemetery-based and rhetorical, never a census (Delia 1988; Haas 1997).
-- **700 CE** - 100,000-150,000. 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak. No estimate follows at the 800 CE anchor. Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it above the cut-off). What happened: Amr ibn al-As took the city in 641/642 CE; with Fustat carrying the garrison, the administration and the customs from 641 onward, Egypt's old metropolis lost the machinery of its size (Haas 1997).
+- **700 CE** - 100,000-150,000. 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak. No estimate follows at the 800 CE anchor. Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it in the ten-city selection). What happened: Amr ibn al-As took the city in 641/642 CE; with Fustat carrying the garrison, the administration and the customs from 641 onward, Egypt's old metropolis lost the machinery of its size (Haas 1997).
 
 ## Columns without a figure
 
-- **800 CE** - No estimate at this anchor. Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it above the cut-off). What happened: The draw-off to Fustat and its Abbasid garrison suburbs deepened through the eighth century, and no specialist estimate keeps early-Islamic Alexandria in the world's largest (Haas 1997).
-- **900 CE** - Still no estimate at this anchor. Alexandria stays below the cut-off at ~80,000 after the shift of power to Fustat/Cairo.
+- **800 CE** - No estimate at this anchor. Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it in the ten-city selection). What happened: The draw-off to Fustat and its Abbasid garrison suburbs deepened through the eighth century, and no specialist estimate keeps early-Islamic Alexandria among the world's largest cities (Haas 1997).
+- **900 CE** - Still no estimate at this anchor. Alexandria stays outside the ten-city selection at ~80,000 after the shift of power to Fustat/Cairo.
 
 ## Material changes
 
@@ -34,11 +34,11 @@ Alexander founded the city in 331 BCE on a strip between the sea and Lake Mareot
 - **300 CE, falls** (300,000 to 500,000 -> 200,000 to 450,000): Zenobia's takeover and Domitius Domitianus' revolt brought civil war and Diocletian's siege of 297-298 CE: quarters were razed, the council purged and the city's privileges revoked (Haas 1997).
 - **400 CE, falls** (200,000 to 450,000 -> 150,000 to 400,000): With Constantinople the imperial residence from 330 CE, Alexandria lost the court and part of its grain traffic, and the Brucheion palaces stood largely empty (Haas 1997).
 - **700 CE, falls** (150,000 to 200,000 -> 100,000 to 150,000): Amr ibn al-As took the city in 641/642 CE; with Fustat carrying the garrison, the administration and the customs from 641 onward, Egypt's old metropolis lost the machinery of its size (Haas 1997).
-- **800 CE, figure ends** (100,000 to 150,000 -> no figure): The draw-off to Fustat and its Abbasid garrison suburbs deepened through the eighth century, and no specialist estimate keeps early-Islamic Alexandria in the world's largest (Haas 1997).
+- **800 CE, figure ends** (100,000 to 150,000 -> no figure): The draw-off to Fustat and its Abbasid garrison suburbs deepened through the eighth century, and no specialist estimate keeps early-Islamic Alexandria among the world's largest cities (Haas 1997).
 
 ## Named in the anchor notes (1)
 
-- **800 CE** - Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it above the cut-off)
+- **800 CE** - Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it in the ten-city selection)
 
 ## Sources
 

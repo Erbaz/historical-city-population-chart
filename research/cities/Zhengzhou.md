@@ -10,16 +10,16 @@ Erligang Zhengzhou was a planned Shang royal city of massive rammed-earth walls,
 
 ## Anchor by anchor
 
-- **1400 BCE** - 20,000-30,000. Inner city ~300 ha (Erligang); declines after c. 1400 BCE. No estimate follows at the 1200 BCE anchor. The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the table (Keightley 1999).
+- **1400 BCE** - 20,000-30,000. Inner city ~300 ha (Erligang); declines after c. 1400 BCE. No estimate follows at the 1200 BCE anchor. The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the ten-city selection (Keightley 1999).
 
 ## Columns without a figure
 
-- **1200 BCE** - No estimate in this column. Zhengzhou declined after c. 1400 BCE in favour of Anyang. What happened: The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the table (Keightley 1999).
+- **1200 BCE** - No estimate in this column. Zhengzhou declined after c. 1400 BCE in favour of Anyang. What happened: The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the ten-city selection (Keightley 1999).
 - **1000 BCE** - Still no estimate at this anchor. Zhengzhou is absent here: eclipsed by Anyang after c. 1400 BCE and never re-urbanised at scale (Liu & Chen 2012).
 
 ## Material changes
 
-- **1200 BCE, figure ends** (20,000 to 30,000 -> no figure): The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the table (Keightley 1999).
+- **1200 BCE, figure ends** (20,000 to 30,000 -> no figure): The Shang court is withdrawn from Zhengzhou about 1400 BCE and re-established north at Yin; when King Pangeng settles the court there c. 1300 BCE the bronzes, the workshops and the royal tombs follow, and the old city drops out of the ten-city selection (Keightley 1999).
 
 ## Sources
 

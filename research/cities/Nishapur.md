@@ -14,11 +14,11 @@ Nishapur was Merv's twin in Khurasan: the twin towns of Nishapur and Kanarudih, 
 
 ## Columns without a figure
 
-- **1300 CE** - No estimate in this column. Nishapur gone with it in 1221 CE, the same destruction of the qanat network that ends Khurasan's city network (Morgan 1986). What happened: Nishapur was sacked in 1221 CE in the same Khurasan campaign and its qanat network collapsed; the town shrank beside the ruin and no later medieval figure reaches the table (Morgan 1986; Barthold 1977).
+- **1300 CE** - No estimate in this column. Nishapur gone with it in 1221 CE, the same destruction of the qanat network that ends Khurasan's city network (Morgan 1986). What happened: Nishapur was sacked in 1221 CE in the same Khurasan campaign and its qanat network collapsed; the town shrank beside the ruin and no later medieval figure reaches the ten-city selection (Morgan 1986; Barthold 1977).
 
 ## Material changes
 
-- **1300 CE, figure ends** (100,000 to 200,000 -> no figure): Nishapur was sacked in 1221 CE in the same Khurasan campaign and its qanat network collapsed; the town shrank beside the ruin and no later medieval figure reaches the table (Morgan 1986; Barthold 1977).
+- **1300 CE, figure ends** (100,000 to 200,000 -> no figure): Nishapur was sacked in 1221 CE in the same Khurasan campaign and its qanat network collapsed; the town shrank beside the ruin and no later medieval figure reaches the ten-city selection (Morgan 1986; Barthold 1977).
 
 ## Named in the anchor notes (2)
 

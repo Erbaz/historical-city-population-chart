@@ -1,13 +1,13 @@
 # Datapoint 12 — 600–401 BCE
 
 **Anchor Year:** 600 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Babylon and the Yan/Qi capitals have surveyed areas, the Italian and Egyptian values are modelled
-**Rank 1:** Babylon (Iraq) — 175,000 | **Area / Density:** 8.5 km² / 20,588 per km²
-**Headline:** Babylon's leading value now rests on the 850-900 ha walled area, not on a compilation table alone.
+**First-listed estimate:** Babylon (Iraq) — 175,000 | **Area / Density:** 8.5 km² / 20,588 per km²
+**Headline:** Babylon's first-listed estimate now rests on the 850-900 ha walled area, not on a compilation table alone.
 **On-screen card:** Nebuchadnezzar II rebuilds Babylon into the largest walled city the world had yet seen.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Babylon | Iraq | 175,000 | ±10,000 | 150,000–200,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
 | 2 | Linzi | China | 80,000 | ±40,000 | 60,000–150,000 | 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling |
@@ -20,7 +20,7 @@
 | 9 | Rome | Italy | 35,000 | ±10,000 | 25,000–50,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 10 | Veii | Italy | 25,000 | ±10,000 | 20,000–30,000 | ~190 ha walled x 100-150/ha; destroyed and abandoned in 396 BCE |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Babylon (Iraq) — 175,000**: Nebuchadnezzar II's 850-900 ha walled city at 150-250 persons/ha gives 150,000-200,000 (Van De Mieroop 1997; Baker; George) Sources: Van De Mieroop 1997, The Ancient Mesopotamian City (OUP) ; Marchetti, Bortolini, Menghi Sartorio, Orru & Zaina 2024, 'Long-Term Urban and Population Trends in the Southern Mesopotamian Floodplains', Journal of Archaeological Research 33:117-158, https://doi.org/10.1007/s10814-024-09197-3 ; Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Linzi (China) — 80,000**: 900-1,500 ha walled; the Shiji's 70,000 households versus archaeological scaling Sources: von Falkenhausen 2006, Chinese Society in the Age of Confucius (Cotsen Institute), ISBN 9781931707094 ; Shelach 2015, Early State Formation in China (Routledge) ; https://doi.org/10.1038/sdata.2016.34
@@ -35,10 +35,10 @@
 
 ## Cross-Period Trajectory & Reconciliation
 
-- **Rises / New Entrants**: Rome enters the table at 35,000 - it was absent from the earlier rows of the dataset; Veii and the Etruscan cities at their maximum; Marib removed: no peer-reviewed estimate supports 45,000; Jerusalem removed: destroyed by Nebuchadnezzar in 586 BCE and largely unoccupied through this period
+- **Rises / New Entrants**: Rome enters the ten-city selection at 35,000 - it was absent from the earlier rows of the dataset; Veii and the Etruscan cities at their maximum; Marib removed: no peer-reviewed estimate supports 45,000; Jerusalem removed: destroyed by Nebuchadnezzar in 586 BCE and largely unoccupied through this period
 - **Justified Declines / Exits**: Nineveh exits: sacked and destroyed in 612 BCE by the Babylonians and Medes; Nimrud exits with the same sack of 612 BCE: Kalhu was burnt and never re-urbanised, shrinking to a village on the mound; Thebes 40,000 held after the 663 BCE sack, then declines at the next anchor; Xiadu 20,000 -> 60,000 (a rise, logged here as the anchor moves) as Yan's southern seat consolidates after the partition of Jin in 453 BCE; King Zhao's patronage, 311-279 BCE, belongs to the next columns.
 - **Retroactive Re-estimates / Holds**: Kaushambi held at 60,000 as the leading Kuru-Panchala city before Pataliputra overtakes it
-- **Displaced by Top-10 Cap**: Cerveteri 20,000 (displaced by the table's cut-off); Susa; Marib
+- **Outside the Ten-City Selection**: Cerveteri 20,000 (outside the ten-city selection); Susa; Marib
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -71,8 +71,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.3389/fhumd.2025.1569997
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

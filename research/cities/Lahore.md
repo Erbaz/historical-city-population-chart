@@ -5,7 +5,7 @@
 
 ## The arc
 
-Lahore is the oldest continuously great city of the Punjab and one this series can date but not number. The Ghaznavid and then Mughal provincial capital, Shah Jahan's birthplace, the walled city with the fort, the Badshahi mosque of 1673 and the Shahi markets, appears in every gazetteer of the Sultanate and Mughal periods and in the Ain-i-Akbari's urban listings; the Sikh state of Ranjit Singh and the British annexation of 1849 brought the railway, the Cantt and the University town. No pre-modern count survives for it, and the colonial census of the walled city is not the agglomeration the UN series measures, so Lahore stays a surveyed neighbour of the table here - growing on the 1947 partition migration and on the Punjab's rural-to-urban shift, and counted in the 100-largest tables rather than in this table.
+Lahore is the oldest continuously great city of the Punjab and one this series can date but not number. The Ghaznavid and then Mughal provincial capital, Shah Jahan's birthplace, the walled city with the fort, the Badshahi mosque of 1673 and the Shahi markets, appears in every gazetteer of the Sultanate and Mughal periods and in the Ain-i-Akbari's urban listings; the Sikh state of Ranjit Singh and the British annexation of 1849 brought the railway, the Cantt and the University town. No pre-modern count survives for it, and the colonial census of the walled city is not the agglomeration the UN series measures, so Lahore stays a surveyed neighbour of the ten-city selection here - growing on the 1947 partition migration and on the Punjab's rural-to-urban shift, and counted in the 100-largest tables rather than in this selection.
 
 ## Sources
 

@@ -15,11 +15,11 @@ Larsa was the southern rival that nearly made a dynasty of the sea kings' countr
 
 ## Columns without a figure
 
-- **1600 BCE** - No estimate in this column. Larsa exits: Babylon took the town c. 1740 BCE and occupation contracted onto the Ebabbar temple precinct at Senkereh. What happened: Babylon took Larsa c. 1740 BCE after crushing the southern revolts; stripped of the dynasty of Gungunum and Rim-Sin I, occupation contracted onto the Ebabbar sun-god temple at Senkereh and the town fell below the cut-off (Van De Mieroop 1997).
+- **1600 BCE** - No estimate in this column. Larsa exits: Babylon took the town c. 1740 BCE and occupation contracted onto the Ebabbar temple precinct at Senkereh. What happened: Babylon took Larsa c. 1740 BCE after crushing the southern revolts; stripped of the dynasty of Gungunum and Rim-Sin I, occupation contracted onto the Ebabbar sun-god temple at Senkereh and the town fell outside the ten-city selection (Van De Mieroop 1997).
 
 ## Material changes
 
-- **1600 BCE, figure ends** (20,000 to 40,000 -> no figure): Babylon took Larsa c. 1740 BCE after crushing the southern revolts; stripped of the dynasty of Gungunum and Rim-Sin I, occupation contracted onto the Ebabbar sun-god temple at Senkereh and the town fell below the cut-off (Van De Mieroop 1997).
+- **1600 BCE, figure ends** (20,000 to 40,000 -> no figure): Babylon took Larsa c. 1740 BCE after crushing the southern revolts; stripped of the dynasty of Gungunum and Rim-Sin I, occupation contracted onto the Ebabbar sun-god temple at Senkereh and the town fell outside the ten-city selection (Van De Mieroop 1997).
 
 ## Sources
 

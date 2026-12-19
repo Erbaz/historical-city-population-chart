@@ -1,13 +1,13 @@
 # Datapoint 06 — 1800–1601 BCE
 
 **Anchor Year:** 1800 BCE (Proxy: None) | **Confidence:** Low-to-moderate; Mari and Larsa are anchored by excavation, Babylon's Old Babylonian footprint is debated
-**Rank 1:** Babylon (Iraq) — 60,000 | **Area / Density:** Not established for Babylon at this anchor: the Old Babylonian levels lie under the modern water table, and the ~850-900 ha walled area is Nebuchadnezzar II's, six centuries later km² / not established per km²
+**First-listed estimate:** Babylon (Iraq) — 60,000 | **Area / Density:** Not established for Babylon at this anchor: the Old Babylonian levels lie under the modern water table, and the ~850-900 ha walled area is Nebuchadnezzar II's, six centuries later km² / not established per km²
 **Headline:** Erlitou's maximum is c. 1750-1600 BCE, so it is carried at the 1600 BCE anchor rather than here.
 **On-screen card:** Hammurabi makes Babylon the seat of a kingdom that briefly holds all of Sumer.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Babylon | Iraq | 60,000 | ±10,000 | 40,000–80,000 | the ~850-900 ha walled area is Nebuchadnezzar II's; no areal figure exists for the earlier town, because the Old Babylonian levels lie under a high water table (Van De Mieroop 1997; Radner 2020) |
 | 2 | Thebes | Egypt | 40,000 | ±10,000 | 25,000–50,000 | no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) |
@@ -20,7 +20,7 @@
 | 9 | Memphis | Egypt | 20,000 | ±10,000 | 15,000–30,000 | footprint disputed; the compilation's 30,000 is an upper-end reading (Love 2003) |
 | 10 | Nippur | Iraq | 20,000 | ±10,000 | 15,000–25,000 | compilation-derived; religious charter city with no residential survey |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Babylon (Iraq) — 60,000**: Hammurabi's capital (1792-1750 BCE); the Old Babylonian footprint is contested, giving 40,000-80,000 Sources: Van De Mieroop 1997, The Ancient Mesopotamian City (OUP) ; Marchetti, Bortolini, Menghi Sartorio, Orru & Zaina 2024, 'Long-Term Urban and Population Trends in the Southern Mesopotamian Floodplains', Journal of Archaeological Research 33:117-158, https://doi.org/10.1007/s10814-024-09197-3 ; Radner 2020, A Short History of Babylon (I.B. Tauris/Bloomsbury), https://doi.org/10.5040/9781350138292 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Thebes (Egypt) — 40,000**: no per-century specialist figure exists; method-derived from the temple-city footprint (Kemp's household method) Sources: Kemp 2006, Ancient Egypt: Anatomy of a Civilisation (Routledge) ; Hassan 1993, 'Population', in Dawn of Civilization (U. Chicago Press) ; https://doi.org/10.1038/sdata.2016.34
@@ -36,9 +36,9 @@
 ## Cross-Period Trajectory & Reconciliation
 
 - **Rises / New Entrants**: Babylon (Hammurabi, 1792 BCE); Thebes (12th-Dynasty reunification)
-- **Justified Declines / Exits**: Memphis 30,000 -> 20,000 as the 12th-Dynasty court concentrated on the Fayum rather than the old capital; Mohenjo-daro 40,000 -> 30,000 with the Late Harappan deurbanisation (c. 1900 BCE); it is gone by the next anchor; Isin 25,000 -> 20,000 after losing Ur c. 1923 BCE and its canals c. 1900-1800 BCE (captured by Rim-Sin I c. 1793 BCE), and it leaves the table at this anchor.
-- **Retroactive Re-estimates / Holds**: Larsa held at 30,000 on the way to its Rim-Sin I peak (1763-1740 BCE); Nippur held at 20,000 on the Ekur's endowments rather than on a residential survey; Umma falls below the table: the Ur III administration that made the province visible in the archives ended with the Elamite overthrow of Ur c. 2004 BCE, and in the same region Umm al-Aqarib was abandoned when its channel shifted and the neighbouring land turned to swamp, leaving mounds no expedition has areally surveyed (Almamori 2014b; Bartash 2015); Lagash-Girsu falls below the table: the Elamite sack c. 2005-2004 BCE ended the Ur III royal endowments and the Isin-Larsa canal wars contracted the southern irrigation network, so the mound stayed occupied but below town scale (Marchetti et al. 2024; Van De Mieroop 1997)
-- **Displaced by Top-10 Cap**: none
+- **Justified Declines / Exits**: Memphis 30,000 -> 20,000 as the 12th-Dynasty court concentrated on the Fayum rather than the old capital; Mohenjo-daro 40,000 -> 30,000 with the Late Harappan deurbanisation (c. 1900 BCE); it is gone by the next anchor; Isin 25,000 -> 20,000 after losing Ur c. 1923 BCE and its canals c. 1900-1800 BCE (captured by Rim-Sin I c. 1793 BCE), and it leaves the ten-city selection at this anchor.
+- **Retroactive Re-estimates / Holds**: Larsa held at 30,000 on the way to its Rim-Sin I peak (1763-1740 BCE); Nippur held at 20,000 on the Ekur's endowments rather than on a residential survey; Umma falls outside the ten-city selection: the Ur III administration that made the province visible in the archives ended with the Elamite overthrow of Ur c. 2004 BCE, and in the same region Umm al-Aqarib was abandoned when its channel shifted and the neighbouring land turned to swamp, leaving mounds no expedition has areally surveyed (Almamori 2014b; Bartash 2015); Lagash-Girsu falls outside the ten-city selection: the Elamite sack c. 2005-2004 BCE ended the Ur III royal endowments and the Isin-Larsa canal wars contracted the southern irrigation network, so the mound stayed occupied but below town scale (Marchetti et al. 2024; Van De Mieroop 1997)
+- **Outside the Ten-City Selection**: none
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -66,8 +66,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Brinkman 1968, A Political History of Post-Kassite Babylonia 1158-722 B.C. (Analecta Orientalia 43, Pontificium Institutum Biblicum)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

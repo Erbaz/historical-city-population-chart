@@ -1,15 +1,15 @@
 # Datapoint 35 — 1850–1899 CE
 
 **Anchor Year:** 1850 CE (Proxy: None) | **Confidence:** Moderate-to-high for Britain and the United States, where printed enumerations exist; moderate for continental Europe; low for the Qing and Ottoman figures
-**Rank 1:** London (UK) — 2,362,000 | **Area / Density:** Not established: the 1851 district of London is defined by its sewers commission rather than by a built-up area, and no contemporary survey publishes one, so no density is derived km² / not established per km²
-**Headline:** The 1851 enumeration of the Metropolis makes London twice the size of any city in this table, and the Opium War's treaty ports begin to move China's commerce from Canton and the Grand Canal to the sea.
+**First-listed estimate:** London (UK) — 2,362,000 | **Area / Density:** Not established: the 1851 district of London is defined by its sewers commission rather than by a built-up area, and no contemporary survey publishes one, so no density is derived km² / not established per km²
+**Headline:** The 1851 enumeration of the Metropolis makes London twice the size of any other city in this selection, and the Opium War's treaty ports begin to move China's commerce from Canton and the Grand Canal to the sea.
 **On-screen card:** London becomes the first city counted by its own government at two million, and the first the world calls metropolis.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
-| 1 | London | UK | 2,362,000 | ±100,000 | 2,320,000–2,450,000 | the Metropolitan Commission of Sewers district enumerated in 1851 and printed by Farr: 2,362,236 against Chandler's class-C 2,320,000 for 1850. This is the first figure for a leading city in the series that a published census print carries |
+| 1 | London | UK | 2,362,000 | ±100,000 | 2,320,000–2,450,000 | the Metropolitan Commission of Sewers district enumerated in 1851 and printed by Farr: 2,362,236 against Chandler's class-C 2,320,000 for 1850. This is the first figure for a first-listed city in the series that a published census print carries |
 | 2 | Beijing | China | 1,648,000 | ±100,000 | 1,500,000–1,800,000 | Chandler's 1,648,000 for 1850, at the end of the Qing century that tripled China's cities without a census; the band refuses the higher tradition and the lower wall-only reading |
 | 3 | Paris | France | 1,400,000 | ±100,000 | 1,314,000–1,600,000 | Chandler's 1,314,000 for 1850, which counts the faubourgs beyond the octroi wall: the administrative Seine department reached further still, and Haussmann's annexation of 1860 CE moved the boundary over all of them |
 | 4 | Guangzhou | China | 900,000 | ±100,000 | 875,000–1,100,000 | Chandler's 875,000 for 1850 for the city and its river suburbs; the treaty port of 1844 CE moved the foreign trade to Shanghai within a decade, which is why the upper end is a late-century rather than an 1850 reading |
@@ -20,7 +20,7 @@
 | 9 | Berlin | Germany | 450,000 | ±100,000 | 446,000–550,000 | Chandler's class-C 446,000 for 1850, above the commune count because the suburbs of the customs line had grown into one built-up area before Greater Berlin in 1920 CE |
 | 10 | Hangzhou | China | 434,000 | ±100,000 | 400,000–600,000 | Chandler's 434,000 for 1850, the last reading before the Taiping occupation of 1860-64 CE; the city's own record of the reconquest reports a population reduced to a fraction |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. London (UK) — 2,362,000**: the terminus of the railway network, the coal and cotton re-export trade, and the first city whose water, sewage and gas undertakings made a conurbation administrable Sources: Farr 1853, Vital Statistics: A Memorial Volume of Selections from the Reports and Returns of the Registrar-General (London: Charles and William Blackwell), full text https://archive.org/download/b20417020/b20417020_djvu.txt - prints London 'Population enumerated 1851: 2,362,236' ; Chandler 1987 as transcribed in Reba, Reitsma & Seto 2016, table 'Chandler Population Data' (figshare https://doi.org/10.6084/m9.figshare.2059494, file chandlerV2.csv at https://ndownloader.figshare.com/files/5407640, fetched 2026-12-11). Chandler's own definition, quoted in the paper: 'an urban area including suburbs lying outside of the municipal area, and omitting farmland lying within the municipality' ; UN Demographic Yearbook 1955, cities of 100,000 or more (class A: city proper as each country defines it), full text https://archive.org/download/united-nations-demographic-yearbook_1955/ - shown here to prove why it cannot be substituted for an agglomeration series ; https://doi.org/10.1038/sdata.2016.34
 - **2. Beijing (China) — 1,648,000**: the banner city, the outer markets and the tribute grain of a state that had just fought the Opium War and was about to lose the city to the Anglo-French expedition of 1860 CE Sources: Chandler 1987 as transcribed in Reba, Reitsma & Seto 2016, table 'Chandler Population Data' (figshare https://doi.org/10.6084/m9.figshare.2059494, file chandlerV2.csv at https://ndownloader.figshare.com/files/5407640, fetched 2026-12-11). Chandler's own definition, quoted in the paper: 'an urban area including suburbs lying outside of the municipal area, and omitting farmland lying within the municipality' ; https://doi.org/10.1017/9781108587334.010  (Cao, Dong & von Glahn 2022, 'Population Change', in Brand, Frank & Takeda eds, The Cambridge Economic History of China, vol. 1, CUP) ; Naquin 2000, Peking: Temples and City Life, 1400-2000 (UC Press), ISBN 0520219910 - the inner/outer city, bannerrights and temple-fair catchments for Qing Beijing ; https://doi.org/10.3406/etchi.2016.1559  (Elliott, Campbell & Lee 2016, 'A Demographic Estimate of the Population of the Qing Eight Banners', Etudes chinoises XXXV-1 - the garrison half of Beijing) ; Ge Jianxiong ed., Zhongguo renkou shi, vol. 3 (Fudan UP) ; https://doi.org/10.1038/sdata.2016.34
@@ -38,11 +38,11 @@
 - **Rises / New Entrants**: New York and Saint Petersburg enter on their first industrial-decade counts; Berlin enters as the customs-union city, ahead of every German residence town
 - **Justified Declines / Exits**: Tokyo 1,100,000 -> 780,000 on the Meiji-era dissolution of the samurai households of 1862-71 CE, the largest fall in the series before the air war of the 1940s; Guangzhou 700,000 -> 900,000 in absolute terms while Shanghai, opened in 1843 CE, takes the foreign trade out of the Canton system.
 - **Retroactive Re-estimates / Holds**: Beijing 1,050,000 -> 1,648,000 on the Qing century's urban growth, with the 1860 CE Anglo-French occupation of the parks recorded but not counted; Paris 600,000 -> 1,400,000 on the faubourg population that Haussmann's Boulevard line later annexed, with cholera epidemics of 1832 and 1849 CE inside the band; Constantinople 450,000 -> 800,000 on the Tanzimat public works and the Balkan refugee influxes
-- **Displaced by Top-10 Cap**: Cairo at 260,000 below the cut-off, with the cotton and Suez works of the 1860s still ahead; Venice at 141,000 under Austrian administration; Mexico City at 170,000 and Potosi at 23,000 after the silver depletion; Kyoto, whose 323,000 in 1850 makes it Japan's second city until the court moves to Tokyo; Vienna at 426,415 and Manchester at 404,000 just below the cut-off
+- **Outside the Ten-City Selection**: Cairo at 260,000 outside the ten-city selection, with the cotton and Suez works of the 1860s still ahead; Venice at 141,000 under Austrian administration; Mexico City at 170,000 and Potosi at 23,000 after the silver depletion; Kyoto, whose 323,000 in 1850 makes it Japan's second city until the court moves to Tokyo; Vienna at 426,415 and Manchester at 404,000 just outside the ten-city selection
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
-The first anchor with real enumerations at the leading entry: Farr's printed 1851 total for London's district and the federal census for New York, against Chandler's class-C built-up series everywhere else. No national count yet exists for China or the Ottoman Empire, and Japan's figure is the fall of Edo's warrior households. These boundaries are not the UN's DEGURBA agglomerations of the last two anchors.
+The first anchor with real enumerations at the first-listed entry: Farr's printed 1851 total for London's district and the federal census for New York, against Chandler's class-C built-up series everywhere else. No national count yet exists for China or the Ottoman Empire, and Japan's figure is the fall of Edo's warrior households. These boundaries are not the UN's DEGURBA agglomerations of the last two anchors.
 
 ## Sources
 
@@ -72,8 +72,8 @@ The first anchor with real enumerations at the leading entry: Farr's printed 185
 - Xu, van Leeuwen & van Zanden 2018, 'Urbanization in China, ca. 1100-1900', Frontiers of Economics in China 13(3):322-368, Table 12; open-access PDF via the authors' KNAW repository record https://pure.knaw.nl/portal/en/publications/urbanization-in-china-ca-11001900 (no DOI is registered for it)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

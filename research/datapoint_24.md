@@ -1,13 +1,13 @@
 # Datapoint 24 — 800–899 CE
 
 **Anchor Year:** 800 CE (Proxy: None) | **Confidence:** Moderate for the Tang and Abbasid capitals; low for the Mesoamerican, Indian and Guangzhou entries and for the modelled Angkor core
-**Rank 1:** Chang'an (China) — 800,000 | **Area / Density:** 84.0 km² / 9,524 per km²
-**Headline:** Baghdad's compilation peak of 700,000 is replaced by Lassner's method with the whole debate shown as a range; Angkor's civic core enters the table.
+**First-listed estimate:** Chang'an (China) — 800,000 | **Area / Density:** 84.0 km² / 9,524 per km²
+**Headline:** Baghdad's compilation peak of 700,000 is replaced by Lassner's method with the whole debate shown as a range; Angkor's civic core enters the ten-city selection.
 **On-screen card:** Harun al-Rashid's Baghdad and Tang Chang'an are the great capitals, and the Japanese court moves to Heian-kyo in 794.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Chang'an | China | 800,000 | ±100,000 | 500,000–1,000,000 | AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 |
 | 2 | Baghdad | Iraq | 500,000 | ±300,000 | 280,000–900,000 | Round City 453 ha, Greater Baghdad ~4,500-7,000 ha; Lassner's bath-count estimate 560,000 |
@@ -20,7 +20,7 @@
 | 9 | Kyoto | Japan | 80,000 | ±40,000 | 50,000–150,000 | Heian-kyo, founded 794 CE; no census survives (McCullough in CHJ vol. 2) |
 | 10 | Tikal | Guatemala | 60,000 | ±10,000 | 45,000–90,000 | core ~45,000 plus periphery toward 90,000 across a 160 km2 built environment |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Chang'an (China) — 800,000**: AD 2 register: 246,200 intramural, 682,468 in Jingzhao; Tang outer wall ~84 km2 Sources: Bielenstein 1947, 'The Census of China during the Period 2-742 A.D.', BMFEA 19:125-173 (WorldCat oclc 13804592) ; Xiong 2000, Sui-Tang Chang'an (CNI / U. Michigan), ISBN 9780892641376 ; Nylan, Bailey & Poo eds 2015, Chang'an 26 BCE (U. Washington Press), ISBN 9780295994055 ; https://doi.org/10.1038/sdata.2016.34
 - **2. Baghdad (Iraq) — 500,000**: the IROWS 'Baghdad Problem' spans Chandler's 700,000-900,000, Modelski's 175,000 and Lassner's 560,000 bath-count estimate Sources: Lassner 1970, The Topography of Baghdad in the Early Middle Ages (Wayne State UP), ISBN 9780814313916 ; https://doi.org/10.1515/9781400886364 ; Kennedy 2004, The Prophet and the Age of the Caliphates (Pearson) ; https://irows.ucr.edu/research/citemp/citemtoc.htm ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Baghdad (founded 762 CE); Kyoto (Heian-kyo, founded 794 CE); Angkor (the civic-ceremonial core of the Roluos-to-Yasodharapura mound grid)
 - **Justified Declines / Exits**: Antioch exits: the 526 CE earthquake and Khosrow I's sack of 540 CE, which deported much of the population to Persia, left it a regional town (Downey 1961); Luoyang 400,000 -> 200,000 after the An Lushan rebellion (755-763 CE); Carthage absent: the Umayyad conquest of 698 CE ended the city, and Tunis took over (the old file still carried it at 500,000).
 - **Retroactive Re-estimates / Holds**: Chang'an at the High Tang plateau of 800,000; Constantinople 70,000 -> 110,000 on the 9th-century recovery
-- **Displaced by Top-10 Cap**: Cordoba 40,000, displaced from the table by Angkor's entry; Rome 30,000 inside the Aurelian wall with the annona long gone; Kaifeng (Bianzhou) 55,000, the Xuanwu military commission's canal port behind Li Mian's 781 wall, an 8.34 km2 garrison town rather than the 577,507 mouths the 742 register gives for the whole of Chenliu commandery; Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it above the cut-off); Nishapur (the twin towns of Nishapur and Kanarudih are described by the geographers, but the count that makes them a city is the Samanid tax book of 1015-16 CE, not the 8th century); Merv (ten quarters behind walls of several hundred hectares, described and surveyed but never counted before the Seljuq era; the Abbasid garrison town of Khurasan has no published headcount)
+- **Outside the Ten-City Selection**: Cordoba 40,000, outside the ten-city selection after Angkor's entry; Rome 30,000 inside the Aurelian wall with the annona long gone; Kaifeng (Bianzhou) 55,000, the Xuanwu military commission's canal port behind Li Mian's 781 wall, an 8.34 km2 garrison town rather than the 577,507 mouths the 742 register gives for the whole of Chenliu commandery; Alexandria (still Egypt's port, but its population and customs were drawn off to Fustat after 641 CE and no early-Islamic estimate keeps it in the ten-city selection); Nishapur (the twin towns of Nishapur and Kanarudih are described by the geographers, but the count that makes them a city is the Samanid tax book of 1015-16 CE, not the 8th century); Merv (ten quarters behind walls of several hundred hectares, described and surveyed but never counted before the Seljuq era; the Abbasid garrison town of Khurasan has no published headcount)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -74,8 +74,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - Culbert 1993, 'Classic Maya Pattern of Settlement', in Lowland Maya Civilization (U. Texas Press)
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

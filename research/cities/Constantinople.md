@@ -2,12 +2,12 @@
 
 **Anchors** 17 of 39, 300 CE to 1850 CE
 **Peak band** 785,000-950,000 at 1850 CE
-**Largest at** 500 CE
+**Highest inferred estimate in selection at** 500 CE
 **How the estimate is made** ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th
 
 ## The arc
 
-Constantine refounded Byzantium as the New Rome in 330 CE and within a century it was the largest city of the Christian world: about 350,000 by mid-5th century on the Notitia's accounting, approaching 500,000 under Justinian before the plague of 541-543 CE - a densely packed capital fed by Egyptian and Syrian grain. Every element of that contraction is documented: plague returning through the 550s and again into the 740s, the loss of Egypt and Syria in 619-641 which ended the state dole, Avar-Slavic warfare in Thrace, and the failed Arab siege of 717-718. Constantine V repaired the walls, the aqueduct and the churches and the city came back to 100,000-150,000 by 900 CE, still second only to Baghdad and Chang'an among the cities of the world.
+Constantine refounded Byzantium as the New Rome in 330 CE and within a century it was among the largest cities of the Christian world: about 350,000 by mid-5th century on the Notitia's accounting, approaching 500,000 under Justinian before the plague of 541-543 CE - a densely packed capital fed by Egyptian and Syrian grain. Every element of that contraction is documented: plague returning through the 550s and again into the 740s, the loss of Egypt and Syria in 619-641 which ended the state dole, Avar-Slavic warfare in Thrace, and the failed Arab siege of 717-718. Constantine V repaired the walls, the aqueduct and the churches and the city came back to 100,000-150,000 by 900 CE, still second only to Baghdad and Chang'an among the cities of the world.
 
 ## Anchor by anchor
 
@@ -26,11 +26,11 @@ Constantine refounded Byzantium as the New Rome in 330 CE and within a century i
 - **1600 CE** - 250,000-400,000. ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th. What happened: The Kilirse water supply of the 1560s, Sinan's building campaigns and the growth of Galata across the Horn turned the repopulated peninsula into a working provisioning capital again (Yi 2019; Zurcher 2015).
 - **1700 CE** - 300,000-450,000. ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th.
 - **1800 CE** - 400,000-600,000. ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th. What happened: A state at war with Russia and France poured troops, grain and building into the capital through the Nizam-i Cedid reforms of Selim III, before the plague of 1808-13 CE and the janissary revolt of 1807 CE checked it.
-- **1850 CE** - 785,000-950,000. ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th. No estimate follows at the 1900 CE anchor. Constantinople 785,000 -> 900,000 in absolute terms but below the cut-off in 1900 CE as the Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow. What happened: The Tanzimat tram, railway and port works, and the refugee influxes from the Crimean War and the 1877-78 CE Russian war, lifted the register-based series (Zurcher 2015; Yi 2019).
+- **1850 CE** - 785,000-950,000. ~600 ha Theodosian core; 320,000-480,000 in the 5th-6th centuries, 40,000-150,000 in the 7th-8th. No estimate follows at the 1900 CE anchor. Constantinople 785,000 -> 900,000 in absolute terms but outside the ten-city selection in 1900 CE as the Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow. What happened: The Tanzimat tram, railway and port works, and the refugee influxes from the Crimean War and the 1877-78 CE Russian war, lifted the register-based series (Zurcher 2015; Yi 2019).
 
 ## Columns without a figure
 
-- **1900 CE** - No estimate in this column. Constantinople 785,000 -> 900,000 in absolute terms but below the cut-off in 1900 CE as the Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow. What happened: The Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow that had lifted the register-based series; Istanbul grew in absolute terms but the industrial capitals passed its 900,000, and it fell out of the table (Zurcher 2015; Yi 2019).
+- **1900 CE** - No estimate in this column. Constantinople 785,000 -> 900,000 in absolute terms but outside the ten-city selection in 1900 CE as the Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow. What happened: The Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow that had lifted the register-based series; Istanbul grew in absolute terms but the industrial capitals passed its 900,000, and it fell outside the ten-city selection (Zurcher 2015; Yi 2019).
 
 ## Material changes
 
@@ -43,7 +43,7 @@ Constantine refounded Byzantium as the New Rome in 330 CE and within a century i
 - **1600 CE, rises** (60,000 to 150,000 -> 250,000 to 400,000): The Kilirse water supply of the 1560s, Sinan's building campaigns and the growth of Galata across the Horn turned the repopulated peninsula into a working provisioning capital again (Yi 2019; Zurcher 2015).
 - **1800 CE, rises** (300,000 to 450,000 -> 400,000 to 600,000): A state at war with Russia and France poured troops, grain and building into the capital through the Nizam-i Cedid reforms of Selim III, before the plague of 1808-13 CE and the janissary revolt of 1807 CE checked it.
 - **1850 CE, rises** (400,000 to 600,000 -> 785,000 to 950,000): The Tanzimat tram, railway and port works, and the refugee influxes from the Crimean War and the 1877-78 CE Russian war, lifted the register-based series (Zurcher 2015; Yi 2019).
-- **1900 CE, figure ends** (785,000 to 950,000 -> no figure): The Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow that had lifted the register-based series; Istanbul grew in absolute terms but the industrial capitals passed its 900,000, and it fell out of the table (Zurcher 2015; Yi 2019).
+- **1900 CE, figure ends** (785,000 to 950,000 -> no figure): The Balkan wars, the 1909 CE countercoup and the 1912-13 CE loss of Rumelia stopped the refugee inflow that had lifted the register-based series; Istanbul grew in absolute terms but the industrial capitals passed its 900,000, and it fell outside the ten-city selection (Zurcher 2015; Yi 2019).
 
 ## Sources
 

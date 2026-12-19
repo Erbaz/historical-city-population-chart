@@ -1,13 +1,13 @@
 # Datapoint 18 — 200–299 CE
 
 **Anchor Year:** 200 CE (Proxy: None) | **Confidence:** Low-to-moderate; several entries use published upper bounds, Seleucia sits deliberately inside its post-165 CE decline
-**Rank 1:** Rome (Italy) — 1,000,000 | **Area / Density:** 13.86 km² / 72,150 per km²
+**First-listed estimate:** Rome (Italy) — 1,000,000 | **Area / Density:** 13.86 km² / 72,150 per km²
 **Headline:** Roman Carthage reaches 100,000-300,000 (Grocock & Wilson, Carthage Papers), second only to Rome in the West.
 **On-screen card:** Septimius Severus' patronage turns Carthage into the grain capital of the Latin West.
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 | 1 | Rome | Italy | 1,000,000 | ±500,000 | 450,000–1,200,000 | 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 |
 | 2 | Alexandria | Egypt | 400,000 | ±100,000 | 300,000–500,000 | 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak |
@@ -20,7 +20,7 @@
 | 9 | Teotihuacan | Mexico | 85,000 | ±10,000 | 60,000–100,000 | ~20 km2 mapped by the Teotihuacan Mapping Project; the 100,000 plateau (Smith et al. 2019: 60,000-140,000) |
 | 10 | Seleucia | Iraq | 60,000 | ±30,000 | 50,000–150,000 | ~550 ha planned Greek capital (Adams 1965); sacked by Avidius Cassius 165 CE |
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 - **1. Rome (Italy) — 1,000,000**: 13.86 km2 Aurelian area; Storey's density method gives 450,000, the annona consensus 800,000-1,000,000 Sources: https://doi.org/10.1017/S0003598X00085859 ; Lo Cascio 1994, 'The size of the Roman population: Beloch and the Augustan census', JRS 84:23-40 ; Morley 1996, Metropolis and Hinterland (CUP), ISBN 0521560063 ; Wickham 2005, Framing the Early Middle Ages (OUP), ISBN 0199264498 ; https://doi.org/10.4324/9780203821107
 - **2. Alexandria (Egypt) — 400,000**: 920-1,000 ha (30 x 10 stadia); 300,000-500,000 at the Ptolemaic and Roman peak Sources: https://doi.org/10.2307/284172 ; https://doi.org/10.1163/9789047406389_006 ; Haas 1997, Alexandria in Late Antiquity (Johns Hopkins UP), ISBN 9780801853777 ; https://doi.org/10.1038/sdata.2016.34
@@ -38,7 +38,7 @@
 - **Rises / New Entrants**: Ctesiphon (Parthian royal residence, then Sasanian capital from 226 CE)
 - **Justified Declines / Exits**: Seleucia 150,000 -> 60,000: sacked in 165 CE and again under Septimius Severus (c. 194 CE); Chang'an 150,000 -> 100,000 after Dong Zhuo's evacuation of the court in 190 CE; Alexandria 500,000 -> 400,000 after the suppressions of the 270s (Zenobia's revolt, Domitius Domitianus).
 - **Retroactive Re-estimates / Holds**: Rome held at 1,000,000 through the Severan age - the regionary building counts of c. 312 CE support the plateau
-- **Displaced by Top-10 Cap**: Linzi falls out as an ordinary commandery town with no figure reaching the table at this anchor (Bielenstein 1947; Beck 1986); Babylon 30,000 continues below the cut-off, emptied toward Seleucia and Ctesiphon while the Euphrates channel shifted across its quarters (Adams 1965; Van De Mieroop 1997); Memphis 50,000 stays below the cut-off as the Roman administration and the Nile grain trade ran through Alexandria (Bagnall & Frier 1994); Kaushambi stays below the cut-off: the Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods cut into the old town, leaving a cult site marked by Ashoka's pillar (Smith 2006; Erdosy 1985)
+- **Outside the Ten-City Selection**: Linzi falls out as an ordinary commandery town with no figure reaching the ten-city selection at this anchor (Bielenstein 1947; Beck 1986); Babylon 30,000 continues outside the ten-city selection, emptied toward Seleucia and Ctesiphon while the Euphrates channel shifted across its quarters (Adams 1965; Van De Mieroop 1997); Memphis 50,000 stays outside the ten-city selection as the Roman administration and the Nile grain trade ran through Alexandria (Bagnall & Frier 1994); Kaushambi stays outside the ten-city selection: the Mauryan court moved to Pataliputra c. 300 BCE and the Yamuna's floods cut into the old town, leaving a cult site marked by Ashoka's pillar (Smith 2006; Erdosy 1985)
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -74,8 +74,8 @@ Reba, Reitsma & Seto 2016 (doi:10.1038/sdata.2016.34) as the ordering index, wit
 - https://doi.org/10.1017/S0956536118000573
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.

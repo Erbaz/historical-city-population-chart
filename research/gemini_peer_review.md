@@ -1,5 +1,7 @@
 # Gemini Peer Review: Historical City Population Timeline
 
+*Framing note: this file is a historical peer-review record preserved verbatim apart from this note. References to rankings, "Top 10" positions and similar ordering language reflect the project's earlier framing; the current presentation treats ordering as a display convention and studies each city's population density and inferred range on the evidence.*
+
 **Reviewed artifacts:**
 - `historical_city_population_timeline.csv` (25 datapoints: `3000 BCE` – `900 CE`)
 - `_final_audit.py`

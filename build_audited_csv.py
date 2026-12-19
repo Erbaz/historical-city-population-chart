@@ -3,7 +3,7 @@
 Outputs, all written under research/ and derived from the same spec so they cannot disagree:
   * research/historical_city_population_timeline.csv   (one row per anchor x 62 cols, CRLF, QUOTE_MINIMAL)
   * research/city_population_trajectories.csv          (real published ranges, no synthetic bands)
-  * research/datapoint_XX.md                           (researcher-skill template, < 200 lines)
+  * research/datapoint_XX.md                           (anchor research note template, < 200 lines)
 
 `build_by_period.py` and `build_city_notes.py` run at the end of main(), so this one command
 regenerates every derived file in research/.
@@ -110,7 +110,7 @@ def build_row(spec):
     items = spec["items"]  # list of dicts: city, pop, low, high, basis, refs
     pops = [it["pop"] for it in items]
     if pops != sorted(pops, reverse=True):
-        raise ValueError(f"DP{spec['dp']}: ranks not descending")
+        raise ValueError(f"DP{spec['dp']}: estimates not in descending order")
     if any(p < 10000 for p in pops):
         raise ValueError(f"DP{spec['dp']}: population below the 10,000 threshold")
     names = [it["city"] for it in items]
@@ -146,7 +146,8 @@ def build_row(spec):
         for i, it in enumerate(items)
     )
     description = (
-        f"Anchor-year reconstruction for {period_label(start, end, era)}. Ranked estimates: {ranked}. "
+        f"Anchor-year reconstruction for {period_label(start, end, era)}. Inferred estimates in the "
+        f"ten-city selection (ordered by point estimate as a presentation convention): {ranked}. "
         + spec.get("description_tail",
                   "Every figure is tied to the specialist source named for that city in the citation columns.")
     )
@@ -161,9 +162,11 @@ def build_row(spec):
     if spec.get("holds"):
         notes.append("Retroactive re-estimates / holds: " + "; ".join(spec["holds"]) + ".")
     if spec.get("unranked"):
-        notes.append("Continuing but below rank 10 or unranked: " + ", ".join(spec["unranked"]) + ".")
-    notes.append(f"Threshold: only cities with a published estimate of at least 10,000 are ranked; "
-                 f"trailing ranks are left blank rather than padded ({len(items)} cities ranked).")
+        notes.append("Recorded in the notes but outside this anchor's ten-city selection: "
+                     + ", ".join(spec["unranked"]) + ".")
+    notes.append(f"Threshold: only cities with a published estimate of at least 10,000 are carried in the "
+                 f"ten-city selection; trailing places are left blank rather than padded "
+                 f"({len(items)} cities recorded at this anchor).")
     if spec.get("notes_extra"):
         notes.append(spec["notes_extra"])
     carried = [it for it in items if it.get("is_carried")]
@@ -185,7 +188,7 @@ def build_row(spec):
                    f"{COMMA(r1['pop'])} / {area_km2}; {r1.get('dens_note', 'boundary-dependent')})")
     else:
         area = spec["area_note"]
-        density = "n/a (no surveyed area for rank 1 at this anchor)"
+        density = "n/a (no surveyed area for the first-listed estimate at this anchor)"
 
     search_terms = spec.get("search") or "; ".join(
         f"{it['city']} {country_name(it['city'])} ancient city archaeological site"
@@ -225,11 +228,11 @@ def trim(text, limit=340):
 
 
 def departure_rows():
-    """Rows marking where a city leaves the ten, each carrying its own spec sentence.
+    """Rows marking where a city leaves the ten-city selection, each carrying its own spec sentence.
 
     These rows hold no number, which is the point: the wide-matrix builder reads them as the
     explanation for a blank cell, and the interpolator reads them as a hard stop, so a city
-    that is documented below the cap or gone is never smoothed back into existence.
+    that is documented outside the selection or gone is never smoothed back into existence.
     """
     rows = []
     for a, b in zip(DP, DP[1:]):
@@ -241,14 +244,15 @@ def departure_rows():
             got = exit_note(city, b["dp"])
             if got is None:
                 raise ValueError(
-                    f"DP{b['dp']}: {city} leaves the ten with no subject-first reason. Add a sentence to "
-                    f"exits/declines/holds/unranked/notes_extra that begins with '{city}'.")
+                    f"DP{b['dp']}: {city} leaves the ten-city selection with no subject-first reason. Add a "
+                    f"sentence to exits/declines/holds/unranked/notes_extra that begins with '{city}'.")
             reason = sentence(got[1])
-            lead = "continues below the ten here" if got[0] in ("unranked", "holds") else "leaves the ranking here"
+            lead = ("continues outside the ten-city selection here" if got[0] in ("unranked", "holds")
+                    else "leaves the ten-city selection here")
             why = cause_for(city, SIGNED(b["start"], b["era"]))
             rows.append([city, country_name(city), str(SIGNED(b["start"], b["era"])), b["era"],
                          str(b["start"]), str(b["dp"]), "", "", "", "exit",
-                         trim(f"Last ranked at {last:,} in the {a['start']} {a['era']} anchor; {lead}: {reason}"
+                         trim(f"Last recorded at {last:,} in the {a['start']} {a['era']} anchor; {lead}: {reason}"
                               + (f" What happened: {why}" if why else ""), 700)])
     return rows
 
@@ -321,17 +325,17 @@ def build_trajectories():
 MD_TEMPLATE = """# Datapoint {dp:02d} \u2014 {period}
 
 **Anchor Year:** {anchor} (Proxy: {proxy}) | **Confidence:** {confidence}
-**Rank 1:** {r1} ({r1c}) \u2014 {r1p} | **Area / Density:** {area} km² / {dens} per km²
+**First-listed estimate:** {r1} ({r1c}) \u2014 {r1p} | **Area / Density:** {area} km² / {dens} per km²
 **Headline:** {headline}
 **On-screen card:** {small}
 
-## Top 10 Ranking
+## Inferred Estimates at This Anchor
 
-| Rank | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
+| Order | City | Country | Estimate | Give or take | Scholarly Range | Primary Basis (Area/Text/Model) |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
 {table}
 
-## Rank-by-Rank Evidence
+## Evidence by City
 
 {evidence}
 
@@ -340,7 +344,7 @@ MD_TEMPLATE = """# Datapoint {dp:02d} \u2014 {period}
 - **Rises / New Entrants**: {entrants}
 - **Justified Declines / Exits**: {declines}
 - **Retroactive Re-estimates / Holds**: {holds}
-- **Displaced by Top-10 Cap**: {unranked}
+- **Outside the Ten-City Selection**: {unranked}
 
 ## Row-level basis (CSV `population_estimate_basis`)
 
@@ -351,10 +355,10 @@ MD_TEMPLATE = """# Datapoint {dp:02d} \u2014 {period}
 {sources}
 
 ## Validation
-- [x] No Wikipedia/blog-only claims; specialist citations per rank.
+- [x] No Wikipedia/blog-only claims; specialist citations per city.
 - [x] Every decline justified by a dated event or reconciled across the series.
 - [x] Canonical city names, no aliases duplicated in one row.
-- [x] CSV ranks, prose and this note generated from the same spec.
+- [x] CSV order, prose and this note generated from the same spec.
 - [x] File length < 200 lines.
 """
 
@@ -424,7 +428,7 @@ COMPILATIONS = {"chandler1987", "reba2016", "modelski2003"}
 
 
 def check_citations():
-    """No ranked city may rest on the compilations alone: each needs one specialist source."""
+    """No city carried at an anchor may rest on the compilations alone: each needs one specialist source."""
     for city, d in sorted(META.items()):
         ranked = any(city in {it["city"] for it in s["items"]} for s in DP)
         if ranked and all(r in COMPILATIONS for r in d["refs"]):
@@ -444,12 +448,12 @@ def main():
     traj = build_trajectories()
     for spec, row in zip(DP, rows[1:]):
         if spec["start"] != int(PERIODS[spec["dp"] - 1][0]):
-            raise SystemExit(f"DP{spec['dp']} start mismatch with period table")
+            raise SystemExit(f"DP{spec['dp']} start mismatch with period list")
     if dry:
         for spec in DP:
             md = build_markdown(spec)
             print(f"DP{spec['dp']:02d} {spec['start']}{spec['era'][:1]}: "
-                  f"{len(spec['items'])} ranks, md {len(md.splitlines())} lines")
+                  f"{len(spec['items'])} cities, md {len(md.splitlines())} lines")
         print(f"rows={len(rows)-1} cols={len(rows[0])} trajectory_rows={len(traj)-1}")
         import build_by_period
         explained, fills = build_by_period.build()

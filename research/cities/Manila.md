@@ -6,7 +6,7 @@
 
 ## The arc
 
-Manila is the Pacific entrepot that the Acapulco galleons made. Miguel Lopez de Legazpi's settlement of 1571, the walled Intramuros of 1590 and the Parian where the Chinese silk merchants were confined turned a river-mouth barangay into the hinge between Chinese silk and American silver; the 1603 and 1609 massacres of the Chinese population, the Dutch blockade, and the galleon trade's end in 1815 all show in the city's narrow band, which never reaches the table before the modern series. The table comes from File 19's 2000 and 2025 built-up footprints - 17,799 and 24,735 thousand - which count Metro Manila plus the Rizal, Cavite and Laguna towns that the expressway and the railway belt drew in after the 1975 authority was created, with outsourcing employment in Bonifacio Global City and flood-plain resettlement on the Pasig doing the growing.
+Manila is the Pacific entrepot that the Acapulco galleons made. Miguel Lopez de Legazpi's settlement of 1571, the walled Intramuros of 1590 and the Parian where the Chinese silk merchants were confined turned a river-mouth barangay into the hinge between Chinese silk and American silver; the 1603 and 1609 massacres of the Chinese population, the Dutch blockade, and the galleon trade's end in 1815 all show in the city's narrow band, which never reaches the ten-city selection before the modern series. The modern entry comes from File 19's 2000 and 2025 built-up footprints - 17,799 and 24,735 thousand - which count Metro Manila plus the Rizal, Cavite and Laguna towns that the expressway and the railway belt drew in after the 1975 authority was created, with outsourcing employment in Bonifacio Global City and flood-plain resettlement on the Pasig doing the growing.
 
 ## Anchor by anchor
 

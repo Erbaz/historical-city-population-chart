@@ -5,11 +5,11 @@
 
 ## The arc
 
-Los Angeles is the largest city in this dataset that never reaches the table, and the explanation is in the definition it is measured by. The 1781 pueblo, the Mexican-era adobe town of 1850 and the transcontinental railway of 1876, then the oil fields, the movies and the housing of 1920-45 made a basin of municipalities rather than a city; the UN's 1950 agglomeration places it just below the cut-off in that column, behind Shanghai, and the built-up grid of File 19 draws it as several separate footprints, because Los Angeles County's urban areas are not contiguous on the ESA-CCI class surface. The 1965-92 freeways and the immigration from Mexico and East Asia are what the reference material records, and why the city's absence here says more about the boundary than about the metropolis.
+Los Angeles is the most populous city surveyed in this dataset that never reaches the ten-city selection, and the explanation is in the definition it is measured by. The 1781 pueblo, the Mexican-era adobe town of 1850 and the transcontinental railway of 1876, then the oil fields, the movies and the housing of 1920-45 made a basin of municipalities rather than a city; the UN's 1950 agglomeration places it just outside the ten-city selection in that column, behind Shanghai, and the built-up grid of File 19 draws it as several separate footprints, because Los Angeles County's urban areas are not contiguous on the ESA-CCI class surface. The 1965-92 freeways and the immigration from Mexico and East Asia are what the reference material records, and why the city's absence here says more about the boundary than about the metropolis.
 
 ## Columns without a figure
 
-- **1950 CE** - Still no estimate at this anchor. Los Angeles at 4,045,514 in the same table, just below the cut-off, with Detroit, Boston and the Rhine-Ruhr towns below the cut-off.
+- **1950 CE** - Still no estimate at this anchor. Los Angeles at 4,045,514 in the same table, just outside the ten-city selection, with Detroit, Boston and the Rhine-Ruhr towns below it.
 
 ## Sources
 

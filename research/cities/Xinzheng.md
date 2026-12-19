@@ -5,7 +5,7 @@
 
 ## The arc
 
-Xinzheng, the capital of Zheng and later of Han, appears as a neighbouring town in the notes at 400 BCE: a ~900-1,500 hectare enclosure including foundries and open zones, scaled by excavators to 100,000-200,000, which sits under the cut-off place at the anchors where the series already carries several Chinese cities of that size.
+Xinzheng, the capital of Zheng and later of Han, appears as a neighbouring town in the notes at 400 BCE: a ~900-1,500 hectare enclosure including foundries and open zones, scaled by excavators to 100,000-200,000, which sits outside the ten-city selection at the anchors where the series already carries several Chinese cities of that size.
 
 ## Columns without a figure
 

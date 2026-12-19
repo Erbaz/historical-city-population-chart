@@ -6,17 +6,17 @@
 
 ## The arc
 
-Chicago exists in this table only because of the railway, and only for half a century. A fort and a swamp at the canal mouth in 1833, the plank road and the first railroad of 1848, the stockyards of 1865 and the grain elevators that made the prairie's maize and pork move east, took the incorporated city from nothing to Chandler's 1,717,000 by 1900 - rebuilt, after the fire of 1871, in the steel frame that the city invented. Its peak is the war and the expressways: the UN's 1950 agglomeration of 4,999,000, several times the city proper, is packing, steel and aircraft-engine production with the first South Side towers. The stockyards closed in 1971 and the Calumet mills after 1977, the population moved to the Sun Belt, and the built-up grid that File 19 uses stops growing; Chicago is outside the table in 2000 and never returns.
+Chicago exists in this series only because of the railway, and only for half a century. A fort and a swamp at the canal mouth in 1833, the plank road and the first railroad of 1848, the stockyards of 1865 and the grain elevators that made the prairie's maize and pork move east, took the incorporated city from nothing to Chandler's 1,717,000 by 1900 - rebuilt, after the fire of 1871, in the steel frame that the city invented. Its peak is the war and the expressways: the UN's 1950 agglomeration of 4,999,000, several times the city proper, is packing, steel and aircraft-engine production with the first South Side towers. The stockyards closed in 1971 and the Calumet mills after 1977, the population moved to the Sun Belt, and the built-up grid that File 19 uses stops growing; Chicago is outside the ten-city selection in 2000 and never returns.
 
 ## Anchor by anchor
 
 - **1900 CE** - 1,600,000-1,900,000. The UN urban agglomeration, whose whole trajectory is post-1833 and post-railway.
-- **1950 CE** - 4,900,000-5,200,000. The UN urban agglomeration, whose whole trajectory is post-1833 and post-railway. No estimate follows at the 2000 CE anchor. Chicago falls below the cut-off as the stockyards closed in 1971 CE, the steel mills of the Calumet region after 1977 CE, and the population moved to the Sun Belt metros. What happened: Steel, packing and aircraft-engine production of the war years, the expressway programme of 1948 CE and the first South Side towers; the agglomeration is several times the city proper.
+- **1950 CE** - 4,900,000-5,200,000. The UN urban agglomeration, whose whole trajectory is post-1833 and post-railway. No estimate follows at the 2000 CE anchor. Chicago falls outside the ten-city selection as the stockyards closed in 1971 CE, the steel mills of the Calumet region after 1977 CE, and the population moved to the Sun Belt metros. What happened: Steel, packing and aircraft-engine production of the war years, the expressway programme of 1948 CE and the first South Side towers; the agglomeration is several times the city proper.
 
 ## Columns without a figure
 
 - **2000 CE** - No estimate in this column. Chicago drops out here. What happened: The stockyards closed in 1971 CE and the Calumet steel mills after 1977 CE, and the population moved to the Sun Belt metros, so the built-up footprint stops growing while Atlanta and Dallas fill.
-- **2025 CE** - Still no estimate at this anchor. Chicago, New York, London, Paris, Berlin, Moscow, Buenos Aires and Philadelphia remain outside the table on the built-up boundary that put them in it at 1900.
+- **2025 CE** - Still no estimate at this anchor. Chicago, New York, London, Paris, Berlin, Moscow, Buenos Aires and Philadelphia remain outside the ten-city selection on the built-up boundary that put them in it at 1900.
 
 ## Material changes
 

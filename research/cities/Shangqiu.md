@@ -5,7 +5,7 @@
 
 ## The arc
 
-Shangqiu, capital of Song, sits in the notes beside the figures at 400 and 300 BCE. Song was the Shang remnant state, rich on the east-west caravans and famous for its merchants, but its walled area has not been published at a resolution that supports a city-wide headcount, so it informs the table without entering it.
+Shangqiu, capital of Song, sits in the notes beside the figures at 400 and 300 BCE. Song was the Shang remnant state, rich on the east-west caravans and famous for its merchants, but its walled area has not been published at a resolution that supports a city-wide headcount, so it informs the record without entering the ten-city selection.
 
 ## Columns without a figure
 

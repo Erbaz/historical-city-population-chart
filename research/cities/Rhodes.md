@@ -5,7 +5,7 @@
 
 ## The arc
 
-Rhodes was the Hellenistic navy-and-bank town, its free port and its school of rhetoric drawing Romans as well as traders, and its territory on the Carian coast carried the grain trade. In this dataset it is a Roman-era town of 15,000-30,000 listed as staying outside the table at 200 BCE, when the series already carries several Mediterranean cities above that.
+Rhodes was the Hellenistic navy-and-bank town, its free port and its school of rhetoric drawing Romans as well as traders, and its territory on the Carian coast carried the grain trade. In this dataset it is a Roman-era town of 15,000-30,000 listed as staying outside the ten-city selection at 200 BCE, when the series already carries several Mediterranean cities above that.
 
 ## Columns without a figure
 
